@@ -6,3 +6,4 @@ Standalone mathematical and physics write-ups. Every document in this repository
 
 - [quantum/solved](quantum/solved/README.md): problems with a complete proof, one document per problem.
 - [quantum/equations](quantum/equations/README.md): published equations that we corrected, found an issue in, or sharpened, one document per equation.
+- [ml](ml/README.md): machine-learning research papers grouped by topic, each with its code (src), results and figures (images).

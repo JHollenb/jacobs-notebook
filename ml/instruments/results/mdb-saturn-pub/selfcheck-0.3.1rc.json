@@ -1,0 +1,347 @@
+{
+ "environment": {
+  "attention_implementation": "eager",
+  "cuda": "NVIDIA GeForce RTX 4080",
+  "device": "cuda:0",
+  "dtype": "torch.bfloat16",
+  "family": "qwen2",
+  "heads": 12,
+  "hidden_size": 1536,
+  "kv_heads": 2,
+  "layers": 28,
+  "model_identity": "2d3e6bf07ae9ac2e6848ff768834c6d62929ff4479f70582265e69347e66b522",
+  "platform": "Linux-6.18.7-76061807-generic-x86_64-with-glibc2.39",
+  "python": "3.14.6",
+  "torch": "2.13.0+cu130",
+  "torch_num_threads": 4,
+  "transformers": "5.13.1"
+ },
+ "exactness": {
+  "cut_fingerprints_identical": true,
+  "expected_layer_calls": 56,
+  "generated_tokens": [
+   576,
+   9104
+  ],
+  "logits_byte_identical": true,
+  "observed_layer_calls": 56,
+  "receipts_byte_identical": true,
+  "stepped_vs_hf_full_forward_max_abs_logit_diff": 0.25,
+  "transitions": 66
+ },
+ "generated": 2,
+ "labels": {
+  "default": "measured",
+  "exactness.expected_layer_calls": "derived-exact",
+  "generated": "supplied",
+  "prompt_tokens": "supplied"
+ },
+ "load_seconds": 3.1567496050265618,
+ "passed": true,
+ "probe_consistency": {
+  "attempts_after": 0,
+  "full_probe_installs": 28,
+  "history_after": 0,
+  "mismatches": [],
+  "mix_replica": [
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   }
+  ],
+  "receipts_after": 29,
+  "s_replica": [
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   },
+   {
+    "equal": true
+   }
+  ],
+  "state_changed_by_probe": 0,
+  "stop_probes": 504
+ },
+ "prompt_encoding": "checkpoint tokenizer",
+ "prompt_tokens": 6,
+ "rewind": {
+  "mid_layer": {
+   "checkpoint_bytes": 1394,
+   "checkpoint_where": "t5.L0.A",
+   "identical": true,
+   "path": [
+    "t5.L0.o",
+    "t5.L0.r",
+    "t5.L0.n",
+    "t5.L0.g",
+    "t5.L0.sg",
+    "t5.L0.u",
+    "t5.L0.f"
+   ]
+  },
+  "reverse_steps": [
+   "t7.sample",
+   "t7.logits",
+   "t7.fn"
+  ],
+  "token_boundary": {
+   "checkpoint_bytes": 1401,
+   "checkpoint_where": "t6.L27.f",
+   "identical": true,
+   "path": [
+    "t6.L27.m",
+    "t6.L27.h_out",
+    "t6.fn",
+    "t6.logits",
+    "t6.sample",
+    "t7.start",
+    "t7.emb"
+   ]
+  }
+ },
+ "schema": "mdb-engine-selfcheck-v1",
+ "source": "checkpoint",
+ "timings": {
+  "checkpoint": {
+   "count": 2,
+   "max_ms": 0.02549705095589161,
+   "median_ms": 0.023814034648239613,
+   "min_ms": 0.022131018340587616,
+   "total_ms": 0.047628069296479225
+  },
+  "layer_commit_plain": {
+   "count": 28,
+   "max_ms": 2.85598001210019,
+   "median_ms": 2.4617795133963227,
+   "min_ms": 2.4137950385920703,
+   "total_ms": 69.98721620766446
+  },
+  "port_step": {
+   "count": 28,
+   "max_ms": 3.7008170038461685,
+   "median_ms": 1.938403001986444,
+   "min_ms": 1.7846910050138831,
+   "total_ms": 58.10356396250427
+  },
+  "probe_full_layer": {
+   "count": 28,
+   "max_ms": 1.948236022144556,
+   "median_ms": 1.9150789885316044,
+   "min_ms": 1.8890660139732063,
+   "total_ms": 53.73711517313495
+  },
+  "probe_stop": {
+   "count": 504,
+   "max_ms": 2.4613839923404157,
+   "median_ms": 1.5200015041045845,
+   "min_ms": 1.041523995809257,
+   "total_ms": 714.9868900887668
+  },
+  "restore": {
+   "count": 2,
+   "max_ms": 5.465110007207841,
+   "median_ms": 3.6210035032127053,
+   "min_ms": 1.7768969992175698,
+   "total_ms": 7.2420070064254105
+  },
+  "reverse_port_step": {
+   "count": 3,
+   "max_ms": 3.6188350059092045,
+   "median_ms": 3.6066320026293397,
+   "min_ms": 3.3374789636582136,
+   "total_ms": 10.562945972196758
+  },
+  "token_generate_plain": {
+   "count": 1,
+   "max_ms": 87.14540099026635,
+   "median_ms": 87.14540099026635,
+   "min_ms": 87.14540099026635,
+   "total_ms": 87.14540099026635
+  },
+  "token_step_run": {
+   "count": 2,
+   "max_ms": 94.10974901402369,
+   "median_ms": 93.37158148991875,
+   "min_ms": 92.63341396581382,
+   "total_ms": 186.7431629798375
+  },
+  "transition_observed": {
+   "count": 66,
+   "max_ms": 3.651184029877186,
+   "median_ms": 2.8139969799667597,
+   "min_ms": 1.4285569777712226,
+   "total_ms": 176.20728892507032
+  },
+  "transition_plain": {
+   "count": 66,
+   "max_ms": 3.7822590093128383,
+   "median_ms": 2.3831175349187106,
+   "min_ms": 1.3966159895062447,
+   "total_ms": 155.35211510723457
+  },
+  "until": {
+   "count": 2,
+   "max_ms": 83.23176699923351,
+   "median_ms": 44.4959134911187,
+   "min_ms": 5.7600599830038846,
+   "total_ms": 88.9918269822374
+  }
+ }
+}

@@ -1,0 +1,1054 @@
+{
+  "schema": "tfc-table2-identity-clustered-v1",
+  "method": "admitted rows only; identity = `subject`. Item bootstrap resamples rows; identity-clustered bootstrap resamples identities with replacement and pools all admitted rows of each drawn identity, then recomputes the arm median. 2.5/97.5 percentiles. Sanity gate: recomputed item median == published median (experiment's analysis.json) within 1e-06, else no interval is reported.",
+  "n_boot": 10000,
+  "seed": 0,
+  "rng": "numpy.random.default_rng(seed), re-seeded per (cell, arm, estimator)",
+  "job_id": "job-13192b495056",
+  "script": {
+    "name": "clustered_intervals.py",
+    "sha256": "bb5f81f07fda927ae854fd243bef104cac8b919e888197620016373d5098e7cc"
+  },
+  "runtime": {
+    "python": "3.14.6",
+    "numpy": "2.5.1",
+    "machine": "x86_64",
+    "system": "Linux"
+  },
+  "inputs": [
+    {
+      "file": "2026-10-05-e20-nonqwen-families/results/olmo2_identity-fac79d734926/report.json",
+      "sha256": "b26d1e0226a5105ae3dc48933eec147ff5acf812b38a8ac75261cadb9f01a96d",
+      "bytes": 327705
+    },
+    {
+      "file": "2026-10-05-e20-nonqwen-families/results/analysis.json",
+      "sha256": "12e858e197b5241b040532d693f33de68e50b9544a7c4e0f77163c80e76ed679",
+      "bytes": 14854
+    },
+    {
+      "file": "2026-10-05-e20-nonqwen-families/results/pythia14b_identity-e093b5325d6a/report.json",
+      "sha256": "74e71442c1e14c9945a4761358dfa6d2c3bdefe886c44e3424d12573608bf293",
+      "bytes": 311425
+    },
+    {
+      "file": "2026-10-05-e20-nonqwen-families/results/phi2_identity-fb1e48741857/report.json",
+      "sha256": "882cd48aa6e83057be6e73293d8146e01b9cbda35616a9448b8741b4cb729355",
+      "bytes": 363207
+    },
+    {
+      "file": "2026-10-05-e20-causal-band-phi2-gpt2xl/results/phi2_causal-44dad3c44dcb/report.json",
+      "sha256": "7fa919275bfb00eae866b51790f8b2996c86d4ea65ed8cc9dd8a6c77b38184ca",
+      "bytes": 363171
+    },
+    {
+      "file": "2026-10-05-e20-causal-band-phi2-gpt2xl/results/analysis.json",
+      "sha256": "b31cf22b7cbbacd26024a8d39df852d16ef10f8b41312d4f1ba08365ba2df5a8",
+      "bytes": 20117
+    },
+    {
+      "file": "2026-10-05-e20-nonqwen-families/results/gpt2xl_identity-3c01953f57c1/report.json",
+      "sha256": "b77d321c19b24c98684eb8f5d79990e8df67c761da3cf062e970d78bd70ab548",
+      "bytes": 347706
+    },
+    {
+      "file": "2026-10-05-e20-causal-band-phi2-gpt2xl/results/gpt2xl_causal-9b2004c8795d/report.json",
+      "sha256": "7b188e5321e5bbe5c79847d6e679c3279e9b443d3580f40da298151ee5421e61",
+      "bytes": 382178
+    }
+  ],
+  "cells": [
+    {
+      "key": "olmo2_blind",
+      "label": "OLMo-2-0425-1B (blind band L12-15)",
+      "report": "2026-10-05-e20-nonqwen-families/results/olmo2_identity-fac79d734926/report.json",
+      "mediator_layers": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "seed_layer": 4,
+      "outside_layers": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "n_rows_total": 42,
+      "n_admitted_rows": 42,
+      "n_identities_admitted": 14,
+      "n_identities_in_panel": 14,
+      "identities_with_no_admitted_row": [],
+      "rows_per_identity": {
+        "bear": 3,
+        "cat": 3,
+        "deer": 3,
+        "dog": 3,
+        "fox": 3,
+        "horse": 3,
+        "lion": 3,
+        "mouse": 3,
+        "owl": 3,
+        "pig": 3,
+        "rabbit": 3,
+        "sheep": 3,
+        "tiger": 3,
+        "wolf": 3
+      },
+      "paper_table2": {
+        "ids_printed": "14*",
+        "rows_printed": 42,
+        "block": [
+          1.087,
+          0.975,
+          1.276
+        ],
+        "rescue": [
+          0.941,
+          0.917,
+          1.001
+        ],
+        "earlier_removed": -0.058,
+        "wrong": -0.003
+      },
+      "published_medians_transcription_matches_analysis_json": true,
+      "sanity_gate": {
+        "block": {
+          "published_median": 1.0873967854962112,
+          "recomputed_median": 1.0873967854962112,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "rescue": {
+          "published_median": 0.9413636707690718,
+          "recomputed_median": 0.9413636707690718,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "wrong": {
+          "published_median": -0.0032414913005120874,
+          "recomputed_median": -0.0032414913005120874,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "outside": {
+          "published_median": 1.0581188151176684,
+          "recomputed_median": 1.0581188151176684,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        }
+      },
+      "item_bootstrap": {
+        "block": {
+          "median": 1.0873967854962112,
+          "lo": 0.9753372385598142,
+          "hi": 1.2760458657024336,
+          "n_rows": 42,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 0.9413636707690718,
+          "lo": 0.9172613511448539,
+          "hi": 1.0011572479992092,
+          "n_rows": 42,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.0032414913005120874,
+          "lo": -0.14383126755413564,
+          "hi": 0.1260492802741651,
+          "n_rows": 42,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 1.0581188151176684,
+          "lo": 0.9842155705308583,
+          "hi": 1.113494785860063,
+          "n_rows": 42,
+          "excludes_zero": true
+        }
+      },
+      "identity_clustered_bootstrap": {
+        "block": {
+          "median": 1.0873967854962112,
+          "lo": 0.9199114807133297,
+          "hi": 1.3012235361686444,
+          "n_ids": 14,
+          "n_rows": 42,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 0.9413636707690718,
+          "lo": 0.8996897817578822,
+          "hi": 1.0479561732436466,
+          "n_ids": 14,
+          "n_rows": 42,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.0032414913005120874,
+          "lo": -0.2011857814841844,
+          "hi": 0.19838602548136988,
+          "n_ids": 14,
+          "n_rows": 42,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 1.0581188151176684,
+          "lo": 0.960367984303732,
+          "hi": 1.1256015940641118,
+          "n_ids": 14,
+          "n_rows": 42,
+          "excludes_zero": true
+        }
+      },
+      "sanity_gate_pass": true,
+      "earlier_band_removed": {
+        "median": -0.058118815117668365,
+        "clustered_lo": -0.12560159406411175,
+        "clustered_hi": 0.03963201569626795
+      },
+      "item_ci_matches_paper_3dp": {
+        "block": true,
+        "rescue": true
+      }
+    },
+    {
+      "key": "pythia14b_blind",
+      "label": "Pythia-1.4B (blind band L13-18)",
+      "report": "2026-10-05-e20-nonqwen-families/results/pythia14b_identity-e093b5325d6a/report.json",
+      "mediator_layers": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "seed_layer": 5,
+      "outside_layers": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "n_rows_total": 39,
+      "n_admitted_rows": 34,
+      "n_identities_admitted": 13,
+      "n_identities_in_panel": 14,
+      "identities_with_no_admitted_row": [
+        "owl"
+      ],
+      "rows_per_identity": {
+        "bear": 2,
+        "cat": 3,
+        "deer": 1,
+        "dog": 3,
+        "fox": 2,
+        "horse": 3,
+        "lion": 3,
+        "mouse": 3,
+        "pig": 3,
+        "rabbit": 2,
+        "sheep": 3,
+        "tiger": 3,
+        "wolf": 3
+      },
+      "paper_table2": {
+        "ids_printed": "14*",
+        "rows_printed": 34,
+        "block": [
+          1.294,
+          1.167,
+          1.36
+        ],
+        "rescue": [
+          1.624,
+          1.553,
+          1.782
+        ],
+        "earlier_removed": -0.279,
+        "wrong": -0.224
+      },
+      "published_medians_transcription_matches_analysis_json": true,
+      "sanity_gate": {
+        "block": {
+          "published_median": 1.2943021343581353,
+          "recomputed_median": 1.2943021343581353,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "rescue": {
+          "published_median": 1.6238607024195766,
+          "recomputed_median": 1.6238607024195766,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "wrong": {
+          "published_median": -0.2235312806548902,
+          "recomputed_median": -0.2235312806548902,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "outside": {
+          "published_median": 1.279090078606142,
+          "recomputed_median": 1.279090078606142,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        }
+      },
+      "item_bootstrap": {
+        "block": {
+          "median": 1.2943021343581353,
+          "lo": 1.1668778776448974,
+          "hi": 1.359806164088647,
+          "n_rows": 34,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 1.6238607024195766,
+          "lo": 1.5531667474507211,
+          "hi": 1.7823476335814077,
+          "n_rows": 34,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.2235312806548902,
+          "lo": -0.3347102366611871,
+          "hi": -0.07810946683937887,
+          "n_rows": 34,
+          "excludes_zero": true
+        },
+        "outside": {
+          "median": 1.279090078606142,
+          "lo": 1.2190486965714875,
+          "hi": 1.3746514645234582,
+          "n_rows": 34,
+          "excludes_zero": true
+        }
+      },
+      "identity_clustered_bootstrap": {
+        "block": {
+          "median": 1.2943021343581353,
+          "lo": 1.112913413318452,
+          "hi": 1.383931802026841,
+          "n_ids": 13,
+          "n_rows": 34,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 1.6238607024195766,
+          "lo": 1.5288654509602424,
+          "hi": 1.8152647611065895,
+          "n_ids": 13,
+          "n_rows": 34,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.2235312806548902,
+          "lo": -0.3507219685869115,
+          "hi": 0.09903077205660248,
+          "n_ids": 13,
+          "n_rows": 34,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 1.279090078606142,
+          "lo": 1.1911459259792252,
+          "hi": 1.4048670328373265,
+          "n_ids": 13,
+          "n_rows": 34,
+          "excludes_zero": true
+        }
+      },
+      "sanity_gate_pass": true,
+      "earlier_band_removed": {
+        "median": -0.2790900786061421,
+        "clustered_lo": -0.4048670328373265,
+        "clustered_hi": -0.1911459259792252
+      },
+      "item_ci_matches_paper_3dp": {
+        "block": true,
+        "rescue": true
+      }
+    },
+    {
+      "key": "phi2_blind",
+      "label": "Phi-2 (blind band L14-21)",
+      "report": "2026-10-05-e20-nonqwen-families/results/phi2_identity-fb1e48741857/report.json",
+      "mediator_layers": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "seed_layer": 4,
+      "outside_layers": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "n_rows_total": 42,
+      "n_admitted_rows": 41,
+      "n_identities_admitted": 14,
+      "n_identities_in_panel": 14,
+      "identities_with_no_admitted_row": [],
+      "rows_per_identity": {
+        "bear": 3,
+        "cat": 3,
+        "deer": 2,
+        "dog": 3,
+        "fox": 3,
+        "horse": 3,
+        "lion": 3,
+        "mouse": 3,
+        "owl": 3,
+        "pig": 3,
+        "rabbit": 3,
+        "sheep": 3,
+        "tiger": 3,
+        "wolf": 3
+      },
+      "paper_table2": {
+        "ids_printed": "14*",
+        "rows_printed": 41,
+        "block": [
+          0.033,
+          -0.034,
+          0.058
+        ],
+        "rescue": [
+          0.642,
+          0.578,
+          0.709
+        ],
+        "earlier_removed": 0.104,
+        "wrong": -0.249
+      },
+      "published_medians_transcription_matches_analysis_json": true,
+      "sanity_gate": {
+        "block": {
+          "published_median": 0.03308191746475556,
+          "recomputed_median": 0.03308191746475556,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "rescue": {
+          "published_median": 0.6418326205495452,
+          "recomputed_median": 0.6418326205495452,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "wrong": {
+          "published_median": -0.24860803200518175,
+          "recomputed_median": -0.24860803200518175,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "outside": {
+          "published_median": 0.8963128622576289,
+          "recomputed_median": 0.8963128622576289,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        }
+      },
+      "item_bootstrap": {
+        "block": {
+          "median": 0.03308191746475556,
+          "lo": -0.033776003582868606,
+          "hi": 0.05813874827917942,
+          "n_rows": 41,
+          "excludes_zero": false
+        },
+        "rescue": {
+          "median": 0.6418326205495452,
+          "lo": 0.5784187996266263,
+          "hi": 0.709048110922051,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.24860803200518175,
+          "lo": -0.30441171035947234,
+          "hi": -0.030880281898749685,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "outside": {
+          "median": 0.8963128622576289,
+          "lo": 0.8566002439964667,
+          "hi": 0.9331194095120084,
+          "n_rows": 41,
+          "excludes_zero": true
+        }
+      },
+      "identity_clustered_bootstrap": {
+        "block": {
+          "median": 0.03308191746475556,
+          "lo": -0.11249639350983623,
+          "hi": 0.061960192788871445,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": false
+        },
+        "rescue": {
+          "median": 0.6418326205495452,
+          "lo": 0.5781307047876477,
+          "hi": 0.7099436455275648,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.24860803200518175,
+          "lo": -0.309282757443493,
+          "hi": 0.026350274925122222,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 0.8963128622576289,
+          "lo": 0.8566002439964667,
+          "hi": 0.939666363168536,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": true
+        }
+      },
+      "sanity_gate_pass": true,
+      "earlier_band_removed": {
+        "median": 0.10368713774237115,
+        "clustered_lo": 0.06033363683146398,
+        "clustered_hi": 0.14339975600353327
+      },
+      "item_ci_matches_paper_3dp": {
+        "block": true,
+        "rescue": true
+      }
+    },
+    {
+      "key": "phi2_causal",
+      "label": "Phi-2 (causal band L21-28)",
+      "report": "2026-10-05-e20-causal-band-phi2-gpt2xl/results/phi2_causal-44dad3c44dcb/report.json",
+      "mediator_layers": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "seed_layer": 4,
+      "outside_layers": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "n_rows_total": 42,
+      "n_admitted_rows": 41,
+      "n_identities_admitted": 14,
+      "n_identities_in_panel": 14,
+      "identities_with_no_admitted_row": [],
+      "rows_per_identity": {
+        "bear": 3,
+        "cat": 3,
+        "deer": 2,
+        "dog": 3,
+        "fox": 3,
+        "horse": 3,
+        "lion": 3,
+        "mouse": 3,
+        "owl": 3,
+        "pig": 3,
+        "rabbit": 3,
+        "sheep": 3,
+        "tiger": 3,
+        "wolf": 3
+      },
+      "paper_table2": {
+        "ids_printed": "14**",
+        "rows_printed": 41,
+        "block": [
+          0.485,
+          0.402,
+          0.517
+        ],
+        "rescue": [
+          0.862,
+          0.789,
+          0.942
+        ],
+        "earlier_removed": 0.017,
+        "wrong": -0.177
+      },
+      "published_medians_transcription_matches_analysis_json": true,
+      "sanity_gate": {
+        "block": {
+          "published_median": 0.48502397603294933,
+          "recomputed_median": 0.48502397603294933,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "rescue": {
+          "published_median": 0.8622341868002774,
+          "recomputed_median": 0.8622341868002774,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "wrong": {
+          "published_median": -0.17681567765850834,
+          "recomputed_median": -0.17681567765850834,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "outside": {
+          "published_median": 0.9828356976315173,
+          "recomputed_median": 0.9828356976315173,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        }
+      },
+      "item_bootstrap": {
+        "block": {
+          "median": 0.48502397603294933,
+          "lo": 0.4016214009218037,
+          "hi": 0.5165605954024525,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 0.8622341868002774,
+          "lo": 0.788858557990853,
+          "hi": 0.941673191730726,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.17681567765850834,
+          "lo": -0.2544276110330841,
+          "hi": -0.02416808033000776,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "outside": {
+          "median": 0.9828356976315173,
+          "lo": 0.9371369141863027,
+          "hi": 1.0375654909272385,
+          "n_rows": 41,
+          "excludes_zero": true
+        }
+      },
+      "identity_clustered_bootstrap": {
+        "block": {
+          "median": 0.48502397603294933,
+          "lo": 0.36620109034806975,
+          "hi": 0.5238973325360706,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 0.8622341868002774,
+          "lo": 0.7873191384642101,
+          "hi": 0.9759570296055963,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": -0.17681567765850834,
+          "lo": -0.2719042003578107,
+          "hi": 0.06207564148390969,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 0.9828356976315173,
+          "lo": 0.9323140815448206,
+          "hi": 1.1198928906933228,
+          "n_ids": 14,
+          "n_rows": 41,
+          "excludes_zero": true
+        }
+      },
+      "sanity_gate_pass": true,
+      "earlier_band_removed": {
+        "median": 0.017164302368482653,
+        "clustered_lo": -0.11989289069332276,
+        "clustered_hi": 0.06768591845517935
+      },
+      "item_ci_matches_paper_3dp": {
+        "block": true,
+        "rescue": true
+      }
+    },
+    {
+      "key": "gpt2xl_blind",
+      "label": "GPT-2 XL (blind band L36-47)",
+      "report": "2026-10-05-e20-nonqwen-families/results/gpt2xl_identity-3c01953f57c1/report.json",
+      "mediator_layers": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "seed_layer": 12,
+      "outside_layers": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "n_rows_total": 42,
+      "n_admitted_rows": 37,
+      "n_identities_admitted": 13,
+      "n_identities_in_panel": 14,
+      "identities_with_no_admitted_row": [
+        "owl"
+      ],
+      "rows_per_identity": {
+        "bear": 2,
+        "cat": 3,
+        "deer": 2,
+        "dog": 3,
+        "fox": 3,
+        "horse": 3,
+        "lion": 3,
+        "mouse": 3,
+        "pig": 3,
+        "rabbit": 3,
+        "sheep": 3,
+        "tiger": 3,
+        "wolf": 3
+      },
+      "paper_table2": {
+        "ids_printed": "14*",
+        "rows_printed": 37,
+        "block": [
+          0.16,
+          0.105,
+          0.195
+        ],
+        "rescue": [
+          0.658,
+          0.62,
+          0.688
+        ],
+        "earlier_removed": 0.364,
+        "wrong": 0.095
+      },
+      "published_medians_transcription_matches_analysis_json": true,
+      "sanity_gate": {
+        "block": {
+          "published_median": 0.16008283390867914,
+          "recomputed_median": 0.16008283390867914,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "rescue": {
+          "published_median": 0.6577653146339988,
+          "recomputed_median": 0.6577653146339988,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "wrong": {
+          "published_median": 0.09472055274490727,
+          "recomputed_median": 0.09472055274490727,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "outside": {
+          "published_median": 0.6356442287980252,
+          "recomputed_median": 0.6356442287980252,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        }
+      },
+      "item_bootstrap": {
+        "block": {
+          "median": 0.16008283390867914,
+          "lo": 0.10530357912985101,
+          "hi": 0.19454084926296936,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 0.6577653146339988,
+          "lo": 0.6200877014963139,
+          "hi": 0.6878172341911613,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": 0.09472055274490727,
+          "lo": 0.028194598289366046,
+          "hi": 0.12520801094027156,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "outside": {
+          "median": 0.6356442287980252,
+          "lo": 0.4970028398573087,
+          "hi": 0.6634643344183645,
+          "n_rows": 37,
+          "excludes_zero": true
+        }
+      },
+      "identity_clustered_bootstrap": {
+        "block": {
+          "median": 0.16008283390867914,
+          "lo": 0.09162924372688877,
+          "hi": 0.20542421466681787,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 0.6577653146339988,
+          "lo": 0.5986456356495198,
+          "hi": 0.7079348142461491,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": 0.09472055274490727,
+          "lo": -0.016551061642028776,
+          "hi": 0.1427611576020311,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 0.6356442287980252,
+          "lo": 0.4785904634167963,
+          "hi": 0.6754292193301746,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": true
+        }
+      },
+      "sanity_gate_pass": true,
+      "earlier_band_removed": {
+        "median": 0.3643557712019748,
+        "clustered_lo": 0.32457078066982537,
+        "clustered_hi": 0.5214095365832037
+      },
+      "item_ci_matches_paper_3dp": {
+        "block": true,
+        "rescue": true
+      }
+    },
+    {
+      "key": "gpt2xl_causal",
+      "label": "GPT-2 XL (causal band L31-42)",
+      "report": "2026-10-05-e20-causal-band-phi2-gpt2xl/results/gpt2xl_causal-9b2004c8795d/report.json",
+      "mediator_layers": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "seed_layer": 12,
+      "outside_layers": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "n_rows_total": 42,
+      "n_admitted_rows": 37,
+      "n_identities_admitted": 13,
+      "n_identities_in_panel": 14,
+      "identities_with_no_admitted_row": [
+        "owl"
+      ],
+      "rows_per_identity": {
+        "bear": 2,
+        "cat": 3,
+        "deer": 2,
+        "dog": 3,
+        "fox": 3,
+        "horse": 3,
+        "lion": 3,
+        "mouse": 3,
+        "pig": 3,
+        "rabbit": 3,
+        "sheep": 3,
+        "tiger": 3,
+        "wolf": 3
+      },
+      "paper_table2": {
+        "ids_printed": "14**",
+        "rows_printed": 37,
+        "block": [
+          0.888,
+          0.829,
+          1.022
+        ],
+        "rescue": [
+          1.203,
+          1.097,
+          1.27
+        ],
+        "earlier_removed": -0.178,
+        "wrong": 0.046
+      },
+      "published_medians_transcription_matches_analysis_json": true,
+      "sanity_gate": {
+        "block": {
+          "published_median": 0.8877219137407704,
+          "recomputed_median": 0.8877219137407704,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "rescue": {
+          "published_median": 1.2026269897471085,
+          "recomputed_median": 1.2026269897471085,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "wrong": {
+          "published_median": 0.046230175558462205,
+          "recomputed_median": 0.046230175558462205,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        },
+        "outside": {
+          "published_median": 1.177784136302133,
+          "recomputed_median": 1.177784136302133,
+          "abs_diff": 0.0,
+          "match_1e6": true
+        }
+      },
+      "item_bootstrap": {
+        "block": {
+          "median": 0.8877219137407704,
+          "lo": 0.8287416143403828,
+          "hi": 1.022267303272983,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 1.2026269897471085,
+          "lo": 1.0971809719000567,
+          "hi": 1.2697993259960385,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": 0.046230175558462205,
+          "lo": -0.037548902377296293,
+          "hi": 0.18267111669638483,
+          "n_rows": 37,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 1.177784136302133,
+          "lo": 1.12329586833272,
+          "hi": 1.2164754603471315,
+          "n_rows": 37,
+          "excludes_zero": true
+        }
+      },
+      "identity_clustered_bootstrap": {
+        "block": {
+          "median": 0.8877219137407704,
+          "lo": 0.7530252442008352,
+          "hi": 1.0475820097094413,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "rescue": {
+          "median": 1.2026269897471085,
+          "lo": 1.055479183173973,
+          "hi": 1.2813250449902536,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": true
+        },
+        "wrong": {
+          "median": 0.046230175558462205,
+          "lo": -0.03764233759926256,
+          "hi": 0.23481600788230766,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": false
+        },
+        "outside": {
+          "median": 1.177784136302133,
+          "lo": 1.106384790582672,
+          "hi": 1.226166524944921,
+          "n_ids": 13,
+          "n_rows": 37,
+          "excludes_zero": true
+        }
+      },
+      "sanity_gate_pass": true,
+      "earlier_band_removed": {
+        "median": -0.17778413630213308,
+        "clustered_lo": -0.22616652494492095,
+        "clustered_hi": -0.10638479058267203
+      },
+      "item_ci_matches_paper_3dp": {
+        "block": true,
+        "rescue": true
+      }
+    }
+  ],
+  "sanity_gate_all_pass": true
+}

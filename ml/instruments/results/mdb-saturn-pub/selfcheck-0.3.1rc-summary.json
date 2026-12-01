@@ -1,0 +1,164 @@
+{
+ "schema": "mdb-release-selfcheck-summary-v1",
+ "question": "Does port stepping still hold on a real model at the mdb 0.3.1 release candidate, with the 2026-11-13 settings?",
+ "job_id": "job-638ef55ec032",
+ "date": "2026-11-30",
+ "source": {
+  "repository": "saturn-pub",
+  "commit": "bb63af13d042e2f2fcc0458c6e27fac534b354a1",
+  "branch": "release-prep-0.3.1 (not pushed)",
+  "mdb_version": "0.3.1",
+  "saturn_pub_version": "0.4.4",
+  "payload": "git archive of src and packages/mdb/src, imported via PYTHONPATH"
+ },
+ "command": "python -m mdb.engine.selfcheck --model Qwen2.5-1.5B --dtype bf16 --device cuda --prompt 'Weather: freezing\\nDescription:' --generate 2 --out q1.json (after a tiny qwen2/qwen3 smoke gate on cuda, both passed)",
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 4080",
+  "device": "cuda:0",
+  "dtype": "torch.bfloat16",
+  "attention": "eager",
+  "python": "3.14.6",
+  "torch": "2.13.0+cu130",
+  "transformers": "5.13.1",
+  "torch_num_threads": 4,
+  "model": "Qwen2.5-1.5B",
+  "model_identity": "2d3e6bf07ae9ac2e6848ff768834c6d62929ff4479f70582265e69347e66b522",
+  "scheduler": "mrun, priority 70, timeout 900 s, vram 4500 MB, ram 6000 MB"
+ },
+ "job_result": {
+  "elapsed_s": 16.35,
+  "peak_rss_mb": 1960.3,
+  "peak_vram_mb": 3622.0,
+  "returncode": 0
+ },
+ "headline": {
+  "passed": true,
+  "stop_probes": 504,
+  "stop_probe_mismatches": 0,
+  "state_changed_by_probe": 0,
+  "replica_checks_equal": "56/56",
+  "transitions": 66,
+  "receipts_byte_identical": true,
+  "cut_fingerprints_identical": true,
+  "logits_byte_identical": true,
+  "observed_vs_expected_layer_calls": "56/56",
+  "rewind_identical": {
+   "mid_layer": true,
+   "token_boundary": true
+  },
+  "reverse_steps": [
+   "t7.sample",
+   "t7.logits",
+   "t7.fn"
+  ],
+  "max_abs_logit_diff_vs_one_hf_full_forward": 0.25,
+  "generated_tokens": [
+   576,
+   9104
+  ],
+  "median_ms": {
+   "checkpoint": 0.024,
+   "layer_commit_plain": 2.462,
+   "port_step": 1.938,
+   "probe_full_layer": 1.915,
+   "probe_stop": 1.52,
+   "restore": 3.621,
+   "reverse_port_step": 3.607,
+   "token_generate_plain": 87.145,
+   "token_step_run": 93.372,
+   "transition_observed": 2.814,
+   "transition_plain": 2.383,
+   "until": 44.496
+  }
+ },
+ "comparison_2026_11_13": {
+  "job-eb4248434df4 (source 69818dca; the run recorded in saturn-lab results/engine-q1-20261113/run.json)": {
+   "passed": true,
+   "stop_probes": 504,
+   "stop_probe_mismatches": 0,
+   "state_changed_by_probe": 0,
+   "replica_checks_equal": "56/56",
+   "transitions": 66,
+   "receipts_byte_identical": true,
+   "cut_fingerprints_identical": true,
+   "logits_byte_identical": true,
+   "observed_vs_expected_layer_calls": "56/56",
+   "rewind_identical": {
+    "mid_layer": true,
+    "token_boundary": true
+   },
+   "reverse_steps": [
+    "t7.sample",
+    "t7.logits",
+    "t7.fn"
+   ],
+   "max_abs_logit_diff_vs_one_hf_full_forward": 0.3125,
+   "generated_tokens": [
+    576,
+    9104
+   ],
+   "median_ms": {
+    "checkpoint": 0.016,
+    "layer_commit_plain": 14.514,
+    "port_step": 4.329,
+    "probe_full_layer": 4.464,
+    "probe_stop": 3.986,
+    "restore": 11.531,
+    "reverse_port_step": 15.27,
+    "token_generate_plain": 493.919,
+    "token_step_run": 611.169,
+    "transition_observed": 14.647,
+    "transition_plain": 14.317,
+    "until": 274.975
+   }
+  },
+  "job-301fd6de7034 (source b440ac6; same directory, later rerun)": {
+   "passed": true,
+   "stop_probes": 504,
+   "stop_probe_mismatches": 0,
+   "state_changed_by_probe": 0,
+   "replica_checks_equal": "56/56",
+   "transitions": 66,
+   "receipts_byte_identical": true,
+   "cut_fingerprints_identical": true,
+   "logits_byte_identical": true,
+   "observed_vs_expected_layer_calls": "56/56",
+   "rewind_identical": {
+    "mid_layer": true,
+    "token_boundary": true
+   },
+   "reverse_steps": [
+    "t7.sample",
+    "t7.logits",
+    "t7.fn"
+   ],
+   "max_abs_logit_diff_vs_one_hf_full_forward": 0.25,
+   "generated_tokens": [
+    576,
+    9104
+   ],
+   "median_ms": {
+    "checkpoint": 0.016,
+    "layer_commit_plain": 5.172,
+    "port_step": 2.783,
+    "probe_full_layer": 2.659,
+    "probe_stop": 2.38,
+    "restore": 4.814,
+    "reverse_port_step": 4.243,
+    "token_generate_plain": 189.402,
+    "token_step_run": 212.74,
+    "transition_observed": 5.543,
+    "transition_plain": 5.181,
+    "until": 96.415
+   }
+  }
+ },
+ "labels": {
+  "default": "measured",
+  "comparison_2026_11_13": "copied from the saturn-lab result files named"
+ },
+ "notes": [
+  "Same model identity, prompt, dtype, device, torch and transformers as both 2026-11-13 runs; the selfcheck module's checks are the same functions.",
+  "Timings are medians from one run each; the cause of the timing differences between runs was not measured, so they are not attributed to code changes."
+ ]
+}

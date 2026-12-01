@@ -1,0 +1,120 @@
+{
+ "figure": "fig6-blind-band-families.png",
+ "interval_source": "identity_clustered_bootstrap",
+ "job_id": "job-8210409953ad",
+ "inputs": [
+  {
+   "file": "clustered_intervals.json",
+   "sha256": "95e7d1d5be12c68bcf1cd4627030023326fd1b111cb51bc8592aead7d82446c9",
+   "producer_job_id": "job-13192b495056",
+   "n_boot": 10000,
+   "seed": 0
+  }
+ ],
+ "script": {
+  "name": "fig6_blind_band_families.py",
+  "sha256": "22e7099c95e55958aa8a825e11499f90d512942531266ac2c3165c851b410af1"
+ },
+ "output_sha256": "fcbd732b13eb69d5cfe5c6318d19dc0ab29a84b8ad3b68597e06c95e3f17c778",
+ "runtime": {
+  "python": "3.14.6",
+  "numpy": "2.5.1",
+  "matplotlib": "3.11.0",
+  "machine": "x86_64",
+  "system": "Linux"
+ },
+ "plotted": {
+  "olmo2": {
+   "block_removed": {
+    "median": 1.0873967854962112,
+    "lo": 0.9199114807133297,
+    "hi": 1.3012235361686444,
+    "n_ids": 14,
+    "n_rows": 42
+   },
+   "rescue_recovered": {
+    "median": 0.9413636707690718,
+    "lo": 0.8996897817578822,
+    "hi": 1.0479561732436466,
+    "n_ids": 14,
+    "n_rows": 42
+   },
+   "wrong_identity_retained": {
+    "median": -0.0032414913005120874,
+    "lo": -0.2011857814841844,
+    "hi": 0.19838602548136988,
+    "n_ids": 14,
+    "n_rows": 42
+   }
+  },
+  "pythia14b": {
+   "block_removed": {
+    "median": 1.2943021343581353,
+    "lo": 1.112913413318452,
+    "hi": 1.383931802026841,
+    "n_ids": 13,
+    "n_rows": 34
+   },
+   "rescue_recovered": {
+    "median": 1.6238607024195766,
+    "lo": 1.5288654509602424,
+    "hi": 1.8152647611065895,
+    "n_ids": 13,
+    "n_rows": 34
+   },
+   "wrong_identity_retained": {
+    "median": -0.2235312806548902,
+    "lo": -0.3507219685869115,
+    "hi": 0.09903077205660248,
+    "n_ids": 13,
+    "n_rows": 34
+   }
+  },
+  "phi2": {
+   "block_removed": {
+    "median": 0.03308191746475556,
+    "lo": -0.11249639350983623,
+    "hi": 0.061960192788871445,
+    "n_ids": 14,
+    "n_rows": 41
+   },
+   "rescue_recovered": {
+    "median": 0.6418326205495452,
+    "lo": 0.5781307047876477,
+    "hi": 0.7099436455275648,
+    "n_ids": 14,
+    "n_rows": 41
+   },
+   "wrong_identity_retained": {
+    "median": -0.24860803200518175,
+    "lo": -0.309282757443493,
+    "hi": 0.026350274925122222,
+    "n_ids": 14,
+    "n_rows": 41
+   }
+  },
+  "gpt2xl": {
+   "block_removed": {
+    "median": 0.16008283390867914,
+    "lo": 0.09162924372688877,
+    "hi": 0.20542421466681787,
+    "n_ids": 13,
+    "n_rows": 37
+   },
+   "rescue_recovered": {
+    "median": 0.6577653146339988,
+    "lo": 0.5986456356495198,
+    "hi": 0.7079348142461491,
+    "n_ids": 13,
+    "n_rows": 37
+   },
+   "wrong_identity_retained": {
+    "median": 0.09472055274490727,
+    "lo": -0.016551061642028776,
+    "hi": 0.1427611576020311,
+    "n_ids": 13,
+    "n_rows": 37
+   }
+  }
+ }
+}
