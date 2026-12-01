@@ -151,6 +151,7 @@ With $c=12$ and $s=+1$, (g) is exactly [CG] Eq. (18), signs included. With $c=12
 - **The Pontryagin constraint.** The constraint of [YS], ${}^*RR=0$, is homogeneous, so its consequence $\Psi_{\rm CPM}=0$ for $\ell\ge2$, and the relation between $h_{r,t}$ and $h_{t,r}$ that follows, are unchanged. So is the statement that the constraint involves only axial modes.
 - **The sourced scalar field.** Where (YS 30) acts as a source, its strength is overstated by a factor of 2. This applies to Eq. (73) and its harmonic form, Eq. (B2), in the analysis with a background scalar field. For given metric perturbations, the scalar perturbation sourced through the right side of (B2) is half of what the printed coefficient implies.
 - **Later work.** The later dynamical Chern–Simons equations of [CG] and [MPCG] were derived independently and carry coefficients consistent with the corrected value (Sec. 5.1).
+- **Review.** S. Alexander and N. Yunes, *Chern–Simons modified general relativity*, Phys. Rept. 480 (2009) 1, arXiv:0907.2562v3, reprints (YS 29) and (YS 30) as its Eqs. (158) and (159), with the coefficients $96$ and $-24$ and with the same definition of ${}^*RR$, including the factor $\tfrac12$ (its Eqs. (6)–(7)). The same factor of 2 applies there if its harmonic conventions are those of [YS]; the review refers to earlier work for them, and we have not checked them separately.
 
 ## 7. References
 

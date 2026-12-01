@@ -38,7 +38,7 @@ The $(2,0)$ and $(1,1)$ reducible entries are $0$.
 **Source.** H. Gies and F. Karbstein, *An addendum to the Heisenberg–Euler effective action beyond one loop*, arXiv:1612.07251, published as JHEP 03 (2017) 108. Equation numbers below are those of the arXiv versions.
 
 - In arXiv versions v1–v3, Eq. (32) reads $\mathcal L^{2\text{-loop}}_{\mathrm{HE}}\big|_{1\mathrm{PR}}=\frac{\partial\mathcal L^{1\text{-loop}}_{\mathrm{HE}}}{\partial F^{\mu\nu}}\frac{\partial\mathcal L^{1\text{-loop}}_{\mathrm{HE}}}{\partial F_{\mu\nu}}=\mathcal F\big[(\partial_{\mathcal F}\mathcal L)^2-(\partial_{\mathcal G}\mathcal L)^2\big]+2\mathcal G\,\partial_{\mathcal F}\mathcal L\,\partial_{\mathcal G}\mathcal L$. Eq. (47) reads $\Gamma^{2\text{-loop}}_{\mathrm{HE}}\big|_{1\mathrm{PR}}=\int_pj^\mu(p)D_{\mu\nu}(p)j^\nu(-p)$.
-- The v4 comment reads: "Eqs. (32), (35), (39), (47), (48), (50) and (B7) corrected by a factor of 1/2 missing in the previous and the published versions". In v4 and v5, Eq. (47) reads $\Gamma^{2\text{-loop}}_{\mathrm{HE}}\big|_{1\mathrm{PR}}=\frac12\int_pj^\mu(p)D_{\mu\nu}(p)j^\nu(-p)$, and Eq. (32) reads
+- Version 4 was posted in December 2020, after EHS's paper (July 2018). The v4 comment reads: "Eqs. (32), (35), (39), (47), (48), (50) and (B7) corrected by a factor of 1/2 missing in the previous and the published versions". In v4 and v5, Eq. (47) reads $\Gamma^{2\text{-loop}}_{\mathrm{HE}}\big|_{1\mathrm{PR}}=\frac12\int_pj^\mu(p)D_{\mu\nu}(p)j^\nu(-p)$, and Eq. (32) reads
 
 $$\mathcal L^{2\text{-loop}}_{\mathrm{HE}}\big|_{1\mathrm{PR}}=\frac12\frac{\partial\mathcal L^{1\text{-loop}}_{\mathrm{HE}}}{\partial F^{\mu\nu}}\frac{\partial\mathcal L^{1\text{-loop}}_{\mathrm{HE}}}{\partial F_{\mu\nu}}=\frac12\mathcal F\Big[\Big(\frac{\partial\mathcal L}{\partial\mathcal F}\Big)^2-\Big(\frac{\partial\mathcal L}{\partial\mathcal G}\Big)^2\Big]+\mathcal G\,\frac{\partial\mathcal L}{\partial\mathcal F}\frac{\partial\mathcal L}{\partial\mathcal G}.$$
 
@@ -83,7 +83,7 @@ Entries are $\pi^2$ times the coefficient, with $m=1$. The irreducible columns a
 | (5,0) | 467/4233600 | 467/8467200 | 4219/529200 | 67037/8467200 | −0.69% |
 | (4,1) | −12241/38102400 | −12241/76204800 | −12193/2381400 | −75587/15240960 | −3.14% |
 | (3,2) | 14837/2721600 | 14837/5443200 | −786509/2041200 | −6336583/16329600 | +0.71% |
-| (4,0) | 1/10080 | 1/20160 | 323/57600 | 249/44800 | −0.89% |
+| (4,0) | 1/10080 | 1/20160 | 323/57600 | 249/44800 | −0.88% |
 | (3,1) | 1/22680 | 1/45360 | −151099/6350400 | −50413/2116800 | +0.09% |
 | (2,2) | 703/226800 | 703/453600 | −1659967/12700800 | −1679651/12700800 | +1.19% |
 | (3,0) | 1/7200 | 1/14400 | 107/14400 | 53/7200 | −0.93% |
@@ -276,7 +276,7 @@ All of the following are reproduced by the listings in Appendix A. A.1 uses exac
 6. S. Evans and J. Rafelski, *Improving Euler–Heisenberg–Schwinger effective action with dressed photons*, arXiv:2306.07887; Acta Phys. Pol. A 143 (2023) S13, DOI 10.12693/APhysPolA.143.S13. Eq. (24).
 7. S. Evans and J. Rafelski, *Everlasting interaction: polarization summation without a Landau pole*, arXiv:2311.00891; Phys. Rev. D 110 (2024) 036012, DOI 10.1103/PhysRevD.110.036012.
 8. S. Evans and J. Rafelski, *Comment on "All-loop result for the strong magnetic field limit of the Heisenberg–Euler effective Lagrangian"*, arXiv:2403.09745.
-9. F. Karbstein, *An all-loop result for the strong magnetic field limit of the Heisenberg–Euler effective Lagrangian*, arXiv:1903.06998; Phys. Rev. Lett. 122 (2019) 211602, DOI 10.1103/PhysRevLett.122.211602. The paper commented on in Ref. 8.
+9. F. Karbstein, *An all-loop result for the strong magnetic field limit of the Heisenberg–Euler effective Lagrangian*, arXiv:1903.06998; Phys. Rev. Lett. 122 (2019) 211602, DOI 10.1103/PhysRevLett.122.211602; erratum Phys. Rev. Lett. 133 (2024) 199902, DOI 10.1103/PhysRevLett.133.199902. The paper commented on in Ref. 8.
 
 ## Appendix A. Listings
 

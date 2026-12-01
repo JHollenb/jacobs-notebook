@@ -28,7 +28,7 @@ where $\underline h$ is the precessing effective-one-body model pSEOBNRv5PHM. Th
 
 $$\Delta_f=\big|\delta f^{(1)}-\delta f^{(2)}\big|,\qquad\Delta_\tau=\big|\delta\tau^{(1)}-\delta\tau^{(2)}\big|.\qquad\text{(3)}$$
 
-Branch 1 is defined as the louder one, and "the labels (1) and (2) serve only to distinguish the two branches and should not be interpreted as axial and polar parity sectors."
+Branch 1 is defined as the louder one, and "the labels (1) and (2) serve only to distinguish the two branches and should not be interpreted as axial and polar parity sectors, nor as the plus and cross GW polarizations."
 
 ### 1.2 The prior and its stated rationale
 
@@ -109,7 +109,7 @@ Take a single damped sinusoid with quality factor $Q=\pi f\tau=3.3$ as the true 
 | 20 | 0.41 | 0.74 |
 | 30 | 0.26 | 0.72 |
 
-The prior alone gives 0.81. Under the linear prior the data appear to bound the frequency of a branch the source did not excite, and the bound tightens with $\rho$. The source, however, is equally consistent with any value of that frequency. This is a toy, not a reanalysis: the paper's model varies both branches, the merger and the remnant parameters, and combines events.
+The prior alone gives 0.82. Under the linear prior the data appear to bound the frequency of a branch the source did not excite, and the bound tightens with $\rho$. The source, however, is equally consistent with any value of that frequency. This is a toy, not a reanalysis: the paper's model varies both branches, the merger and the remnant parameters, and combines events.
 
 ## 5. Independent checks
 
@@ -127,7 +127,7 @@ It runs in under 10 s.
 ## 6. Impact
 
 - **Within the model.** The bound on $\Delta_f$ within model (1) and its prior stands as reported.
-- **Aligned-spin events.** In the theory mapping, events whose sources are close to reflection-symmetric contribute a constraint on the mirror-odd $(2,2,0)$ branch that comes from the prior on $\delta A$, not from the data. The assignment of branches to parities, averaged with equal weight, does not change this.
+- **Aligned-spin events.** In the theory mapping, events whose sources are close to reflection-symmetric contribute a constraint on the mirror-odd $(2,2,0)$ branch that is set by the prior on $\delta A$ rather than by the data: for an exactly reflection-symmetric source the likelihood does not depend on that branch. The assignment of branches to parities, averaged with equal weight, does not change this.
 - **Size of the effect on Table II.** How much this changes the coupling-length bounds depends on how much precession each event has, and on the polar-led corrections $\Omega_{\rm P}(a)$ at the observed remnant spins. Neither is evaluated here.
 - **A test that follows the reflection rule.** Such a test would set the mirror-odd fraction from the precession geometry of each event rather than through a free $\delta A$. For near-aligned events it would also let the axial $(2,\pm1,0)$ frequency vary, since that mode carries the leading axial $\ell=2$ signature.
 
