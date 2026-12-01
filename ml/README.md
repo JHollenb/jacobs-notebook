@@ -26,3 +26,7 @@ Each topic directory holds its papers at the top level, with each paper's code (
 ## memory-planes
 
 - [Exact-Address Memory Planes for Short-Window Transformers: Multi-View Retrieval Heads, Match-Length Attention, and Frozen-Model Attachment](memory-planes/exact-address-memory-planes.md)
+
+## pan
+
+- [Phase Accumulator Networks: Building the Grokking Clock Into the Architecture, and What It Led To](pan/phase-accumulator-networks.md)

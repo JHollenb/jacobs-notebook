@@ -1,0 +1,76 @@
+{
+  "experiment": "compare",
+  "n_runs": 2,
+  "provenance": {
+    "timestamp": "2026-06-13T03:33:23",
+    "hostname": "Jakes-MacBook-Pro.local",
+    "platform": "macOS-15.6-arm64-arm-64bit",
+    "python": "3.11.13",
+    "torch": "2.11.0",
+    "cuda": null,
+    "device": "mps",
+    "git_sha": "216ae26",
+    "cwd": "~/domains/gr-spft-pan",
+    "argv": [
+      "~/domains/gr-spft-pan/src/pan/__main__.py",
+      "experiments/compare.yaml"
+    ]
+  },
+  "files": {
+    "csvs": [
+      {
+        "name": "ablations.csv",
+        "size_bytes": 237
+      },
+      {
+        "name": "curves.csv",
+        "size_bytes": 8137
+      },
+      {
+        "name": "curves_stream.csv",
+        "size_bytes": 5865
+      },
+      {
+        "name": "metrics.csv",
+        "size_bytes": 29420
+      },
+      {
+        "name": "metrics_peaks.csv",
+        "size_bytes": 1607
+      },
+      {
+        "name": "metrics_spectra.csv",
+        "size_bytes": 57669
+      },
+      {
+        "name": "runs.csv",
+        "size_bytes": 680
+      }
+    ],
+    "plots": [
+      {
+        "name": "ablations.png",
+        "size_bytes": 37565
+      },
+      {
+        "name": "curves.png",
+        "size_bytes": 78150
+      },
+      {
+        "name": "param_efficiency.png",
+        "size_bytes": 28395
+      }
+    ],
+    "models": [
+      {
+        "name": "model_pan-157efe34e9.pt",
+        "size_bytes": 9201
+      },
+      {
+        "name": "model_tf-8c07796d92.pt",
+        "size_bytes": 914318
+      }
+    ],
+    "other": []
+  }
+}

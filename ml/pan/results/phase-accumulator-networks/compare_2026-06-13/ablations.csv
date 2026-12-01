@@ -1,0 +1,5 @@
+run_id,intervention,val_acc
+pan-157efe34e9,baseline,0.9900808930397034
+pan-157efe34e9,zero_phase_mixing,0.008613938465714455
+pan-157efe34e9,randomize_frequencies,0.010832680389285088
+pan-157efe34e9,zero_ref_phases,0.00013051422138232738

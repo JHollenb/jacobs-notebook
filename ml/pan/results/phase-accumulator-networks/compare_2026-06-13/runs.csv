@@ -1,0 +1,3 @@
+run_id,experiment,label,p,task_kind,model_kind,k_freqs,d_model,seed,weight_decay,diversity_weight,freq_init,mask_init,n_steps_planned,n_steps_actual,grok_step,grokked,final_val_acc,peak_val_acc,final_train_loss,final_val_loss,elapsed_s,param_count,mode_collapsed
+pan-157efe34e9,compare,pan,113,mod_add,pan,9,128,42,0.01,0.01,fourier,onehot,50000,16200,16200,True,0.9900808930397034,0.9900808930397034,0.9625058174133301,0.951883852481842,79.86001515388489,1319,False
+tf-8c07796d92,compare,tf,113,mod_add,transformer,9,128,42,1.0,0.01,fourier,onehot,50000,4600,4600,True,0.9909945130348206,0.9909945130348206,0.09259776771068573,0.12042390555143356,46.234999895095825,227200,False
