@@ -209,7 +209,7 @@ fraction of the parameter budget. Wall-clock is slower due to an
 unoptimized phase-modulo-add on MPS; in SPF hardware the phase add
 would be a single-cycle integer operation.
 
-![Figure 1 — PAN vs 1-layer transformer on modular addition mod 113 (seed=42). PAN uses 172× fewer parameters and matches peak val_acc within 0.14 pp, at the cost of 5.5× more training steps and ~3.3× wall-clock (the phase modulo-add is unoptimized on MPS).](drafts/figs_v5/fig_s31_param_efficiency.png)
+![Figure 1 — PAN vs 1-layer transformer on modular addition mod 113 (seed=42). PAN uses 172× fewer parameters and matches peak val_acc within 0.14 pp, at the cost of 5.5× more training steps and ~3.3× wall-clock (the phase modulo-add is unoptimized on MPS).](../../images/phase-accumulator-networks/fig_s31_param_efficiency.png)
 
 ### 3.2 Mixing-layer structure at a single grokked seed (P=113, K=9, seed=42)
 
@@ -229,7 +229,7 @@ trained 9×18 phase-mixing matrix. Grokking occurs at step **16,500**
 No component is redundant. Any single-component ablation collapses
 accuracy to near chance.
 
-![Figure 2 — seed=42 ablations. Zeroing phase mixing, randomizing encoder frequencies, or zeroing reference phases each collapses val_acc from 1.00 to < 0.04.](drafts/figs_v5/fig_s32_ablations.png)
+![Figure 2 — seed=42 ablations. Zeroing phase mixing, randomizing encoder frequencies, or zeroing reference phases each collapses val_acc from 1.00 to < 0.04.](../../images/phase-accumulator-networks/fig_s32_ablations.png)
 
 **Mixing-matrix structure.** At termination, 6 of the 9 output
 channels of this seed exhibit a Clock-pair signature — the top-2
@@ -264,7 +264,7 @@ are also load-bearing for §4.1's open question about decoder structure: the
 not simply settling into a Fourier projection, but actively departing from
 one.
 
-![Figure 3 — seed=42 metric trajectories on log-step axis. decoder_fourier_peak_mean peaks at 0.87 at step 2,500 — well before grok at step 16,500 — and decays to 0.41 by step 99,500. gate_linear_acc continues to climb after val_acc saturates.](drafts/figs_v5/fig_s32_decoder_fourier_dynamics.png)
+![Figure 3 — seed=42 metric trajectories on log-step axis. decoder_fourier_peak_mean peaks at 0.87 at step 2,500 — well before grok at step 16,500 — and decays to 0.41 by step 99,500. gate_linear_acc continues to climb after val_acc saturates.](../../images/phase-accumulator-networks/fig_s32_decoder_fourier_dynamics.png)
 
 ### 3.3 Slot census across 20 seeds (P=113, K=9, Fourier init)
 
@@ -304,7 +304,7 @@ on the same task (modular addition via sparse Fourier representation)
 and on structurally similar mixing patterns (Clock-shaped pairs at
 matched frequencies), but on different specific frequency subsets.
 
-![Figure 4 — Slot census across the 14 grokked seeds at P=113, K=9, Fourier init. Panel (a): clock_compliance per seed, mean 0.94, with 7/14 seeds at perfect compliance = 1.00. Panel (b): distribution of active Fourier frequencies per seed (mean 3.79).](drafts/figs_v5/fig_s33_slot_census.png)
+![Figure 4 — Slot census across the 14 grokked seeds at P=113, K=9, Fourier init. Panel (a): clock_compliance per seed, mean 0.94, with 7/14 seeds at perfect compliance = 1.00. Panel (b): distribution of active Fourier frequencies per seed (mean 3.79).](../../images/phase-accumulator-networks/fig_s33_slot_census.png)
 
 ### 3.4 Initialization × K interaction
 
@@ -423,7 +423,7 @@ hypothesis from v3 (ℤ/97ℤ× has order 96 = 2⁵·3 vs ℤ/113ℤ× has order
 subsets suffice) is testable via a focused K-sweep at P=97; we leave
 that to follow-up work, but at K=10 it is not a load-bearing question.
 
-![Figure 6 — Cross-prime generalization at K=10. Panel (a): per-prime grok rate for each encoder initialization. Panel (b): median grok step over grokked seeds. Random init reaches 24/24 across the eight primes; Fourier init leaves 4 failures at P=89, P=113, P=127.](drafts/figs_v5/fig_s35_cross_prime.png)
+![Figure 6 — Cross-prime generalization at K=10. Panel (a): per-prime grok rate for each encoder initialization. Panel (b): median grok step over grokked seeds. Random init reaches 24/24 across the eight primes; Fourier init leaves 4 failures at P=89, P=113, P=127.](../../images/phase-accumulator-networks/fig_s35_cross_prime.png)
 
 ### 3.6 Gate representation is linearly sufficient
 
@@ -475,7 +475,7 @@ holds throughout the post-grok regime: by step 95K, `quant_delta`
 This is the empirical bridge to SPF. Phase quantization does not
 degrade the circuit PAN learns.
 
-![Figure 8 — 16-bit SFP phase quantization at inference preserves val_acc to zero measurable loss on the two fully grokked seeds and 0.3pp on the undertrained seed=456.](drafts/figs_v5/fig_s37_sfp16_quant.png)
+![Figure 8 — 16-bit SFP phase quantization at inference preserves val_acc to zero measurable loss on the two fully grokked seeds and 0.3pp on the undertrained seed=456.](../../images/phase-accumulator-networks/fig_s37_sfp16_quant.png)
 
 ### 3.8 K-sweep reliability: three regimes
 
@@ -538,7 +538,7 @@ The matched K=5 Fourier sweep — the only un-run cell of the §3.4
 table — remains an open measurement. The three-regime structure
 above is otherwise complete on the K range we have surveyed.
 
-![Figure 5 — K-sweep reliability at P=113, combining both encoder initializations. Error bars are Wilson 95% CIs; shaded bands mark the three regimes. Random init dominates the transition band (K=5–10); both inits converge on the plateau (K≥11).](drafts/figs_v5/fig_s34_k_sweep_reliability.png)
+![Figure 5 — K-sweep reliability at P=113, combining both encoder initializations. Error bars are Wilson 95% CIs; shaded bands mark the three regimes. Random init dominates the transition band (K=5–10); both inits converge on the plateau (K≥11).](../../images/phase-accumulator-networks/fig_s34_k_sweep_reliability.png)
 
 ---
 
@@ -588,7 +588,7 @@ projection of the trained decoder onto the gate-induced basis (as
 opposed to the encoder-frequency-induced basis) is the natural
 follow-up.
 
-![Figure 7 — Decoder variants on the two grokked K=9 seeds measured by both the decoder-analysis and decoder-swap experiments (seeds 42, 123; strict same-run comparison). The learned decoder and an optimal linear decoder fit to the gate output both reach ≈0.99 val_acc; substituting a Fourier decoder built from learned encoder frequencies collapses accuracy to near chance (§3.6, §4.1). Seed 789 is omitted because the decoder-swap experiment did not run on it.](drafts/figs_v5/fig_s36_decoder_comparison.png)
+![Figure 7 — Decoder variants on the two grokked K=9 seeds measured by both the decoder-analysis and decoder-swap experiments (seeds 42, 123; strict same-run comparison). The learned decoder and an optimal linear decoder fit to the gate output both reach ≈0.99 val_acc; substituting a Fourier decoder built from learned encoder frequencies collapses accuracy to near chance (§3.6, §4.1). Seed 789 is omitted because the decoder-swap experiment did not run on it.](../../images/phase-accumulator-networks/fig_s36_decoder_comparison.png)
 
 ### 4.2 Extension beyond modular addition
 

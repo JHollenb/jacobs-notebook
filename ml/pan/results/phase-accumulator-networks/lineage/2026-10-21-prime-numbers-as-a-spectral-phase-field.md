@@ -47,7 +47,7 @@ The emerging picture is a sparse arithmetic source examined through structured p
 
 ## Choosing what a sample means
 
-SPF stores a complex value through log magnitude and angular phase. Multiplying represented values adds their phase fields and log magnitudes, subject to the format’s range and numerical rules. The [SPF mathematical definition](../spf/2026-09-30-133152-spf-mathematical-definition.md) describes those operations and their limits.
+SPF stores a complex value through log magnitude and angular phase. Multiplying represented values adds their phase fields and log magnitudes, subject to the format’s range and numerical rules. The SPF mathematical definition describes those operations and their limits.
 
 For the prime experiment, the first choice is what goes along the sample axis. There are several reasonable answers, and they produce different spectra.
 
@@ -102,7 +102,7 @@ $$
 
 Here $\phi(q)$ counts the remainder classes coprime to $q$. The Möbius function $\mu(q)$ supplies a sign according to the number of distinct prime factors, and is zero when $q$ contains a squared prime factor. This established relationship connects prime spectra to the circle method in analytic number theory; [Terence Tao’s explanation](https://terrytao.wordpress.com/2012/05/20/heuristic-limitations-of-the-circle-method/) develops the connection.
 
-![Prime harmonics, matched divisibility controls, the height and angle spectrum, and approximate prime-pair recovery](../images/job-2925bb067e69-job-3790b6d656a8-prime-harmonics.png)
+*(figure not included: Prime harmonics, matched divisibility controls, the height and angle spectrum, and approximate prime-pair recovery)*
 
 *The large spectrum and exact rational-frequency sums use Cartesian references. The two-dimensional spectrum and inverse-transform pair estimates use native packed SPF32 operations. Control error bars show standard deviations across eight seeds.*
 
@@ -132,7 +132,7 @@ We then shuffled the gaps. A global shuffle preserved the exact gap histogram an
 
 For 64-gap windows, the ten-bin power fraction ranged from **50.85% to 60.40%** across eight seeds. The actual prime sequence’s 58.14% lay inside that observed range. Much of the band survived the destruction of fine gap ordering.
 
-![Ordered prime phase spectra compared with counting numbers, a smooth trend, and shuffled prime gaps](../images/job-800bdf590025-prime-phase-ordering.png)
+*(figure not included: Ordered prime phase spectra compared with counting numbers, a smooth trend, and shuffled prime gaps)*
 
 *Native SPF transforms show the ordered sequences and shuffled controls. The smooth-trend curve is a Cartesian reference reconstructed from the retained fitted positions. The fit describes the same data; it is not a predictor evaluated on new primes.*
 
@@ -209,8 +209,8 @@ The corkscrew supplied the first coordinate system. Treating its angles as execu
 
 ## Code and evidence
 
-The [experiment code](../artifacts/prime-spf-2026-10-21/experiment.py), [combined results](../artifacts/prime-spf-2026-10-21/results-combined.json), and [full illustrated report](../artifacts/prime-spf-2026-10-21/report.html) are retained with the post. The [SPF algorithm reference](../spf/SPF_Algorithm_Reference_v0.2.md) defines the word format and numerical operations. The relevant implementation lives in the [tensor header](../../spf-wt-closed-laws/src/spf/tensor/v2.py), [SPFBlockV3](../../spf-wt-closed-laws/src/spf/tensor/v3.py), and [word-plane FFT](../../spf-wt-closed-laws/src/spf/tensor/v02_planes.py).
+The experiment code, combined results, and full illustrated report are retained with the post. The SPF algorithm reference defines the word format and numerical operations. The relevant implementation lives in the tensor header, SPFBlockV3, and word-plane FFT.
 
-The scientific panels ran on CPU through mrun. Native FFT counters reported zero Cartesian fallback conversions; a separate [mechanics check](../artifacts/prime-spf-2026-10-21/native-boundary-check.json) blocked Cartesian decode and NumPy FFT entry points while packed FFT, inverse FFT, and reduction executed. The butterflies still perform numerical log and trigonometric work. These measurements establish the stated execution path and approximation errors, without benchmarking a throughput advantage.
+The scientific panels ran on CPU through mrun. Native FFT counters reported zero Cartesian fallback conversions; a separate mechanics check blocked Cartesian decode and NumPy FFT entry points while packed FFT, inverse FFT, and reduction executed. The butterflies still perform numerical log and trigonometric work. These measurements establish the stated execution path and approximation errors, without benchmarking a throughput advantage.
 
-The [original report](../artifacts/prime-spf-2026-10-21/run-01/results.json) retains an incorrect tensor-header setup: the producer initially assumed an identity phase-ramp matrix where the default is zero. The [corrected run](../artifacts/prime-spf-2026-10-21/run-02/results.json) supplied the matrix explicitly and repeated only the three affected panels. The [gap-order follow-up](../artifacts/prime-spf-2026-10-21/run-03/results.json) retains all eight seeds per control. The figures use the corrected header results, with their provenance recorded alongside the artifacts.
+The original report retains an incorrect tensor-header setup: the producer initially assumed an identity phase-ramp matrix where the default is zero. The corrected run supplied the matrix explicitly and repeated only the three affected panels. The gap-order follow-up retains all eight seeds per control. The figures use the corrected header results, with their provenance recorded alongside the artifacts.

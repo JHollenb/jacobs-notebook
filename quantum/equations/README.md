@@ -16,5 +16,6 @@ Each document is standalone. It quotes a published equation with its source and 
 - [Chester, Dempsey and Pufu, Eq. (B.7): the free-sector subtraction](chester-dempsey-pufu-abjm-eq-b7-free-factor-subtraction.md)
 - [Chester, Dempsey and Pufu, Eq. (2.16) and Tables 7–9: the sign of the mixed-mass quantity](chester-dempsey-pufu-abjm-mixed-mass-derivative-sign.md)
 - [Chester, Dempsey and Pufu, Appendix B: the odd-rank prefactor and the free-energy definition](chester-dempsey-pufu-abjm-appendix-b-slips.md)
+- [Chester, Lee, Pufu and Yacoby, Eq. (C.33): two signs in the singlet channel of the long superblock](chester-lee-pufu-yacoby-long-superblock-a00-signs.md)
 
-Sharpenings of published results that live in the solved section: the SU(2) strong-coupling range ([transfer bound](../solved/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md)) and the stabilizer of Scott's dimension-109 SIC fiducial ([SIC at 109](../solved/a-sic-at-dimension-109-with-golden-clock-zauner-symmetry.md)).
+Sharpenings of published results that live in the solved section: a strong directional isotropy bound for SU(2) lattice Yang–Mills, alongside the published β < 2/9 range ([transfer bound](../solved/strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md)) and the stabilizer of Scott's dimension-109 SIC fiducial ([SIC at 109](../solved/a-sic-at-dimension-109-with-golden-clock-zauner-symmetry.md)).

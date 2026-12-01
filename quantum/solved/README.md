@@ -18,8 +18,12 @@ Each document is standalone. It states the problem, the result and its scope, an
 - [An aligned-spin ringdown selection rule for the $J^4$ extension of Einstein gravity](aligned-spin-ringdown-selection-rule-for-the-j4-einstein-extension.md)
 - [Rich vacuum families for Problem 5 of Panagiotopoulos–Sparling–Christodoulou](rich-vacuum-families-for-psc-problem-5.md)
 - [An $E_\infty$ lower bound for Problem 6 of Panagiotopoulos–Sparling–Christodoulou](an-e-infinity-lower-bound-for-psc-problem-6.md)
+- [Maximal globally hyperbolic vacuum developments form a rich family](maximal-vacuum-developments-form-a-rich-family.md)
+- [Polarization blindness of gravitational-wave detector networks](polarization-blindness-of-gravitational-wave-detector-networks.md)
+- [Positivity of the coupling-even opening stress on a BTZ horizon](btz-opening-stress-positivity.md)
+- [Replica purity ratio and Petz recovery for a diary in the evaporating RST black hole](replica-purity-ratio-and-petz-recovery-in-rst.md)
 
 ## Gauge theory
 
-- [A strong-coupling transfer-matrix bound for four-dimensional SU(2) lattice Yang–Mills](strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md)
+- [Strong-coupling transfer-matrix bounds for four-dimensional SU(2) lattice Yang–Mills: the range β < 2/9 and a strong directional isotropy bound](strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md)
 - [A spin-two edge in the stress tensor forces a mass gap](a-spin-two-edge-forces-a-mass-gap.md)
