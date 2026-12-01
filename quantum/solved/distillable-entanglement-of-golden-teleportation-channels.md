@@ -112,31 +112,9 @@ This is the case $p=109$ of the general formula for $p$-adic valuations of Fibon
 
 Each surviving base-109 digit carries exactly $\log_2109$ ebits, and the gap decides how many low digits are dephased. Gap 27 is the first blind gap because $C^{27}\equiv-I \pmod{109}$: the second reading is minus the first. The next digit is lost only when $g$ acquires a further factor of 109.
 
-**Computational checks.** The appendix script builds $\rho_K$ directly from the Weyl operators, not from the closed form, and computes $\lVert\rho_K^\Gamma\rVert_1$. For $(N,D,v)=(4,2,(1,1))$, $(6,3,(1,2))$, $(8,4,(3,2))$, $(9,3,(2,1))$, $(9,9,(1,0))$, $(12,4,(2,3))$, $(12,6,(5,1))$ and $(12,12,(1,1))$, it gives $N/D=2,2,2,3,1,3,2,1$ to $10^{-12}$. The minimum eigenvalue of $\rho^\Gamma$ is negative exactly when $D<N$, and it is $\le10^{-16}$ in absolute value when $D=N$. The script also confirms by modular fast doubling that $109\mid F_m$ for $1\le m\le54$ only at $m=27,54$, that $F_{54}/109\equiv96 \pmod{109}$, and the table above for $e=1,2,3$.
+**Computational checks.** The reproduction script at the end of this section builds $\rho_K$ directly from the Weyl operators, not from the closed form, and computes $\lVert\rho_K^\Gamma\rVert_1$. For $(N,D,v)=(4,2,(1,1))$, $(6,3,(1,2))$, $(8,4,(3,2))$, $(9,3,(2,1))$, $(9,9,(1,0))$, $(12,4,(2,3))$, $(12,6,(5,1))$ and $(12,12,(1,1))$, it gives $N/D=2,2,2,3,1,3,2,1$ to $10^{-12}$. The minimum eigenvalue of $\rho^\Gamma$ is negative exactly when $D<N$, and it is $\le10^{-16}$ in absolute value when $D=N$. The script also confirms by modular fast doubling that $109\mid F_m$ for $1\le m\le54$ only at $m=27,54$, that $F_{54}/109\equiv96 \pmod{109}$, and the table above for $e=1,2,3$.
 
-## Scope and remarks
-
-**Scope.** The family is the cyclic Weyl twirls in every dimension $N\ge2$. Twirls over non-cyclic subgroups of $\mathbb Z_N^2$, which occur for other readout patterns when $N$ is not prime, are not treated. Their Choi states need not have the flagged form. Theorem 2 concerns the two-reading golden schedule with the first-coordinate readout. Schedules with more readings and other readout rows also give cyclic unresolved groups in many cases, but we do not prove that here.
-
-**What the result is and is not.** The statement is elementary once the flagged form is established. It is recorded to settle the question of bound entanglement for this family, not as a new distillability result. It gives no evidence on the open question of NPT bound entanglement [DSSTT00, DCLB00], because every NPT member of the family is distillable with a single copy. The channels themselves are entanglement breaking exactly when $D=N$.
-
-**Base-109 reading.** For the golden channels the entanglement is quantized in units of $\log_2109$, one unit per coherent high digit of the 109-adic register. The depth $\ell(g)$ is governed by the order 54 of $C$ modulo 109 through $C^{27}\equiv-I$ and by the single factor of 109 in $F_{54}$.
-
-## References
-
-- [BBCJPW93] C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters, "Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels," Phys. Rev. Lett. 70, 1895 (1993). doi:10.1103/PhysRevLett.70.1895.
-- [BDSW96] C. H. Bennett, D. P. DiVincenzo, J. A. Smolin, W. K. Wootters, "Mixed-state entanglement and quantum error correction," Phys. Rev. A 54, 3824 (1996). arXiv:quant-ph/9604024.
-- [DCLB00] W. Dür, J. I. Cirac, M. Lewenstein, D. Bruß, "Distillability and partial transposition in bipartite systems," Phys. Rev. A 61, 062313 (2000). arXiv:quant-ph/9910022.
-- [DSSTT00] D. P. DiVincenzo, P. W. Shor, J. A. Smolin, B. M. Terhal, A. V. Thapliyal, "Evidence for bound entangled states with negative partial transpose," Phys. Rev. A 61, 062312 (2000). arXiv:quant-ph/9910026.
-- [HHH98] M. Horodecki, P. Horodecki, R. Horodecki, "Mixed-state entanglement and distillation: is there a 'bound' entanglement in nature?" Phys. Rev. Lett. 80, 5239 (1998). arXiv:quant-ph/9801069.
-- [HHT01] P. M. Hayden, M. Horodecki, B. M. Terhal, "The asymptotic entanglement cost of preparing a quantum state," J. Phys. A 34, 6891 (2001). arXiv:quant-ph/0008134.
-- [Len95] T. Lengyel, "The order of the Fibonacci and Lucas numbers," Fibonacci Quart. 33, 234–239 (1995).
-- [Luc78] É. Lucas, "Théorie des fonctions numériques simplement périodiques," Amer. J. Math. 1, 184–240 and 289–321 (1878).
-- [Nie99] M. A. Nielsen, "Conditions for a class of entanglement transformations," Phys. Rev. Lett. 83, 436 (1999). arXiv:quant-ph/9811053.
-- [VW02] G. Vidal, R. F. Werner, "Computable measure of entanglement," Phys. Rev. A 65, 032314 (2002). arXiv:quant-ph/0102117.
-- [Wer01] R. F. Werner, "All teleportation and dense coding schemes," J. Phys. A 34, 7081 (2001). arXiv:quant-ph/0003070.
-
-## Appendix: reproduction script
+### Reproduction script
 
 Python 3 with numpy. It runs in well under a second.
 
@@ -182,3 +160,25 @@ for e in (1, 2, 3):
         row.append((g, ell, round((e - ell)*math.log2(109), 4)))
     print(f"e={e}: (gap, l, E_D in ebits) =", row)
 ```
+
+## Scope and remarks
+
+**Scope.** The family is the cyclic Weyl twirls in every dimension $N\ge2$. Twirls over non-cyclic subgroups of $\mathbb Z_N^2$, which occur for other readout patterns when $N$ is not prime, are not treated. Their Choi states need not have the flagged form. Theorem 2 concerns the two-reading golden schedule with the first-coordinate readout. Schedules with more readings and other readout rows also give cyclic unresolved groups in many cases, but we do not prove that here.
+
+**What the result is and is not.** The statement is elementary once the flagged form is established. It is recorded to settle the question of bound entanglement for this family, not as a new distillability result. It gives no evidence on the open question of NPT bound entanglement [DSSTT00, DCLB00], because every NPT member of the family is distillable with a single copy. The channels themselves are entanglement breaking exactly when $D=N$.
+
+**Base-109 reading.** For the golden channels the entanglement is quantized in units of $\log_2109$, one unit per coherent high digit of the 109-adic register. The depth $\ell(g)$ is governed by the order 54 of $C$ modulo 109 through $C^{27}\equiv-I$ and by the single factor of 109 in $F_{54}$.
+
+## References
+
+- [BBCJPW93] C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters, "Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels," Phys. Rev. Lett. 70, 1895 (1993). doi:10.1103/PhysRevLett.70.1895.
+- [BDSW96] C. H. Bennett, D. P. DiVincenzo, J. A. Smolin, W. K. Wootters, "Mixed-state entanglement and quantum error correction," Phys. Rev. A 54, 3824 (1996). arXiv:quant-ph/9604024.
+- [DCLB00] W. Dür, J. I. Cirac, M. Lewenstein, D. Bruß, "Distillability and partial transposition in bipartite systems," Phys. Rev. A 61, 062313 (2000). arXiv:quant-ph/9910022.
+- [DSSTT00] D. P. DiVincenzo, P. W. Shor, J. A. Smolin, B. M. Terhal, A. V. Thapliyal, "Evidence for bound entangled states with negative partial transpose," Phys. Rev. A 61, 062312 (2000). arXiv:quant-ph/9910026.
+- [HHH98] M. Horodecki, P. Horodecki, R. Horodecki, "Mixed-state entanglement and distillation: is there a 'bound' entanglement in nature?" Phys. Rev. Lett. 80, 5239 (1998). arXiv:quant-ph/9801069.
+- [HHT01] P. M. Hayden, M. Horodecki, B. M. Terhal, "The asymptotic entanglement cost of preparing a quantum state," J. Phys. A 34, 6891 (2001). arXiv:quant-ph/0008134.
+- [Len95] T. Lengyel, "The order of the Fibonacci and Lucas numbers," Fibonacci Quart. 33, 234–239 (1995).
+- [Luc78] É. Lucas, "Théorie des fonctions numériques simplement périodiques," Amer. J. Math. 1, 184–240 and 289–321 (1878).
+- [Nie99] M. A. Nielsen, "Conditions for a class of entanglement transformations," Phys. Rev. Lett. 83, 436 (1999). arXiv:quant-ph/9811053.
+- [VW02] G. Vidal, R. F. Werner, "Computable measure of entanglement," Phys. Rev. A 65, 032314 (2002). arXiv:quant-ph/0102117.
+- [Wer01] R. F. Werner, "All teleportation and dense coding schemes," J. Phys. A 34, 7081 (2001). arXiv:quant-ph/0003070.

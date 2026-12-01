@@ -205,7 +205,7 @@ Now consider the golden records $W_g(x)=\bigl(x_1,(C^gx)_1\bigr)$ with $C=\left(
 
 In both cases the golden readout is an optimal record of its size, and at the blind gaps $g\in27\mathbb Z$ exactly one base-109 symbol is lost.
 
-**Computational checks (appendix script, under one second).**
+**Computational checks (reproduction script at the end of the Checks section, under one second).**
 
 - *Sum rule.* For a random channel on $\mathbb C^6$, the sum in Lemma B over the 36 Weyl–Bell states equals $1.000000000000$.
 - *Lemma C and Lemma D.* We drew 40 random qubit schedules on one reference qubit and three system qubits, using $H$, $S$, CNOT, $Z$ measurement and reset. In each of the 31 schedules with recoverable input, the distinct conditional states are orthogonal and equiprobable, all syndrome sectors have the same number $N$ of frames, and $2k-I(R:Q)=\log_2N$. These are dense state-vector computations, independent of the stabilizer formalism.
@@ -216,36 +216,7 @@ In both cases the golden readout is an optimal record of its size, and at the bl
   - the Clifford-law values $2^{-(2n-I)}$ are $0.850671$, $0.723641$ and $0.615581$.
 - *Golden record.* $C^{27}\equiv-I \pmod{109}$. Among gaps $g\le120$, the record $W_g$ has 109 values exactly at $g=27,54,81,108$ and $11881$ values at every other gap.
 
-## Scope and remarks
-
-**What is proved.** Theorems 1–5 and Corollary 3 are proved in full above. The only results used from the literature are Audenaert's continuity bound, the Fuchs–van de Graaf inequality, strong divisibility of Fibonacci numbers, and standard entropy inequalities. The computations in the appendix are checks, not steps of the proofs.
-
-**Scope.** Theorem 2 assumes a prime field, Weyl measurements, Pauli-only feed-forward, and a recoverable input. If the input is not recoverable, Lemma D(a) fails and no record suffices for fidelity 1. Clifford gates chosen adaptively from outcomes, noise, and composite dimensions are not treated. For non-stabilizer processes, Theorem 4 gives only a lower bound on the rate. The optimal asymptotic rate between $I(R:M|Q)$ and $H(M|Q)$ is not determined here, with or without entanglement. In the $T$-gate example this is the range from $0.2333\,n$ to $n$ bits. We also do not settle whether shared entanglement can lower the zero-error message count in Theorem 5(c).
-
-**Strong converse.** For Clifford schedules, Corollary 3(iii) is a strong converse. For general processes, Theorem 1 combined with the identity $F^*(1)=2^{-H_{\min}(R|Q)}/d$ of König, Renner and Schaffner [KRS09, Thm. 2] gives $F\le L\,2^{-H_{\min}(R|Q)}/d$. A strong converse at the rate $2\log d-I(R:Q)$ would plausibly follow by smoothing this bound and applying the quantum asymptotic equipartition property [TCR09]. We have not carried this out, and we make no claim about it. In the Clifford case the min-entropy and the von Neumann entropy coincide: $H_{\min}(R|Q)=H(R|Q)=\log N-\log d$, by Lemma D and Theorem 2.
-
-**Comparison with state redistribution.** Suppose the receiver had to obtain the record register itself, coherently with all its copies. Model the decohered record by the pure state $\sum_m\sqrt{P(m)}\,|m\rangle_A|m\rangle_C|m\rangle_E\,|\psi_m\rangle_{RQ}$. The sender holds $A$ and $C$, the environment holds $E$, and $RE$ is the reference. Moving $C$ to the receiver, who holds $Q$, is state redistribution. Devetak and Yard showed that with free entanglement its optimal quantum communication rate is $\frac12I(C;RE|Q)$ [DY08]. Here $H(C|QRE)=H(A)-H(AC)=0$, so $\frac12I(C;RE|Q)=\frac12H(M|Q)$ qubits. By teleportation this is $H(M|Q)$ classical bits, which is also the rate for compressing $M$ with quantum side information $Q$ [DW03]. Our task asks only for the reference's purifier, and its lower bound $I(R:M|Q)=H(M|Q)-H(M|RQ)$ is strictly smaller whenever the record is not a function of the conditional state. For Clifford schedules, replacing $M$ by the sufficient statistic $G$ of Lemma C closes the gap: $H(G|Q)=I(R:G|Q)=\log N$.
-
-**Relation to the literature.** Correcting a channel with classical information from its environment was introduced by Gregoratti and Werner [GW03]. It has been studied for capacities [HK05, Win07] and in terms of information–disturbance trade-offs [Bus07]. In those works the full outcome of the environment measurement is available to the receiver. Theorem 1 restricted to unassisted protocols is equivalent, via [KRS09], to a bound $H_{\min}(R|QW)\ge H_{\min}(R|Q)-\log L$ for a classical $W$ with $L$ values, which is a familiar type of chain rule for min-entropy. We give a direct proof because we also allow entanglement. We did not find in the literature the exact law $F^*(L)=\min(1,L/p^{m_{\rm rec}})$ for monitored Clifford circuits, the identification of the record length with $2k-I(R:Q)/\log_2p$, or the $T$-gate separation. We make no stronger novelty claim.
-
-## References
-
-- [Aud07] K. M. R. Audenaert, "A sharp continuity estimate for the von Neumann entropy," J. Phys. A 40, 8127 (2007). arXiv:quant-ph/0610146.
-- [BBCJPW93] C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters, "Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels," Phys. Rev. Lett. 70, 1895 (1993). doi:10.1103/PhysRevLett.70.1895.
-- [Bus07] F. Buscemi, "Channel correction via quantum erasure," Phys. Rev. Lett. 99, 180501 (2007). arXiv:quant-ph/0611111.
-- [DW03] I. Devetak, A. Winter, "Classical data compression with quantum side information," Phys. Rev. A 68, 042301 (2003). arXiv:quant-ph/0209029.
-- [DY08] I. Devetak, J. Yard, "Exact cost of redistributing multipartite quantum states," Phys. Rev. Lett. 100, 230501 (2008). arXiv:quant-ph/0612050.
-- [FvdG99] C. A. Fuchs, J. van de Graaf, "Cryptographic distinguishability measures for quantum-mechanical states," IEEE Trans. Inf. Theory 45, 1216 (1999). arXiv:quant-ph/9712042.
-- [Got99] D. Gottesman, "Fault-tolerant quantum computation with higher-dimensional systems," Chaos Solitons Fractals 10, 1749 (1999). arXiv:quant-ph/9802007.
-- [GW03] M. Gregoratti, R. F. Werner, "Quantum lost and found," J. Mod. Opt. 50, 915 (2003). arXiv:quant-ph/0209025.
-- [HK05] P. Hayden, C. King, "Correcting quantum channels by measuring the environment," Quantum Inf. Comput. 5, 156 (2005). arXiv:quant-ph/0409026.
-- [KRS09] R. König, R. Renner, C. Schaffner, "The operational meaning of min- and max-entropy," IEEE Trans. Inf. Theory 55, 4337 (2009). arXiv:0807.1338.
-- [Luc78] É. Lucas, "Théorie des fonctions numériques simplement périodiques," Amer. J. Math. 1, 184–240 and 289–321 (1878).
-- [NC00] M. A. Nielsen, I. L. Chuang, *Quantum Computation and Quantum Information*, Cambridge University Press (2000), Chapter 11.
-- [TCR09] M. Tomamichel, R. Colbeck, R. Renner, "A fully quantum asymptotic equipartition property," IEEE Trans. Inf. Theory 55, 5840 (2009). arXiv:0811.1221.
-- [Win07] A. Winter, "On environment-assisted capacities of quantum channels," Markov Process. Relat. Fields 13, 297 (2007). arXiv:quant-ph/0507045.
-
-## Appendix: reproduction script
+### Reproduction script
 
 Python 3 with numpy. It runs in under one second.
 
@@ -364,3 +335,32 @@ for g in range(1, 121):
 print("C^27 mod 109 =", cpow(27), "; gaps g <= 120 whose record has 109 values:", [g for g in sizes if sizes[g] == p],
       "; every other gap:", sorted(set(v for v in sizes.values() if v != p)), "values")
 ```
+
+## Scope and remarks
+
+**What is proved.** Theorems 1–5 and Corollary 3 are proved in full above. The only results used from the literature are Audenaert's continuity bound, the Fuchs–van de Graaf inequality, strong divisibility of Fibonacci numbers, and standard entropy inequalities. The computations in the reproduction script are checks, not steps of the proofs.
+
+**Scope.** Theorem 2 assumes a prime field, Weyl measurements, Pauli-only feed-forward, and a recoverable input. If the input is not recoverable, Lemma D(a) fails and no record suffices for fidelity 1. Clifford gates chosen adaptively from outcomes, noise, and composite dimensions are not treated. For non-stabilizer processes, Theorem 4 gives only a lower bound on the rate. The optimal asymptotic rate between $I(R:M|Q)$ and $H(M|Q)$ is not determined here, with or without entanglement. In the $T$-gate example this is the range from $0.2333\,n$ to $n$ bits. We also do not settle whether shared entanglement can lower the zero-error message count in Theorem 5(c).
+
+**Strong converse.** For Clifford schedules, Corollary 3(iii) is a strong converse. For general processes, Theorem 1 combined with the identity $F^*(1)=2^{-H_{\min}(R|Q)}/d$ of König, Renner and Schaffner [KRS09, Thm. 2] gives $F\le L\,2^{-H_{\min}(R|Q)}/d$. A strong converse at the rate $2\log d-I(R:Q)$ would plausibly follow by smoothing this bound and applying the quantum asymptotic equipartition property [TCR09]. We have not carried this out, and we make no claim about it. In the Clifford case the min-entropy and the von Neumann entropy coincide: $H_{\min}(R|Q)=H(R|Q)=\log N-\log d$, by Lemma D and Theorem 2.
+
+**Comparison with state redistribution.** Suppose the receiver had to obtain the record register itself, coherently with all its copies. Model the decohered record by the pure state $\sum_m\sqrt{P(m)}\,|m\rangle_A|m\rangle_C|m\rangle_E\,|\psi_m\rangle_{RQ}$. The sender holds $A$ and $C$, the environment holds $E$, and $RE$ is the reference. Moving $C$ to the receiver, who holds $Q$, is state redistribution. Devetak and Yard showed that with free entanglement its optimal quantum communication rate is $\frac12I(C;RE|Q)$ [DY08]. Here $H(C|QRE)=H(A)-H(AC)=0$, so $\frac12I(C;RE|Q)=\frac12H(M|Q)$ qubits. By teleportation this is $H(M|Q)$ classical bits, which is also the rate for compressing $M$ with quantum side information $Q$ [DW03]. Our task asks only for the reference's purifier, and its lower bound $I(R:M|Q)=H(M|Q)-H(M|RQ)$ is strictly smaller whenever the record is not a function of the conditional state. For Clifford schedules, replacing $M$ by the sufficient statistic $G$ of Lemma C closes the gap: $H(G|Q)=I(R:G|Q)=\log N$.
+
+**Relation to the literature.** Correcting a channel with classical information from its environment was introduced by Gregoratti and Werner [GW03]. It has been studied for capacities [HK05, Win07] and in terms of information–disturbance trade-offs [Bus07]. In those works the full outcome of the environment measurement is available to the receiver. Theorem 1 restricted to unassisted protocols is equivalent, via [KRS09], to a bound $H_{\min}(R|QW)\ge H_{\min}(R|Q)-\log L$ for a classical $W$ with $L$ values, which is a familiar type of chain rule for min-entropy. We give a direct proof because we also allow entanglement. We did not find in the literature the exact law $F^*(L)=\min(1,L/p^{m_{\rm rec}})$ for monitored Clifford circuits, the identification of the record length with $2k-I(R:Q)/\log_2p$, or the $T$-gate separation. We make no stronger novelty claim.
+
+## References
+
+- [Aud07] K. M. R. Audenaert, "A sharp continuity estimate for the von Neumann entropy," J. Phys. A 40, 8127 (2007). arXiv:quant-ph/0610146.
+- [BBCJPW93] C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters, "Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels," Phys. Rev. Lett. 70, 1895 (1993). doi:10.1103/PhysRevLett.70.1895.
+- [Bus07] F. Buscemi, "Channel correction via quantum erasure," Phys. Rev. Lett. 99, 180501 (2007). arXiv:quant-ph/0611111.
+- [DW03] I. Devetak, A. Winter, "Classical data compression with quantum side information," Phys. Rev. A 68, 042301 (2003). arXiv:quant-ph/0209029.
+- [DY08] I. Devetak, J. Yard, "Exact cost of redistributing multipartite quantum states," Phys. Rev. Lett. 100, 230501 (2008). arXiv:quant-ph/0612050.
+- [FvdG99] C. A. Fuchs, J. van de Graaf, "Cryptographic distinguishability measures for quantum-mechanical states," IEEE Trans. Inf. Theory 45, 1216 (1999). arXiv:quant-ph/9712042.
+- [Got99] D. Gottesman, "Fault-tolerant quantum computation with higher-dimensional systems," Chaos Solitons Fractals 10, 1749 (1999). arXiv:quant-ph/9802007.
+- [GW03] M. Gregoratti, R. F. Werner, "Quantum lost and found," J. Mod. Opt. 50, 915 (2003). arXiv:quant-ph/0209025.
+- [HK05] P. Hayden, C. King, "Correcting quantum channels by measuring the environment," Quantum Inf. Comput. 5, 156 (2005). arXiv:quant-ph/0409026.
+- [KRS09] R. König, R. Renner, C. Schaffner, "The operational meaning of min- and max-entropy," IEEE Trans. Inf. Theory 55, 4337 (2009). arXiv:0807.1338.
+- [Luc78] É. Lucas, "Théorie des fonctions numériques simplement périodiques," Amer. J. Math. 1, 184–240 and 289–321 (1878).
+- [NC00] M. A. Nielsen, I. L. Chuang, *Quantum Computation and Quantum Information*, Cambridge University Press (2000), Chapter 11.
+- [TCR09] M. Tomamichel, R. Colbeck, R. Renner, "A fully quantum asymptotic equipartition property," IEEE Trans. Inf. Theory 55, 5840 (2009). arXiv:0811.1221.
+- [Win07] A. Winter, "On environment-assisted capacities of quantum channels," Markov Process. Relat. Fields 13, 297 (2007). arXiv:quant-ph/0507045.

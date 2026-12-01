@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Scott published a numerical Weyl–Heisenberg SIC fiducial in dimension 109, orbit 109a, with Zauner symmetry, given to 150 digits [Sco17]. We certify this vector with ball arithmetic at 640 bits: all $109^2-1$ nontrivial overlaps $\lvert\langle\psi|D_p|\psi\rangle\rvert^2$ equal $1/110$ within $2.24\times10^{-151}$, and the vector is an eigenvector of Scott's Zauner unitary with residual at most $2.81\times10^{-150}$. We then move it into the frame of the golden clock $C=\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$, which has order 54 modulo 109. The matrix $G=\left(\begin{smallmatrix}55&32\\3&85\end{smallmatrix}\right)$ conjugates Zauner's matrix $F_z$ to $C^{18}$ modulo 109, by exact integer arithmetic, and the corresponding Weil unitaries satisfy $V_G\mathcal ZV_G^\dagger=V_{C^{18}}$ exactly. Hence the moved fiducial $V_G\psi$ is an eigenvector of the Clifford lift of $C^{18}$ with eigenvalue 1, and it lies within $1.7\times10^{-150}$ of that lift's 37-dimensional eigenspace, whose dimension and eigenvalue we determine exactly by a Gauss sum. An exhaustive computer search over all $3.08\times10^{10}$ elements of the projective extended Clifford group, in double precision, finds that exactly three elements nearly fix the fiducial: $\{I,F_z,F_z^2\}$, which in the golden frame are $\{C^0,C^{18},C^{36}\}$. There is no anti-unitary symmetry. The certified statements concern an approximate SIC. We do not prove that an exact SIC exists near it.
+Scott published a numerical Weyl–Heisenberg SIC fiducial in dimension 109, orbit 109a, with Zauner symmetry, given to 150 digits [Sco17]. We certify this vector with ball arithmetic at 640 bits: all $109^2-1$ nontrivial overlaps $\lvert\langle\psi|D_p|\psi\rangle\rvert^2$ equal $1/110$ within $2.24\times10^{-151}$, and the vector is an eigenvector of Scott's Zauner unitary with residual at most $2.81\times10^{-150}$. We then move it into the frame of the golden clock $C=\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$, which has order 54 modulo 109. The matrix $G=\left(\begin{smallmatrix}55&32\\3&85\end{smallmatrix}\right)$ conjugates Zauner's matrix $F_z$ to $C^{18}$ modulo 109, by exact integer arithmetic, and the corresponding Weil unitaries satisfy $V_G\mathcal ZV_G^\dagger=V_{C^{18}}$ exactly. Hence the moved fiducial $V_G\psi$ is, with the same residual, an eigenvector of the Clifford lift of $C^{18}$ with eigenvalue 1, and it lies within $1.7\times10^{-150}$ of that lift's 37-dimensional eigenspace, whose dimension and eigenvalue we determine exactly by a Gauss sum. An exhaustive computer search over all $3.08\times10^{10}$ elements of the projective extended Clifford group, in double precision, finds that exactly three elements nearly fix the fiducial: $\{I,F_z,F_z^2\}$, which in the golden frame are $\{C^0,C^{18},C^{36}\}$. There is no anti-unitary symmetry. The certified statements concern an approximate SIC. We do not prove that an exact SIC exists near it.
 
 ## Problem
 
@@ -146,35 +146,7 @@ golden orbit: fidelity 1 at n = [18, 36] ; largest other = 0.1817 at n = [6, 12,
 
 In script B, matrices are printed as $(a,b,c,e)$ for $\left(\begin{smallmatrix}a&b\\c&e\end{smallmatrix}\right)$, and $(0,108,1,108)=F_z$, $(108,1,108,0)=F_z^2$. The realization check compares exponents of $\tau$ modulo 109 entry by entry, so it is exact. The golden-orbit fidelities $\lvert\langle\psi_{\rm gold}|V_{C^n}\psi_{\rm gold}\rangle\rvert^2$ are double-precision values. They equal 1 at $n=18,36$, are at most $0.1817$ elsewhere (at $n\equiv\pm6 \pmod{18}$), and equal $0.00133$ for the parity $n=27$.
 
-## Scope and remarks
-
-**What is proved, certified and computed.**
-
-- *Proved exactly:* Theorem 1, the transfer from Theorem 2 to Corollary 3, the reduction inequality in Theorem 4, and the bound for the three surviving elements.
-- *Certified with interval arithmetic:* the two inequalities of Theorem 2.
-- *Computed in double precision without rigorous error propagation:* the margins $3.3\times10^{-9}$ in Theorem 4 and the orbit fidelities.
-
-**What is not claimed.** We do not prove that an exact SIC exists near $\psi$. That would need either an existence certificate for the polynomial system, for example a Krawczyk or Newton–Kantorovich argument, or an exact algebraic fiducial. By the conjectural framework of Appleby, Flammia and Kopp, such a fiducial would be Galois conjugate to a ghost SIC over an extension of $\mathbb Q(\sqrt\Delta)$ with $\Delta=(d+1)(d-3)=11660=2^2\cdot2915$, so over an extension of $\mathbb Q(\sqrt{2915})$ [AFK25]. We do not claim that the stabilizer of a putative nearby exact SIC equals the near-stabilizer found here.
-
-**The golden frame is a change of coordinates.** Because 3 divides $109-1$, every element of order 3 and trace $-1$ in $SL_2(\mathbb F_{109})$ is diagonalizable with eigenvalues the two primitive cube roots of unity, and any two such elements are conjugate in $SL_2(\mathbb F_{109})$. So the existence of some $G$ with $GF_zG^{-1}=C^{18}$ is automatic. Theorem 1(b) exhibits one, and any $G$ composed on the right with an element of the centralizer of $F_z$ also works. The content of the golden-frame statement is therefore that the golden clock's own power $C^{18}$ is a Zauner symmetry of the moved fiducial, with exact control of the eigenspace and the phase. The golden map enters as a frame. Its field $\mathbb Q(\sqrt5)$ is not the field attached to the SIC at $d=109$, whose discriminant has squarefree part $2915=5\cdot11\cdot53$. The Fibonacci–Lucas SICs of Grassl and Scott [GS17], which carry extra Fibonacci symmetry, occur at $d=L_{2k}+1\in\{4,8,19,48,124,323,844,\dots\}$, and 109 is not of that form.
-
-**Relation to known results.** The 109a fiducial and its Zauner symmetry are Scott's [Sco17], whose table records $\lvert S\rvert\ge3$ and $S\ni F_z$ for $91\le d\le121$. The present stabilizer of order exactly 3, with no anti-unitary element, is consistent with that entry and sharper. We did not find it stated in [Sco17], in the earlier computer study [SG10] (which covers $d\le50$), or in [AFK25]. The Weil formula is Appleby's [App05]. The quantized golden cat map is classical [HB80].
-
-## References
-
-- [AFK25] M. Appleby, S. T. Flammia, G. S. Kopp, "A constructive approach to Zauner's conjecture via the Stark conjectures," arXiv:2501.03970 (2025).
-- [App05] D. M. Appleby, "SIC-POVMs and the extended Clifford group," J. Math. Phys. 46, 052107 (2005). arXiv:quant-ph/0412001.
-- [FHS17] C. A. Fuchs, M. C. Hoang, B. C. Stacey, "The SIC question: history and state of play," Axioms 6, 21 (2017). arXiv:1703.07901.
-- [GS17] M. Grassl, A. J. Scott, "Fibonacci–Lucas SIC-POVMs," J. Math. Phys. 58, 122201 (2017). arXiv:1707.02944.
-- [HB80] J. H. Hannay, M. V. Berry, "Quantization of linear maps on a torus – Fresnel diffraction by a periodic grating," Physica D 1, 267 (1980).
-- [IR90] K. Ireland, M. Rosen, *A Classical Introduction to Modern Number Theory*, 2nd ed., Graduate Texts in Mathematics 84, Springer (1990), Chapter 6.
-- [Joh17] F. Johansson, "Arb: efficient arbitrary-precision midpoint-radius interval arithmetic," IEEE Trans. Comput. 66, 1281 (2017). arXiv:1611.02831.
-- [RBSC04] J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves, "Symmetric informationally complete quantum measurements," J. Math. Phys. 45, 2171 (2004). arXiv:quant-ph/0310075.
-- [Sco17] A. J. Scott, "SICs: Extending the list of solutions," arXiv:1703.03993 (2017). Fiducials in the source archive.
-- [SG10] A. J. Scott, M. Grassl, "Symmetric informationally complete positive-operator-valued measures: a new computer study," J. Math. Phys. 51, 042203 (2010). arXiv:0910.5784.
-- [Zau11] G. Zauner, "Quantum designs: foundations of a noncommutative design theory," Int. J. Quantum Inf. 9, 445 (2011). English translation of the 1999 doctoral thesis.
-
-## Appendix A: interval certification script (python-flint)
+### Script A: interval certification (python-flint)
 
 ```python
 # Interval certification of Scott's d = 109 fiducial (orbit 109a). Needs python-flint (Arb ball arithmetic).
@@ -218,7 +190,7 @@ res2 = sum(((r[j, 0]*r[j, 0].conjugate()).real for j in range(d)), arb(0))
 print("|| Z psi - psi ||  <=", arb(res2.abs_upper()).sqrt().upper().str(3, radius=False), "  at", ctx.prec, "bits")
 ```
 
-## Appendix B: exact algebra and stabilizer search (numpy)
+### Script B: exact algebra and stabilizer search (numpy)
 
 ```python
 # Exact algebra and double-precision stabiliser search for the d = 109 fiducial 109a. Python 3 + numpy, a few seconds.
@@ -322,3 +294,31 @@ for n in range(1, 54):
 print("golden orbit: fidelity 1 at n =", [n for n in fid if fid[n] > 1 - 1e-9], "; largest other =", f"{max(f for f in fid.values() if f < 0.99):.4f}",
       "at n =", [n for n in fid if 0.18 < fid[n] < 0.99], "; parity n = 27:", f"{fid[27]:.5f}")
 ```
+
+## Scope and remarks
+
+**What is proved, certified and computed.**
+
+- *Proved exactly:* Theorem 1, the transfer from Theorem 2 to Corollary 3, the reduction inequality in Theorem 4, and the bound for the three surviving elements.
+- *Certified with interval arithmetic:* the two inequalities of Theorem 2.
+- *Computed in double precision without rigorous error propagation:* the margins $3.3\times10^{-9}$ in Theorem 4 and the orbit fidelities.
+
+**What is not claimed.** We do not prove that an exact SIC exists near $\psi$. That would need either an existence certificate for the polynomial system, for example a Krawczyk or Newton–Kantorovich argument, or an exact algebraic fiducial. By the conjectural framework of Appleby, Flammia and Kopp, such a fiducial would be Galois conjugate to a ghost SIC over an extension of $\mathbb Q(\sqrt\Delta)$ with $\Delta=(d+1)(d-3)=11660=2^2\cdot2915$, so over an extension of $\mathbb Q(\sqrt{2915})$ [AFK25]. We do not claim that the stabilizer of a putative nearby exact SIC equals the near-stabilizer found here.
+
+**The golden frame is a change of coordinates.** Because 3 divides $109-1$, every element of order 3 and trace $-1$ in $SL_2(\mathbb F_{109})$ is diagonalizable with eigenvalues the two primitive cube roots of unity, and any two such elements are conjugate in $SL_2(\mathbb F_{109})$. So the existence of some $G$ with $GF_zG^{-1}=C^{18}$ is automatic. Theorem 1(b) exhibits one, and any $G$ composed on the right with an element of the centralizer of $F_z$ also works. The content of the golden-frame statement is therefore that the golden clock's own power $C^{18}$ is a Zauner symmetry of the moved fiducial, with exact control of the eigenspace and the phase. The golden map enters as a frame. Its field $\mathbb Q(\sqrt5)$ is not the field attached to the SIC at $d=109$, whose discriminant has squarefree part $2915=5\cdot11\cdot53$. The Fibonacci–Lucas SICs of Grassl and Scott [GS17], which carry extra Fibonacci symmetry, occur at $d=L_{2k}+1\in\{4,8,19,48,124,323,844,\dots\}$, and 109 is not of that form.
+
+**Relation to known results.** The 109a fiducial and its Zauner symmetry are Scott's [Sco17], whose table records $\lvert S\rvert\ge3$ and $S\ni F_z$ for $91\le d\le121$. The present stabilizer of order exactly 3, with no anti-unitary element, is consistent with that entry and sharper. We did not find it stated in [Sco17], in the earlier computer study [SG10] (which covers $d\le50$), or in [AFK25]. The Weil formula is Appleby's [App05]. The quantized golden cat map is classical [HB80].
+
+## References
+
+- [AFK25] M. Appleby, S. T. Flammia, G. S. Kopp, "A constructive approach to Zauner's conjecture via the Stark conjectures," arXiv:2501.03970 (2025).
+- [App05] D. M. Appleby, "SIC-POVMs and the extended Clifford group," J. Math. Phys. 46, 052107 (2005). arXiv:quant-ph/0412001.
+- [FHS17] C. A. Fuchs, M. C. Hoang, B. C. Stacey, "The SIC question: history and state of play," Axioms 6, 21 (2017). arXiv:1703.07901.
+- [GS17] M. Grassl, A. J. Scott, "Fibonacci–Lucas SIC-POVMs," J. Math. Phys. 58, 122201 (2017). arXiv:1707.02944.
+- [HB80] J. H. Hannay, M. V. Berry, "Quantization of linear maps on a torus – Fresnel diffraction by a periodic grating," Physica D 1, 267 (1980).
+- [IR90] K. Ireland, M. Rosen, *A Classical Introduction to Modern Number Theory*, 2nd ed., Graduate Texts in Mathematics 84, Springer (1990), Chapter 6.
+- [Joh17] F. Johansson, "Arb: efficient arbitrary-precision midpoint-radius interval arithmetic," IEEE Trans. Comput. 66, 1281 (2017). arXiv:1611.02831.
+- [RBSC04] J. M. Renes, R. Blume-Kohout, A. J. Scott, C. M. Caves, "Symmetric informationally complete quantum measurements," J. Math. Phys. 45, 2171 (2004). arXiv:quant-ph/0310075.
+- [Sco17] A. J. Scott, "SICs: Extending the list of solutions," arXiv:1703.03993 (2017). Fiducials in the source archive.
+- [SG10] A. J. Scott, M. Grassl, "Symmetric informationally complete positive-operator-valued measures: a new computer study," J. Math. Phys. 51, 042203 (2010). arXiv:0910.5784.
+- [Zau11] G. Zauner, "Quantum designs: foundations of a noncommutative design theory," Int. J. Quantum Inf. 9, 445 (2011). English translation of the 1999 doctoral thesis.

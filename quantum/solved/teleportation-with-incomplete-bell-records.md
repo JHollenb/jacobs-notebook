@@ -2,7 +2,7 @@
 
 ## Abstract
 
-In teleportation of an $N$-level system the receiver undoes a Weyl (generalized Pauli) error whose label $x\in\mathbb Z_N^2$ is the sender's Bell outcome. We study classical records that reveal only some linear functions of $x$: a fixed readout row $w$ is read at several ticks of a clock $\gamma\in SL_2(\mathbb Z_N)$ that acts on the Bell labels. We prove that the labels left unresolved always form a cyclic group of order $D=\gcd\bigl(N,\ \beta\,U_{g_*}(\operatorname{tr}\gamma)\bigr)$, where $\beta=\det[w;\,w\gamma]$, $g_*$ is the gcd of the reading times and $U_n$ is the Lucas sequence of the trace. After any correction consistent with the record, the channel is conjugate by an explicit Clifford unitary to complete dephasing of a $D$-level factor tensored with the identity on an $N/D$-level factor, and the largest exactly recoverable code has dimension $N/D$. For the golden clock $C$, the square of the Fibonacci matrix, the Lucas numbers are $U_g(3)=F_{2g}$. At $N=109^e$ the number of dephased base-109 digits is $0$ when $27\nmid g_*$ and $\min\bigl(e,1+v_{109}(g_*/27)\bigr)$ when $27\mid g_*$. Readout rows lying on a golden eigenline modulo 109 lose at least one digit under every schedule.
+In teleportation of an $N$-level system the receiver undoes a Weyl (generalized Pauli) error whose label $x\in\mathbb Z_N^2$ is the sender's Bell outcome. We study classical records that reveal only some linear functions of $x$: a fixed readout row $w$ is read at several ticks of a clock $\gamma\in SL_2(\mathbb Z_N)$ that acts on the Bell labels. We prove that the labels left unresolved always form a cyclic group of order $D=\gcd\bigl(N,\ \beta\,U_{g_*}(\operatorname{tr}\gamma)\bigr)$, where $\beta=\det[w;\,w\gamma]$, $g_*$ is the gcd of the reading times and $U_n$ is the Lucas sequence of the trace. After any correction consistent with the record, the channel is conjugate by an explicit Clifford unitary to complete dephasing of a $D$-level factor tensored with the identity on an $N/D$-level factor, and the largest exactly recoverable code has dimension $N/D$. For the golden clock $C$, the square of the Fibonacci matrix, the Lucas numbers are $U_g(3)=F_{2g}$. At $N=109^e$, for readout rows off the golden eigenlines modulo 109, the number of dephased base-109 digits is $0$ when $27\nmid g_*$ and $\min\bigl(e,1+v_{109}(g_*/27)\bigr)$ when $27\mid g_*$. Readout rows lying on a golden eigenline modulo 109 lose at least one digit under every schedule.
 
 ## Problem
 
@@ -172,7 +172,7 @@ Gap 27 is blind for the row $(1,0)$ because $C^{27}\equiv-I$: the reading at tic
 
 **Mixed dimension $N=37\cdot109^2$, row $(1,0)$.** The prime 37 first divides a Fibonacci number at $F_{19}=4181=37\cdot113$. Exact computation of $\gcd(N,F_{2g})$ gives $D=37$ at gap 19, $D=109$ at gap 27, $D=37\cdot109$ at gap $19\cdot27=513$, and $D=109^2$ at gap $27\cdot109=2943$. In each case the dephased factor is the one whose prime divides $F_{2g}$, as the Chinese remainder theorem predicts.
 
-**Computational checks.** The script in the appendix runs in about a second in pure Python. It gives the following results.
+**Computational checks.** The reproduction script at the end of this section runs in about a second in pure Python. It gives the following results.
 
 1. Theorem 1(a) by brute-force enumeration of $K$: 300 of 300 random cases agree. The cases use random $\gamma\in SL_2(\mathbb Z_N)$, primitive $w$, one to four readings, and $N\in\{4,\dots,49\}$, including non-prime-power and even $N$.
 2. $U_g(3)=F_{2g}$ for $g<1000$.
@@ -181,37 +181,7 @@ Gap 27 is blind for the row $(1,0)$ because $C^{27}\equiv-I$: the reading at tic
 
 Separately, the Clifford conjugation of Theorem 1(c) was checked numerically with the explicit unitaries of Lemma D. At $N=12$, $D=4$, for seven primitive $v$, the operator identity holds on random states to $2\times10^{-15}$.
 
-## Scope and remarks
-
-**Scope.** The model is ideal: perfect readings, exact Clifford updates, an exactly maximally entangled resource, and a noiseless classical record. Theorem 1 holds for every $N\ge2$, including even $N$, every clock in $SL_2(\mathbb Z_N)$ and every primitive readout row. Theorem 2(c) is specific to $p=109$ through the facts that 27 is the first index $n$ with $109\mid F_{2n}$ and that $v_{109}(F_{54})=1$.
-
-**What is not claimed.** We do not claim optimality of the correction beyond one-use exact codes, nor do we compute capacities or behavior under noise. The record model fixes which linear functions of $x$ are read. Other measurement strategies for Alice are outside its scope.
-
-**Relation to known results.** Several ingredients are classical or standard:
-
-1. Teleportation with Weyl corrections [BBCJPW93, Wer01].
-2. The fact that an unknown part of a Pauli frame becomes a random Pauli error after a consistent correction.
-3. Strong divisibility of Lucas sequences, $\gcd(U_m,U_n)=\lvert U_{\gcd(m,n)}\rvert$ for coprime parameters [Luc78], which Lemma C reproves in the modular form needed here.
-4. The $p$-adic valuations of Fibonacci numbers [Len95], of which Lemma F is the case $p=109$.
-5. The quantized cat map, which realizes $C$ as a Clifford unitary [HB80].
-
-Clifford realizations of $SL_2(\mathbb Z_N)$ are standard [App05]. Lemma D is included because the proof needs explicit unitaries for every $N$, including even $N$. We did not find the gcd–Lucas description of the unresolved group (Theorem 1(a)), the factor $\beta$, or the base-109 depth law in the literature we checked, and we did not run a systematic search.
-
-**Why $\beta$ matters.** A row that is an eigenvector of the clock modulo $p$ reads, up to a scalar, the same functional at every tick modulo $p$, so its readings can never separate the second coordinate modulo $p$. The factor $\beta$ records this. A golden-eigenline row loses a digit no matter how the ticks are chosen, and the repair is a row off the eigenlines rather than a different schedule.
-
-## References
-
-- [App05] D. M. Appleby, "SIC-POVMs and the extended Clifford group," J. Math. Phys. 46, 052107 (2005). arXiv:quant-ph/0412001.
-- [BBCJPW93] C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters, "Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels," Phys. Rev. Lett. 70, 1895 (1993). doi:10.1103/PhysRevLett.70.1895.
-- [HB80] J. H. Hannay, M. V. Berry, "Quantization of linear maps on a torus – Fresnel diffraction by a periodic grating," Physica D 1, 267 (1980). doi:10.1016/0167-2789(80)90026-3.
-- [HHH99] M. Horodecki, P. Horodecki, R. Horodecki, "General teleportation channel, singlet fraction, and quasidistillation," Phys. Rev. A 60, 1888 (1999). arXiv:quant-ph/9807091.
-- [KL97] E. Knill, R. Laflamme, "Theory of quantum error-correcting codes," Phys. Rev. A 55, 900 (1997). arXiv:quant-ph/9604034.
-- [Len95] T. Lengyel, "The order of the Fibonacci and Lucas numbers," Fibonacci Quart. 33, 234–239 (1995).
-- [Luc78] É. Lucas, "Théorie des fonctions numériques simplement périodiques," Amer. J. Math. 1, 184–240 and 289–321 (1878).
-- [Nie02] M. A. Nielsen, "A simple formula for the average gate fidelity of a quantum dynamical operation," Phys. Lett. A 303, 249 (2002). arXiv:quant-ph/0205035.
-- [Wer01] R. F. Werner, "All teleportation and dense coding schemes," J. Phys. A 34, 7081 (2001). arXiv:quant-ph/0003070.
-
-## Appendix: reproduction script
+### Reproduction script
 
 Python 3, standard library only.
 
@@ -314,3 +284,33 @@ for g in (19, 27, 19*27, 27*109):
 ```
 
 Expected output: 300 of 300 agreements, `True` twice, `A_12 mod 109 = 96`, order 54, 1848 gaps with 0 mismatches, $\beta=-109$, the table above, and $D=37,\,109,\,4033,\,11881$ for the mixed dimension.
+
+## Scope and remarks
+
+**Scope.** The model is ideal: perfect readings, exact Clifford updates, an exactly maximally entangled resource, and a noiseless classical record. Theorem 1 holds for every $N\ge2$, including even $N$, every clock in $SL_2(\mathbb Z_N)$ and every primitive readout row. Theorem 2(c) is specific to $p=109$ through the facts that 27 is the first index $n$ with $109\mid F_{2n}$ and that $v_{109}(F_{54})=1$.
+
+**What is not claimed.** We do not claim optimality of the correction beyond one-use exact codes, nor do we compute capacities or behavior under noise. The record model fixes which linear functions of $x$ are read. Other measurement strategies for Alice are outside its scope.
+
+**Relation to known results.** Several ingredients are classical or standard:
+
+1. Teleportation with Weyl corrections [BBCJPW93, Wer01].
+2. The fact that an unknown part of a Pauli frame becomes a random Pauli error after a consistent correction.
+3. Strong divisibility of Lucas sequences, $\gcd(U_m,U_n)=\lvert U_{\gcd(m,n)}\rvert$ for coprime parameters [Luc78], which Lemma C reproves in the modular form needed here.
+4. The $p$-adic valuations of Fibonacci numbers [Len95], of which Lemma F is the case $p=109$.
+5. The quantized cat map, which realizes $C$ as a Clifford unitary [HB80].
+
+Clifford realizations of $SL_2(\mathbb Z_N)$ are standard [App05]. Lemma D is included because the proof needs explicit unitaries for every $N$, including even $N$. We did not find the gcd–Lucas description of the unresolved group (Theorem 1(a)), the factor $\beta$, or the base-109 depth law in the literature we checked, and we did not run a systematic search.
+
+**Why $\beta$ matters.** A row that is an eigenvector of the clock modulo $p$ reads, up to a scalar, the same functional at every tick modulo $p$, so its readings can never separate the second coordinate modulo $p$. The factor $\beta$ records this. A golden-eigenline row loses a digit no matter how the ticks are chosen, and the repair is a row off the eigenlines rather than a different schedule.
+
+## References
+
+- [App05] D. M. Appleby, "SIC-POVMs and the extended Clifford group," J. Math. Phys. 46, 052107 (2005). arXiv:quant-ph/0412001.
+- [BBCJPW93] C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, W. K. Wootters, "Teleporting an unknown quantum state via dual classical and Einstein–Podolsky–Rosen channels," Phys. Rev. Lett. 70, 1895 (1993). doi:10.1103/PhysRevLett.70.1895.
+- [HB80] J. H. Hannay, M. V. Berry, "Quantization of linear maps on a torus – Fresnel diffraction by a periodic grating," Physica D 1, 267 (1980). doi:10.1016/0167-2789(80)90026-3.
+- [HHH99] M. Horodecki, P. Horodecki, R. Horodecki, "General teleportation channel, singlet fraction, and quasidistillation," Phys. Rev. A 60, 1888 (1999). arXiv:quant-ph/9807091.
+- [KL97] E. Knill, R. Laflamme, "Theory of quantum error-correcting codes," Phys. Rev. A 55, 900 (1997). arXiv:quant-ph/9604034.
+- [Len95] T. Lengyel, "The order of the Fibonacci and Lucas numbers," Fibonacci Quart. 33, 234–239 (1995).
+- [Luc78] É. Lucas, "Théorie des fonctions numériques simplement périodiques," Amer. J. Math. 1, 184–240 and 289–321 (1878).
+- [Nie02] M. A. Nielsen, "A simple formula for the average gate fidelity of a quantum dynamical operation," Phys. Lett. A 303, 249 (2002). arXiv:quant-ph/0205035.
+- [Wer01] R. F. Werner, "All teleportation and dense coding schemes," J. Phys. A 34, 7081 (2001). arXiv:quant-ph/0003070.

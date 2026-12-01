@@ -113,7 +113,7 @@ This count is the case $k=0$ of Albouy's Eq. (26) [Alb09]. Lemmas 4 and 5 prove 
 
 **Reading the base-109 rows.** At $d=109^e$, a label whose lowest nonzero base-109 digit is in position $v$ is seen by $109^v$ bases. The labels of valuation $e-1$ are seen by $109^{e-1}$ bases each, while a primitive label is seen by exactly one, which gives the penalty $\kappa=109^{(e-1)/2}$. Changing the clock cannot remove it: for equal weights the spectrum is invariant under every Clifford relabeling of the lines. The penalty belongs to this measurement family. Over the field $\mathbb F_{109^e}$ the complete set of $109^e+1$ mutually unbiased bases is tight [WF89].
 
-**Computational checks.** The appendix script gives the following results.
+**Computational checks.** The reproduction script at the end of this section gives the following results.
 
 1. For every $d=2,\dots,60$, counting lines through every label confirms that there are $\psi(d)$ lines, that the product formula (c) holds at every label, that the smallest traceless eigenvalue is 1, and that the largest equals the formula in (d). No dimension fails.
 2. The frame operator built from numerically diagonalized $D(u)$ at $d=6,9,12$ is diagonal in the Weyl basis to $1.5\times10^{-14}$, with traceless spectra $[1,4]$, $[1,3]$ and $[1,8]$.
@@ -122,28 +122,7 @@ This count is the case $k=0$ of Albouy's Eq. (26) [Alb09]. Lemmas 4 and 5 prove 
 
 At $d=109^2$, the same orbit computation, not included in the script, gives 2 fixed lines, 8 orbits of length 27 and 4 orbits of length $2943=27\cdot109$. This was computed, not proved here.
 
-## Scope and remarks
-
-**Scope.** The optimization in Theorem 1(e) is over weightings of this one family of bases. It does not compare with other measurement families. For prime powers, the finite-field family is tight and therefore better. For dimensions that are not prime powers, no complete set of mutually unbiased bases is known in general, and we make no claim about other families. The spectrum is exact for the ideal measurement. Statistical error, finite sampling and noise are not treated.
-
-**Relation to known results.** The prime case is classical [Iva81, WF89, BBRV02]. For prime powers, the count of lines through a point is the case $k=0$ of [Alb09, Eq. (26)]. The prime-power spectrum, $\kappa=p^{(e-1)/2}$ and the uniqueness of uniform weights are proved in [Hol, Thm. 4.9]. Shalaby and Vourdas [SV12] study the bases attached to maximal lines of $\mathbb Z_d\times\mathbb Z_d$ in general $d$ under the name weak mutually unbiased bases, and they relate them to the phase-space geometry. Chaturvedi, Ghosh, Parthasarathy and Singh [CGPS21] construct tomographic measurements from maximal abelian subsets of the Weyl basis, including tensor-product constructions in composite dimensions. We have not checked whether their results contain the spectrum of Theorem 1 in composite dimensions. We did not find the every-dimension formula for $\kappa(d)$, its Chinese-remainder form, or the uniqueness of uniform weights in composite dimensions in the sources listed here. The search was not exhaustive.
-
-**Mixed dimensions.** A coprime factor is not free. At $d=37\cdot109^2$, the labels that vanish modulo $109^2$ and are nonzero modulo 37 are seen by $\psi(109^2)=11990$ bases each. That exceeds the 109-tower term $109\,\psi(37)=4142$, so the condition number is set by the interaction between the factors and not by the deepest digit of the prime-power factor.
-
-## References
-
-- [Alb09] O. Albouy, "The isotropic lines of $\mathbb Z_d^2$," J. Phys. A 42, 072001 (2009). arXiv:0809.3220.
-- [App05] D. M. Appleby, "SIC-POVMs and the extended Clifford group," J. Math. Phys. 46, 052107 (2005). arXiv:quant-ph/0412001.
-- [BBRV02] S. Bandyopadhyay, P. O. Boykin, V. Roychowdhury, F. Vatan, "A new proof for the existence of mutually unbiased bases," Algorithmica 34, 512 (2002). arXiv:quant-ph/0103162.
-- [CGPS21] S. Chaturvedi, S. Ghosh, K. R. Parthasarathy, A. I. Singh, "Optimal quantum tomography with constrained elementary measurements arising from unitary bases," Rev. Math. Phys. (2021), doi:10.1142/S0129055X21300053. arXiv:1411.0152.
-- [HB80] J. H. Hannay, M. V. Berry, "Quantization of linear maps on a torus – Fresnel diffraction by a periodic grating," Physica D 1, 267 (1980).
-- [LB] linearization-boundary, GitHub repository [JHollenb/linearization-boundary](https://github.com/JHollenb/linearization-boundary/tree/tower-paper) (branch `tower-paper`), Theorem 4.9: the prime-power case.
-- [Iva81] I. D. Ivanović, "Geometrical description of quantal state determination," J. Phys. A 14, 3241 (1981).
-- [Sco06] A. J. Scott, "Tight informationally complete quantum measurements," J. Phys. A 39, 13507 (2006). arXiv:quant-ph/0604049.
-- [SV12] M. Shalaby, A. Vourdas, "Weak mutually unbiased bases," J. Phys. A 45, 052001 (2012). arXiv:1203.0861.
-- [WF89] W. K. Wootters, B. D. Fields, "Optimal state-determination by mutually unbiased measurements," Ann. Phys. 191, 363 (1989).
-
-## Appendix: reproduction script
+### Reproduction script
 
 Python 3 with numpy. It runs in about a second.
 
@@ -249,3 +228,24 @@ print("C on the 110 lines mod 109: orbit sizes", dict(sorted(sizes.items())), ";
 ```
 
 Expected output: no failures, the table values, traceless spectra $[1,4]$, $[1,3]$, $[1,8]$, random weightings all above the uniform $\kappa^2$, and orbit sizes `{1: 2, 27: 4}`.
+
+## Scope and remarks
+
+**Scope.** The optimization in Theorem 1(e) is over weightings of this one family of bases. It does not compare with other measurement families. For prime powers, the finite-field family is tight and therefore better. For dimensions that are not prime powers, no complete set of mutually unbiased bases is known in general, and we make no claim about other families. The spectrum is exact for the ideal measurement. Statistical error, finite sampling and noise are not treated.
+
+**Relation to known results.** The prime case is classical [Iva81, WF89, BBRV02]. For prime powers, the count of lines through a point is the case $k=0$ of [Alb09, Eq. (26)]. The prime-power spectrum, $\kappa=p^{(e-1)/2}$ and the uniqueness of uniform weights are proved in [LB, Thm. 4.9]. Shalaby and Vourdas [SV12] study the bases attached to maximal lines of $\mathbb Z_d\times\mathbb Z_d$ in general $d$ under the name weak mutually unbiased bases, and they relate them to the phase-space geometry. Chaturvedi, Ghosh, Parthasarathy and Singh [CGPS21] construct tomographic measurements from maximal abelian subsets of the Weyl basis, including tensor-product constructions in composite dimensions. We have not checked whether their results contain the spectrum of Theorem 1 in composite dimensions. We did not find the every-dimension formula for $\kappa(d)$, its Chinese-remainder form, or the uniqueness of uniform weights in composite dimensions in the sources listed here. The search was not exhaustive.
+
+**Mixed dimensions.** A coprime factor is not free. At $d=37\cdot109^2$, the labels that vanish modulo $109^2$ and are nonzero modulo 37 are seen by $\psi(109^2)=11990$ bases each. That exceeds the 109-tower term $109\,\psi(37)=4142$, so the condition number is set by the interaction between the factors and not by the deepest digit of the prime-power factor.
+
+## References
+
+- [Alb09] O. Albouy, "The isotropic lines of $\mathbb Z_d^2$," J. Phys. A 42, 072001 (2009). arXiv:0809.3220.
+- [App05] D. M. Appleby, "SIC-POVMs and the extended Clifford group," J. Math. Phys. 46, 052107 (2005). arXiv:quant-ph/0412001.
+- [BBRV02] S. Bandyopadhyay, P. O. Boykin, V. Roychowdhury, F. Vatan, "A new proof for the existence of mutually unbiased bases," Algorithmica 34, 512 (2002). arXiv:quant-ph/0103162.
+- [CGPS21] S. Chaturvedi, S. Ghosh, K. R. Parthasarathy, A. I. Singh, "Optimal quantum tomography with constrained elementary measurements arising from unitary bases," Rev. Math. Phys. (2021), doi:10.1142/S0129055X21300053. arXiv:1411.0152.
+- [HB80] J. H. Hannay, M. V. Berry, "Quantization of linear maps on a torus – Fresnel diffraction by a periodic grating," Physica D 1, 267 (1980).
+- [LB] linearization-boundary, GitHub repository [JHollenb/linearization-boundary](https://github.com/JHollenb/linearization-boundary/tree/tower-paper) (branch `tower-paper`), Theorem 4.9: the prime-power case.
+- [Iva81] I. D. Ivanović, "Geometrical description of quantal state determination," J. Phys. A 14, 3241 (1981).
+- [Sco06] A. J. Scott, "Tight informationally complete quantum measurements," J. Phys. A 39, 13507 (2006). arXiv:quant-ph/0604049.
+- [SV12] M. Shalaby, A. Vourdas, "Weak mutually unbiased bases," J. Phys. A 45, 052001 (2012). arXiv:1203.0861.
+- [WF89] W. K. Wootters, B. D. Fields, "Optimal state-determination by mutually unbiased measurements," Ann. Phys. 191, 363 (1989).
