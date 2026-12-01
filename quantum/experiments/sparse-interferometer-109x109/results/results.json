@@ -1,0 +1,62 @@
+{
+  "prime": 109,
+  "receivers": 120,
+  "vertical_positions": [
+    0,
+    6,
+    12,
+    14,
+    21,
+    31,
+    32,
+    36,
+    59,
+    72,
+    75,
+    88
+  ],
+  "parabola_nonzero_lags": 11772,
+  "patched_nonzero_lags": 11880,
+  "directional_power_bins": 11881,
+  "nonzero_lag_multiplicities": {
+    "1": 9588,
+    "2": 2184,
+    "3": 108
+  },
+  "single_loss_missing_lag_range": [
+    10,
+    212
+  ],
+  "relative_power_reconstruction_error": 4.90619715105664e-16,
+  "modular_norm_obstruction": {
+    "prime": 1307,
+    "norm_mod_prime_squared": 1560558,
+    "valuation": 1
+  },
+  "wrapped_physical_baseline_pairs": [
+    [
+      [
+        -4,
+        -16
+      ],
+      [
+        105,
+        -16
+      ]
+    ],
+    [
+      [
+        0,
+        -21
+      ],
+      [
+        0,
+        88
+      ]
+    ]
+  ],
+  "recovered_offsets_in_bins": [
+    0.0700000000000031,
+    0.2100000000000015
+  ]
+}

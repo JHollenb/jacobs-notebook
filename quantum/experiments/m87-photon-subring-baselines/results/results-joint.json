@@ -1,0 +1,742 @@
+{
+  "ground_csv": [
+    {
+      "url": "https://raw.githubusercontent.com/eventhorizontelescope/2019-D01-01/master/csv/SR1_M87_2017_101_lo_hops_netcal_StokesI.csv",
+      "sha256": "6411680cdd4a0b6a651b56c8ada9069ae49659935877ff7e03acb9b173a80bb2",
+      "rows": 7447
+    },
+    {
+      "url": "https://raw.githubusercontent.com/eventhorizontelescope/2019-D01-01/master/csv/SR1_M87_2017_101_hi_hops_netcal_StokesI.csv",
+      "sha256": "7710f9a5c830ded0749e4f52ced75438435faf8bfb0b6e11b9e3adec25489b92",
+      "rows": 8058
+    }
+  ],
+  "curves": [
+    {
+      "model": 0,
+      "subring_fraction": 0.08210179475243698,
+      "ground_minimax": [
+        7.98186787258681e-05,
+        7.991377680340722e-05
+      ],
+      "ground_component_tolerance": 0.005,
+      "compact_cap": 0.3,
+      "max_length_Glambda": 25,
+      "steps": [
+        {
+          "added_uv_Glambda": [
+            1.1634144591899855e-15,
+            19.0
+          ],
+          "added_visibility_modulus": 0.017230594192999344,
+          "added_error_before_refit": 0.0461452654977753,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            10.500000000000002,
+            18.186533479473212
+          ],
+          "added_visibility_modulus": 0.008397715208752102,
+          "added_error_before_refit": 0.03254528074084735,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            17.67766952966369,
+            17.677669529663685
+          ],
+          "added_visibility_modulus": 0.006045687554876495,
+          "added_error_before_refit": 0.026079930274260164,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -22.216294004648567,
+            5.952838037357983
+          ],
+          "added_visibility_modulus": 0.012019743645256355,
+          "added_error_before_refit": 0.030589469117535018,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            1.4695761589768238e-15,
+            24.0
+          ],
+          "added_visibility_modulus": 0.012220200268742074,
+          "added_error_before_refit": 0.02805665664170558,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            21.65063509461097,
+            12.499999999999998
+          ],
+          "added_visibility_modulus": 0.006303196105985157,
+          "added_error_before_refit": 0.023437107923359013,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            15.556349186104047,
+            15.556349186104043
+          ],
+          "added_visibility_modulus": 0.009908358833384975,
+          "added_error_before_refit": 0.02436092469788301,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            5.694018992255456,
+            21.2503681783595
+          ],
+          "added_visibility_modulus": 0.013030520987346821,
+          "added_error_before_refit": 0.028363326315941448,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            19.052558883257653,
+            10.999999999999998
+          ],
+          "added_visibility_modulus": 0.009967317673948426,
+          "added_error_before_refit": 0.034806874968214094,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -6.2116570824605,
+            23.18221983093764
+          ],
+          "added_visibility_modulus": 0.01237499139728481,
+          "added_error_before_refit": 0.04157973208310242,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -17.677669529663685,
+            17.67766952966369
+          ],
+          "added_visibility_modulus": 0.004694239808254387,
+          "added_error_before_refit": 0.038012690786858254,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            23.18221983093764,
+            6.211657082460498
+          ],
+          "added_visibility_modulus": 0.00845944428071584,
+          "added_error_before_refit": 0.03642983192764185,
+          "joint_minimax_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "subring_fraction": 0.08210179475243698,
+      "ground_minimax": [
+        7.98186787258681e-05,
+        7.991377680340722e-05
+      ],
+      "ground_component_tolerance": 0.005,
+      "compact_cap": 0.3,
+      "max_length_Glambda": 40,
+      "steps": [
+        {
+          "added_uv_Glambda": [
+            1.1634144591899855e-15,
+            19.0
+          ],
+          "added_visibility_modulus": 0.017230594192999344,
+          "added_error_before_refit": 0.0461452654977753,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -18.499999999999993,
+            32.04293994002423
+          ],
+          "added_visibility_modulus": 0.0063436691063008515,
+          "added_error_before_refit": 0.04522577853954964,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            10.09394275899831,
+            37.671107225273666
+          ],
+          "added_visibility_modulus": 0.010310683717194631,
+          "added_error_before_refit": 0.036363554890479516,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -10.999999999999995,
+            19.052558883257653
+          ],
+          "added_visibility_modulus": 0.014249601056796846,
+          "added_error_before_refit": 0.042559708083156136,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            34.64101615137755,
+            19.999999999999996
+          ],
+          "added_visibility_modulus": 0.00521793109217642,
+          "added_error_before_refit": 0.03691279727047588,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            21.213203435596427,
+            21.213203435596423
+          ],
+          "added_visibility_modulus": 0.007249075584410804,
+          "added_error_before_refit": 0.03652541886787817,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -31.176914536239792,
+            17.999999999999996
+          ],
+          "added_visibility_modulus": 0.0027643530371496434,
+          "added_error_before_refit": 0.03015832768257671,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            6.729295172665539,
+            25.114071483515776
+          ],
+          "added_visibility_modulus": 0.007146430472815494,
+          "added_error_before_refit": 0.03205521866731387,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            27.71281292110204,
+            15.999999999999998
+          ],
+          "added_visibility_modulus": 0.008362539087543282,
+          "added_error_before_refit": 0.033483055453298806,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            2.2655965784226034e-15,
+            37.0
+          ],
+          "added_visibility_modulus": 0.008931666238032246,
+          "added_error_before_refit": 0.03086025626387814,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            28.01184896238298,
+            7.5057523079731014
+          ],
+          "added_visibility_modulus": 0.009224453332588027,
+          "added_error_before_refit": 0.03199160023246126,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -8.999999999999996,
+            15.588457268119896
+          ],
+          "added_visibility_modulus": 0.020843766543914344,
+          "added_error_before_refit": 0.032261026866671136,
+          "joint_minimax_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "subring_fraction": 0.08210179475243698,
+      "ground_minimax": [
+        7.98186787258681e-05,
+        7.991377680340722e-05
+      ],
+      "ground_component_tolerance": 0.005,
+      "compact_cap": 0.3,
+      "max_length_Glambda": 50,
+      "steps": [
+        {
+          "added_uv_Glambda": [
+            1.1634144591899855e-15,
+            19.0
+          ],
+          "added_visibility_modulus": 0.017230594192999344,
+          "added_error_before_refit": 0.0461452654977753,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -18.499999999999993,
+            32.04293994002423
+          ],
+          "added_visibility_modulus": 0.0063436691063008515,
+          "added_error_before_refit": 0.04522577853954964,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            10.09394275899831,
+            37.671107225273666
+          ],
+          "added_visibility_modulus": 0.010310683717194631,
+          "added_error_before_refit": 0.036363554890479516,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -10.999999999999995,
+            19.052558883257653
+          ],
+          "added_visibility_modulus": 0.014249601056796846,
+          "added_error_before_refit": 0.042559708083156136,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            35.50704155516199,
+            20.499999999999996
+          ],
+          "added_visibility_modulus": 0.002313247622785861,
+          "added_error_before_refit": 0.040454915008675534,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -34.648232278140824,
+            34.64823227814083
+          ],
+          "added_visibility_modulus": 0.005114867095251998,
+          "added_error_before_refit": 0.0382816604183277,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            16.500000000000004,
+            28.578838324886473
+          ],
+          "added_visibility_modulus": 0.012270290231348955,
+          "added_error_before_refit": 0.03264682371557371,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            21.65063509461097,
+            12.499999999999998
+          ],
+          "added_visibility_modulus": 0.006303196105985157,
+          "added_error_before_refit": 0.036115316092261984,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            23.33452377915607,
+            23.334523779156065
+          ],
+          "added_visibility_modulus": 0.011591526013535448,
+          "added_error_before_refit": 0.03287317435127808,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            1.6532731788489269e-15,
+            27.0
+          ],
+          "added_visibility_modulus": 0.010030562648478214,
+          "added_error_before_refit": 0.032560675287585175,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            19.79898987322333,
+            19.798989873223327
+          ],
+          "added_visibility_modulus": 0.013172137318558406,
+          "added_error_before_refit": 0.04477704152300266,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -6.499999999999997,
+            11.258330249197703
+          ],
+          "added_visibility_modulus": 0.03974159436963344,
+          "added_error_before_refit": 0.03709536492140267,
+          "joint_minimax_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "subring_fraction": 0.06101037910279226,
+      "ground_minimax": [
+        0.00019518302456645199,
+        0.0001952811781640168
+      ],
+      "ground_component_tolerance": 0.005,
+      "compact_cap": 0.3,
+      "max_length_Glambda": 25,
+      "steps": [
+        {
+          "added_uv_Glambda": [
+            15.454813220625093,
+            4.141104721640332
+          ],
+          "added_visibility_modulus": 0.005697879787517901,
+          "added_error_before_refit": 0.031774148924056174,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            20.284442352070435,
+            5.4351999471529355
+          ],
+          "added_visibility_modulus": 0.0060793550854111285,
+          "added_error_before_refit": 0.025589695373864386,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            5.694018992255456,
+            21.2503681783595
+          ],
+          "added_visibility_modulus": 0.010270095988093884,
+          "added_error_before_refit": 0.02665758773038783,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            1.4083438190194562e-15,
+            23.0
+          ],
+          "added_visibility_modulus": 0.011305995333510057,
+          "added_error_before_refit": 0.031345672647462255,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            11.000000000000002,
+            19.05255888325765
+          ],
+          "added_visibility_modulus": 0.009088562672172349,
+          "added_error_before_refit": 0.02329757383068636,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            14.849242404917499,
+            14.849242404917497
+          ],
+          "added_visibility_modulus": 0.005969086166957919,
+          "added_error_before_refit": 0.03319103768835375,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -5.95283803735798,
+            22.21629400464857
+          ],
+          "added_visibility_modulus": 0.011166670821241665,
+          "added_error_before_refit": 0.029784282011125634,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -11.499999999999995,
+            19.91858428704209
+          ],
+          "added_visibility_modulus": 0.010725825382456812,
+          "added_error_before_refit": 0.029865216920091205,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -15.556349186104043,
+            15.556349186104047
+          ],
+          "added_visibility_modulus": 0.010229398991692042,
+          "added_error_before_refit": 0.02536389046114938,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            19.91858428704209,
+            11.499999999999998
+          ],
+          "added_visibility_modulus": 0.007916943338319707,
+          "added_error_before_refit": 0.028552548629705004,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            24.148145657226706,
+            6.4704761275630185
+          ],
+          "added_visibility_modulus": 0.003487608776863178,
+          "added_error_before_refit": 0.032803380765022455,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -17.386664873203227,
+            4.658742811845379
+          ],
+          "added_visibility_modulus": 0.009951642064245425,
+          "added_error_before_refit": 0.024846489954700342,
+          "joint_minimax_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "subring_fraction": 0.06101037910279226,
+      "ground_minimax": [
+        0.00019518302456645199,
+        0.0001952811781640168
+      ],
+      "ground_component_tolerance": 0.005,
+      "compact_cap": 0.3,
+      "max_length_Glambda": 40,
+      "steps": [
+        {
+          "added_uv_Glambda": [
+            15.454813220625093,
+            4.141104721640332
+          ],
+          "added_visibility_modulus": 0.005697879787517901,
+          "added_error_before_refit": 0.031774148924056174,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            30.310889132455355,
+            17.499999999999996
+          ],
+          "added_visibility_modulus": 0.0029738202728982455,
+          "added_error_before_refit": 0.029874425965857283,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            8.541028488383184,
+            31.875552267539256
+          ],
+          "added_visibility_modulus": 0.00843168208611063,
+          "added_error_before_refit": 0.03817071091128015,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            28.284271247461902,
+            28.2842712474619
+          ],
+          "added_visibility_modulus": 0.003369022206552102,
+          "added_error_before_refit": 0.02442938349252547,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            26.16295090390226,
+            26.162950903902257
+          ],
+          "added_visibility_modulus": 0.0042230102010172915,
+          "added_error_before_refit": 0.026759346006426966,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -18.999999999999993,
+            32.908965343808674
+          ],
+          "added_visibility_modulus": 0.006226031976267764,
+          "added_error_before_refit": 0.023621814881309423,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            19.000000000000004,
+            32.90896534380867
+          ],
+          "added_visibility_modulus": 0.00621481282760981,
+          "added_error_before_refit": 0.020721933719103903,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -15.556349186104043,
+            15.556349186104047
+          ],
+          "added_visibility_modulus": 0.010229398991692042,
+          "added_error_before_refit": 0.028842797530501698,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            23.33452377915607,
+            23.334523779156065
+          ],
+          "added_visibility_modulus": 0.007891744202781706,
+          "added_error_before_refit": 0.02384601054667505,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            2.0818995585505003e-15,
+            34.0
+          ],
+          "added_visibility_modulus": 0.0063641229950699724,
+          "added_error_before_refit": 0.02934719322136113,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            32.0,
+            0.0
+          ],
+          "added_visibility_modulus": 0.003799927805683491,
+          "added_error_before_refit": 0.02337875508495793,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -5.694018992255459,
+            21.2503681783595
+          ],
+          "added_visibility_modulus": 0.011404335001870922,
+          "added_error_before_refit": 0.02446768669861491,
+          "joint_minimax_error": 0.0
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "subring_fraction": 0.06101037910279226,
+      "ground_minimax": [
+        0.00019518302456645199,
+        0.0001952811781640168
+      ],
+      "ground_component_tolerance": 0.005,
+      "compact_cap": 0.3,
+      "max_length_Glambda": 50,
+      "steps": [
+        {
+          "added_uv_Glambda": [
+            15.454813220625093,
+            4.141104721640332
+          ],
+          "added_visibility_modulus": 0.005697879787517901,
+          "added_error_before_refit": 0.031774148924056174,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            30.310889132455355,
+            17.499999999999996
+          ],
+          "added_visibility_modulus": 0.0029738202728982455,
+          "added_error_before_refit": 0.029874425965857283,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            8.541028488383184,
+            31.875552267539256
+          ],
+          "added_visibility_modulus": 0.00843168208611063,
+          "added_error_before_refit": 0.03817071091128015,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -20.99999999999999,
+            36.373066958946424
+          ],
+          "added_visibility_modulus": 0.0037404944009314044,
+          "added_error_before_refit": 0.029079415146221324,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -18.999999999999993,
+            32.908965343808674
+          ],
+          "added_visibility_modulus": 0.006226031976267764,
+          "added_error_before_refit": 0.024043229863374236,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            36.373066958946424,
+            20.999999999999996
+          ],
+          "added_visibility_modulus": 0.0022176791089748606,
+          "added_error_before_refit": 0.027565999484582798,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            23.33452377915607,
+            23.334523779156065
+          ],
+          "added_visibility_modulus": 0.007891744202781706,
+          "added_error_before_refit": 0.02873236284271004,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -21.920310216782973,
+            21.920310216782976
+          ],
+          "added_visibility_modulus": 0.0025756989552699417,
+          "added_error_before_refit": 0.027437038061081248,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -16.999999999999993,
+            29.444863728670917
+          ],
+          "added_visibility_modulus": 0.006135425095924586,
+          "added_error_before_refit": 0.02424823798227111,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            -8.282209443280667,
+            30.909626441250186
+          ],
+          "added_visibility_modulus": 0.006398988982426716,
+          "added_error_before_refit": 0.031369074827672254,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            2.0206672185931327e-15,
+            33.0
+          ],
+          "added_visibility_modulus": 0.008871393846625386,
+          "added_error_before_refit": 0.025851909651840525,
+          "joint_minimax_error": 0.0
+        },
+        {
+          "added_uv_Glambda": [
+            16.500000000000004,
+            28.578838324886473
+          ],
+          "added_visibility_modulus": 0.008361750320665362,
+          "added_error_before_refit": 0.026275045740158563,
+          "joint_minimax_error": 0.0
+        }
+      ]
+    }
+  ]
+}

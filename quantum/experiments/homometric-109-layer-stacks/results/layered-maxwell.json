@@ -1,0 +1,238 @@
+{
+  "radix": 109,
+  "n_air": 1,
+  "n_occupied": 2,
+  "vacuum_wavenumber_times_layer_width": "pi/4",
+  "oriented_difference_multisets_equal_over_integers": true,
+  "single_block": [
+    {
+      "occupied_slots": [
+        0,
+        1,
+        5,
+        6,
+        12,
+        15,
+        16,
+        17,
+        27,
+        32,
+        33,
+        44
+      ],
+      "sqrt2_times_transfer_row_major": [
+        "1",
+        "1/16",
+        "-16",
+        "1"
+      ],
+      "power_transmission_exact": "2048/67073",
+      "power_transmission": 0.030533895904462302
+    },
+    {
+      "occupied_slots": [
+        0,
+        1,
+        12,
+        17,
+        18,
+        27,
+        28,
+        29,
+        32,
+        33,
+        39,
+        44
+      ],
+      "sqrt2_times_transfer_row_major": [
+        "1",
+        "1",
+        "-1",
+        "1"
+      ],
+      "power_transmission_exact": "1",
+      "power_transmission": 1.0
+    }
+  ],
+  "gap_width_definition": "vacuum wavelength * digit / (2 * phase_levels)",
+  "seed": 109,
+  "trials_per_depth": 4096,
+  "stack_a": [
+    {
+      "phase_levels": 109,
+      "log_decrement_per_appended_block_bounds": [
+        3.4851752935676137,
+        3.492024884060047
+      ],
+      "continuous_phase_log_decrement_per_block": 3.4889178713212625,
+      "ensemble": [
+        {
+          "blocks": 1,
+          "mean_log_power_transmission": -3.4889178713212625,
+          "standard_error": 0.0,
+          "mean_log_bounds": [
+            -3.4889178713212625,
+            -3.4889178713212625
+          ]
+        },
+        {
+          "blocks": 2,
+          "mean_log_power_transmission": -6.96995947180329,
+          "standard_error": 0.026560062339023974,
+          "mean_log_bounds": [
+            -6.98094275538131,
+            -6.974093164888876
+          ]
+        },
+        {
+          "blocks": 4,
+          "mean_log_power_transmission": -14.014250406149854,
+          "standard_error": 0.04558833707803282,
+          "mean_log_bounds": [
+            -13.964992523501405,
+            -13.944443752024103
+          ]
+        },
+        {
+          "blocks": 8,
+          "mean_log_power_transmission": -27.973161064505142,
+          "standard_error": 0.07111976733999574,
+          "mean_log_bounds": [
+            -27.933092059741593,
+            -27.885144926294558
+          ]
+        },
+        {
+          "blocks": 12,
+          "mean_log_power_transmission": -41.90719847406697,
+          "standard_error": 0.08885022312159305,
+          "mean_log_bounds": [
+            -41.901191595981786,
+            -41.825846100565016
+          ]
+        }
+      ]
+    },
+    {
+      "phase_levels": 11881,
+      "log_decrement_per_appended_block_bounds": [
+        3.4889178713212625,
+        3.4889178713212625
+      ],
+      "continuous_phase_log_decrement_per_block": 3.4889178713212625,
+      "ensemble": [
+        {
+          "blocks": 1,
+          "mean_log_power_transmission": -3.4889178713212625,
+          "standard_error": 0.0,
+          "mean_log_bounds": [
+            -3.4889178713212625,
+            -3.4889178713212625
+          ]
+        },
+        {
+          "blocks": 2,
+          "mean_log_power_transmission": -6.995829217294966,
+          "standard_error": 0.025863930222670264,
+          "mean_log_bounds": [
+            -6.977835742642525,
+            -6.977835742642525
+          ]
+        },
+        {
+          "blocks": 4,
+          "mean_log_power_transmission": -13.90992302883723,
+          "standard_error": 0.04765997152060223,
+          "mean_log_bounds": [
+            -13.95567148528505,
+            -13.95567148528505
+          ]
+        },
+        {
+          "blocks": 8,
+          "mean_log_power_transmission": -27.894575779581086,
+          "standard_error": 0.07248060039987045,
+          "mean_log_bounds": [
+            -27.9113429705701,
+            -27.9113429705701
+          ]
+        },
+        {
+          "blocks": 12,
+          "mean_log_power_transmission": -41.85195083982877,
+          "standard_error": 0.08991677027338746,
+          "mean_log_bounds": [
+            -41.86701445585515,
+            -41.86701445585515
+          ]
+        }
+      ]
+    }
+  ],
+  "stack_b_power_for_every_gap_sequence": 1,
+  "single_block_nondispersive_detuning": [
+    {
+      "fractional_wavenumber_offset": -0.02,
+      "power_transmission_A_B": [
+        0.07277145323762532,
+        0.9341744670221652
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": -0.01,
+      "power_transmission_A_B": [
+        0.0426790195888788,
+        0.971842083713557
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": -0.005,
+      "power_transmission_A_B": [
+        0.03531680139754493,
+        0.9907467385829586
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": -0.001,
+      "power_transmission_A_B": [
+        0.0313321951774988,
+        0.9995509233835869
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": 0,
+      "power_transmission_A_B": [
+        0.030533895904462368,
+        1.0000000000000002
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": 0.001,
+      "power_transmission_A_B": [
+        0.029803211760464625,
+        0.9995109880715667
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": 0.005,
+      "power_transmission_A_B": [
+        0.02746949381278057,
+        0.9858978960306677
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": 0.01,
+      "power_transmission_A_B": [
+        0.025634073092525217,
+        0.9364543068262752
+      ]
+    },
+    {
+      "fractional_wavenumber_offset": 0.02,
+      "power_transmission_A_B": [
+        0.024670452424381914,
+        0.7390051621272027
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+ "5": {
+  "s": {
+   "order": 20,
+   "G0": 2600,
+   "G0_orbits": 470,
+   "outer": 1300,
+   "outer_orbits": 130,
+   "formula_outer_split(3p-2)(p-1)p^2": 1300,
+   "formula_G0_nonsplit_2(p+1)p^3": 1500,
+   "formula_G0_unip_(p-1)p^4": 2500
+  },
+  "t": {
+   "order": 30,
+   "G0": 1500,
+   "G0_orbits": 320,
+   "outer": 750,
+   "outer_orbits": 50,
+   "formula_outer_split(3p-2)(p-1)p^2": 1300,
+   "formula_G0_nonsplit_2(p+1)p^3": 1500,
+   "formula_G0_unip_(p-1)p^4": 2500
+  },
+  "u1": {
+   "order": 25,
+   "G0": 2500,
+   "G0_orbits": 340,
+   "outer": 0,
+   "outer_orbits": 0,
+   "formula_outer_split(3p-2)(p-1)p^2": 1300,
+   "formula_G0_nonsplit_2(p+1)p^3": 1500,
+   "formula_G0_unip_(p-1)p^4": 2500
+  }
+ },
+ "7": {
+  "s": {
+   "order": 42,
+   "G0": 11172,
+   "G0_orbits": 1148,
+   "outer": 5586,
+   "outer_orbits": 266,
+   "formula_outer_split(3p-2)(p-1)p^2": 5586,
+   "formula_G0_nonsplit_2(p+1)p^3": 5488,
+   "formula_G0_unip_(p-1)p^4": 14406
+  },
+  "t": {
+   "order": 56,
+   "G0": 5488,
+   "G0_orbits": 826,
+   "outer": 2744,
+   "outer_orbits": 98,
+   "formula_outer_split(3p-2)(p-1)p^2": 5586,
+   "formula_G0_nonsplit_2(p+1)p^3": 5488,
+   "formula_G0_unip_(p-1)p^4": 14406
+  },
+  "u1": {
+   "order": 49,
+   "G0": 14406,
+   "G0_orbits": 294,
+   "outer": 0,
+   "outer_orbits": 0,
+   "formula_outer_split(3p-2)(p-1)p^2": 5586,
+   "formula_G0_nonsplit_2(p+1)p^3": 5488,
+   "formula_G0_unip_(p-1)p^4": 14406
+  }
+ },
+ "11": {
+  "s": {
+   "order": 110,
+   "G0": 75020,
+   "G0_orbits": 3872,
+   "outer": 37510,
+   "outer_orbits": 682,
+   "formula_outer_split(3p-2)(p-1)p^2": 37510,
+   "formula_G0_nonsplit_2(p+1)p^3": 31944,
+   "formula_G0_unip_(p-1)p^4": 146410
+  },
+  "t": {
+   "order": 132,
+   "G0": 31944,
+   "G0_orbits": 3014,
+   "outer": 15972,
+   "outer_orbits": 242,
+   "formula_outer_split(3p-2)(p-1)p^2": 37510,
+   "formula_G0_nonsplit_2(p+1)p^3": 31944,
+   "formula_G0_unip_(p-1)p^4": 146410
+  },
+  "u1": {
+   "order": 121,
+   "G0": 146410,
+   "G0_orbits": 1210,
+   "outer": 0,
+   "outer_orbits": 0,
+   "formula_outer_split(3p-2)(p-1)p^2": 37510,
+   "formula_G0_nonsplit_2(p+1)p^3": 31944,
+   "formula_G0_unip_(p-1)p^4": 146410
+  }
+ }
+}

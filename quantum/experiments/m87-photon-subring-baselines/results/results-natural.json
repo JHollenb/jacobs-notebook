@@ -1,0 +1,6681 @@
+{
+  "image_model_index": 0,
+  "angular_scale_uas_per_M": 3.8,
+  "ground_release_max_Glambda": 8.330027418234517,
+  "ground_csv": [
+    {
+      "url": "https://raw.githubusercontent.com/eventhorizontelescope/2019-D01-01/master/csv/SR1_M87_2017_101_lo_hops_netcal_StokesI.csv",
+      "sha256": "6411680cdd4a0b6a651b56c8ada9069ae49659935877ff7e03acb9b173a80bb2",
+      "rows": 7447
+    },
+    {
+      "url": "https://raw.githubusercontent.com/eventhorizontelescope/2019-D01-01/master/csv/SR1_M87_2017_101_hi_hops_netcal_StokesI.csv",
+      "sha256": "7710f9a5c830ded0749e4f52ced75438435faf8bfb0b6e11b9e3adec25489b92",
+      "rows": 8058
+    }
+  ],
+  "natural_subring_flux_fractions": [
+    0.08208796873348417,
+    0.0609925757689003
+  ],
+  "injected_subring_flux_fraction": 0.08208796873348417,
+  "compact_fraction_cap": 0.3,
+  "compact_fraction_best_ground_fit": 0.09105836729900625,
+  "ground_minimax_bounds": [
+    7.989104398597273e-05,
+    7.997807581652805e-05
+  ],
+  "requested_ground_component_tolerance": 0.005,
+  "used_ground_component_tolerance": 0.005,
+  "calibrated_scan": [
+    {
+      "uv_Glambda": [
+        9.0,
+        0.0
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.030314433546056594,
+      "example_error_upper": 0.00019309158266679963,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        8.693332436601615,
+        2.3293714059226867
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.032062475314048516,
+      "example_error_upper": 0.0006913142906259107,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        7.794228634059948,
+        4.499999999999999
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.03825374462539231,
+      "example_error_upper": 0.0008501455682561887,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        6.3639610306789285,
+        6.363961030678928
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.04535170506766213,
+      "example_error_upper": 0.0013502181913822991,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        4.500000000000001,
+        7.794228634059947
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.05164563290408158,
+      "example_error_upper": 0.0014833445473177373,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.3293714059226867,
+        8.693332436601615
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.05526240680412402,
+      "example_error_upper": 0.005247308727544718,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        5.51091059616309e-16,
+        9.0
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.05682339267975428,
+      "example_error_upper": 0.0013238596477609874,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -2.3293714059226875,
+        8.693332436601615
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.05239944024736544,
+      "example_error_upper": 0.002083449860516326,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -4.499999999999998,
+        7.794228634059948
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.046838688869191125,
+      "example_error_upper": 0.0004318940117520112,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -6.363961030678928,
+        6.3639610306789285
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.040089679723342625,
+      "example_error_upper": 0.00019398540874722078,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -7.794228634059948,
+        4.499999999999999
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.033904773016139415,
+      "example_error_upper": 0.0015602020245953016,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -8.693332436601613,
+        2.3293714059226893
+      ],
+      "length_Glambda": 9.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.029621570120120223,
+      "example_error_upper": 0.0008702088738877598,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        10.0,
+        0.0
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.004803900772230664,
+      "example_error_upper": 0.0007449366903594622,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        9.659258262890683,
+        2.5881904510252074
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.010903707190383137,
+      "example_error_upper": 0.0010609080648791656,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.660254037844387,
+        4.999999999999999
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.020607308512257325,
+      "example_error_upper": 0.0014493979377712277,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        7.0710678118654755,
+        7.071067811865475
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.029939188275114728,
+      "example_error_upper": 0.0008419116586306022,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        5.000000000000001,
+        8.660254037844386
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.03756467453746915,
+      "example_error_upper": 0.0005076653512534352,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.5881904510252074,
+        9.659258262890683
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.042201973080662133,
+      "example_error_upper": 0.0019766928701670326,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        6.123233995736766e-16,
+        10.0
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.041523225943046395,
+      "example_error_upper": 0.0015804492510978832,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -2.5881904510252083,
+        9.659258262890683
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.03968273393363377,
+      "example_error_upper": 0.002418811645632162,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -4.999999999999998,
+        8.660254037844387
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.03349319836773647,
+      "example_error_upper": 0.00011735670887891986,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -7.071067811865475,
+        7.0710678118654755
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.02545640710508189,
+      "example_error_upper": 0.00034747875169702236,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -8.660254037844387,
+        4.999999999999999
+      ],
+      "length_Glambda": 10.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.01661015831086777,
+      "example_error_upper": 0.00022273654974837688,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -9.659258262890681,
+        2.58819045102521
+      ],
+      "length_Glambda": 9.999999999999998,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.007551160418453078,
+      "example_error_upper": 0.0008300612530926572,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        11.0,
+        0.0
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.017808444593867778,
+      "example_error_upper": 0.0003636409479733198,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        10.62518408917975,
+        2.847009496127728
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.022922421297105554,
+      "example_error_upper": 0.0005528893884671916,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        9.526279441628827,
+        5.499999999999999
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.028255402401453713,
+      "example_error_upper": 0.0009625138856915374,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        7.778174593052023,
+        7.778174593052022
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.03522097991316546,
+      "example_error_upper": 0.0003409632280679531,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        5.500000000000001,
+        9.526279441628825
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.041471367819727684,
+      "example_error_upper": 0.00017746084580898616,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.847009496127728,
+        10.62518408917975
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.04552494271524071,
+      "example_error_upper": 0.0030222235236159675,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        6.735557395310443e-16,
+        11.0
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.044636582541661314,
+      "example_error_upper": 0.001641139371895542,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -2.8470094961277295,
+        10.62518408917975
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.043592885398832375,
+      "example_error_upper": 0.0010629823088194497,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -5.499999999999997,
+        9.526279441628827
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.03845287580812854,
+      "example_error_upper": 0.00013147445146014305,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -7.778174593052022,
+        7.778174593052023
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0322845690479496,
+      "example_error_upper": 0.0013450978821849743,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -9.526279441628827,
+        5.499999999999999
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.026174150332553256,
+      "example_error_upper": 0.0005719239000030636,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -10.62518408917975,
+        2.8470094961277312
+      ],
+      "length_Glambda": 11.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.02195763332390987,
+      "example_error_upper": 8.928500822866659e-05,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.0,
+        0.0
+      ],
+      "length_Glambda": 12.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.02857618955715149,
+      "example_error_upper": 0.002203033154298449,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        11.59110991546882,
+        3.105828541230249
+      ],
+      "length_Glambda": 12.000000000000002,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.031211091644582575,
+      "example_error_upper": 0.0006549114709805039,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        10.392304845413264,
+        5.999999999999999
+      ],
+      "length_Glambda": 12.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.03517071815285317,
+      "example_error_upper": 0.0026519396289674466,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.485281374238571,
+        8.48528137423857
+      ],
+      "length_Glambda": 12.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.04057574081389804,
+      "example_error_upper": 0.0010224892861817846,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        6.000000000000002,
+        10.392304845413264
+      ],
+      "length_Glambda": 12.000000000000002,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.045627816171163765,
+      "example_error_upper": 0.0006324492092258591,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        3.105828541230249,
+        11.59110991546882
+      ],
+      "length_Glambda": 12.000000000000002,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.048959416593005595,
+      "example_error_upper": 0.0009776259430935297,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        7.347880794884119e-16,
+        12.0
+      ],
+      "length_Glambda": 12.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.049695991457356536,
+      "example_error_upper": 0.0026227281895622387,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -3.10582854123025,
+        11.59110991546882
+      ],
+      "length_Glambda": 12.000000000000002,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.047195707335381615,
+      "example_error_upper": 0.0009819463676368767,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -5.999999999999997,
+        10.392304845413264
+      ],
+      "length_Glambda": 11.999999999999998,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.04288828659853576,
+      "example_error_upper": 0.00016794049677973377,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -8.48528137423857,
+        8.485281374238571
+      ],
+      "length_Glambda": 12.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.03789421045150746,
+      "example_error_upper": 0.001087106689534073,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -10.392304845413264,
+        5.999999999999999
+      ],
+      "length_Glambda": 12.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.03326702466535195,
+      "example_error_upper": 0.0011069732080933193,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -11.591109915468818,
+        3.1058285412302524
+      ],
+      "length_Glambda": 12.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.03029082571275452,
+      "example_error_upper": 0.000770917170427828,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        13.0,
+        0.0
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.03142965844551832,
+      "example_error_upper": 0.00043701086820677453,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.557035741757888,
+        3.3646475863327696
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.02970568448392763,
+      "example_error_upper": 0.00047867527059481524,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        11.258330249197703,
+        6.499999999999999
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.03294914266446472,
+      "example_error_upper": 0.0008663549571767248,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        9.19238815542512,
+        9.192388155425117
+      ],
+      "length_Glambda": 13.000000000000002,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.037683136321312205,
+      "example_error_upper": 0.001469502511590736,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        6.500000000000002,
+        11.258330249197702
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.04217501449679961,
+      "example_error_upper": 0.00026596824054214707,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        3.3646475863327696,
+        12.557035741757888
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.045363209047058,
+      "example_error_upper": 0.0018255405655875183,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        7.960204194457795e-16,
+        13.0
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.04861537256748215,
+      "example_error_upper": 0.0029968538170069906,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -3.364647586332771,
+        12.557035741757888
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.043815769842985075,
+      "example_error_upper": 0.0006968615412998452,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -6.499999999999997,
+        11.258330249197703
+      ],
+      "length_Glambda": 12.999999999999998,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.039735778090898614,
+      "example_error_upper": 0.0007169268427429654,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -9.192388155425117,
+        9.19238815542512
+      ],
+      "length_Glambda": 13.000000000000002,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0352745818265936,
+      "example_error_upper": 0.0013364525678559308,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -11.258330249197703,
+        6.499999999999999
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.03119580490336612,
+      "example_error_upper": 0.0004017866747105178,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -12.557035741757886,
+        3.364647586332773
+      ],
+      "length_Glambda": 13.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.028833200535536566,
+      "example_error_upper": 0.001298023953376335,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        14.0,
+        0.0
+      ],
+      "length_Glambda": 14.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.017344541845520783,
+      "example_error_upper": 0.0018169447595144158,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        13.522961568046956,
+        3.6234666314352904
+      ],
+      "length_Glambda": 14.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.020643335774247117,
+      "example_error_upper": 0.00021344269331654772,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.124355652982143,
+        6.999999999999999
+      ],
+      "length_Glambda": 14.000000000000002,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.02365886362524118,
+      "example_error_upper": 0.0029137525590957215,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        9.899494936611665,
+        9.899494936611664
+      ],
+      "length_Glambda": 13.999999999999998,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.02812943993303054,
+      "example_error_upper": 0.0033684440767852465,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        7.000000000000002,
+        12.12435565298214
+      ],
+      "length_Glambda": 14.000000000000002,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.032579950999832054,
+      "example_error_upper": 0.0017568984308451163,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        3.6234666314352904,
+        13.522961568046956
+      ],
+      "length_Glambda": 14.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.035759400798212236,
+      "example_error_upper": 0.0024814177925488665,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.572527594031472e-16,
+        14.0
+      ],
+      "length_Glambda": 14.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.03380653878424343,
+      "example_error_upper": 0.0015016231680077714,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -3.623466631435292,
+        13.522961568046956
+      ],
+      "length_Glambda": 14.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.03489535837619311,
+      "example_error_upper": 0.0040184899967335985,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -6.9999999999999964,
+        12.124355652982143
+      ],
+      "length_Glambda": 14.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.031352336694045635,
+      "example_error_upper": 0.0013352216667288364,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -9.899494936611664,
+        9.899494936611665
+      ],
+      "length_Glambda": 13.999999999999998,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.02713282446530829,
+      "example_error_upper": 0.0016053530220456226,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -12.124355652982143,
+        6.999999999999999
+      ],
+      "length_Glambda": 14.000000000000002,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.02315403762152007,
+      "example_error_upper": 0.0012184239830123477,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -13.522961568046956,
+        3.6234666314352943
+      ],
+      "length_Glambda": 14.000000000000002,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.02050070568391051,
+      "example_error_upper": 0.0002575091692205572,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        15.0,
+        0.0
+      ],
+      "length_Glambda": 15.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.007943946653031116,
+      "example_error_upper": 0.00328405421456916,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        14.488887394336025,
+        3.882285676537811
+      ],
+      "length_Glambda": 15.000000000000002,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.008273810240473791,
+      "example_error_upper": 0.0004089598876283176,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.99038105676658,
+        7.499999999999999
+      ],
+      "length_Glambda": 15.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.011341897935421728,
+      "example_error_upper": 0.003803004425344465,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        10.606601717798213,
+        10.606601717798211
+      ],
+      "length_Glambda": 14.999999999999998,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.0163138594030079,
+      "example_error_upper": 0.003977960710275997,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        7.500000000000002,
+        12.990381056766578
+      ],
+      "length_Glambda": 15.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.021630141510014193,
+      "example_error_upper": 0.001963012272075089,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        3.882285676537811,
+        14.488887394336025
+      ],
+      "length_Glambda": 15.000000000000002,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.02548923906273273,
+      "example_error_upper": 0.002079661434818064,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        9.18485099360515e-16,
+        15.0
+      ],
+      "length_Glambda": 15.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.026746261511140818,
+      "example_error_upper": 0.0007108193204917249,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -3.882285676537813,
+        14.488887394336025
+      ],
+      "length_Glambda": 15.000000000000002,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.026132835642176576,
+      "example_error_upper": 0.006141755344952333,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -7.4999999999999964,
+        12.99038105676658
+      ],
+      "length_Glambda": 14.999999999999998,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.023260408842193065,
+      "example_error_upper": 0.0018720726696130723,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -10.606601717798211,
+        10.606601717798213
+      ],
+      "length_Glambda": 14.999999999999998,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.01917661851243491,
+      "example_error_upper": 0.002186631525511096,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -12.99038105676658,
+        7.499999999999999
+      ],
+      "length_Glambda": 15.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.015029000527251967,
+      "example_error_upper": 0.001423515460352581,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -14.488887394336023,
+        3.882285676537815
+      ],
+      "length_Glambda": 15.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.011227984134160995,
+      "example_error_upper": 0.0013192730010437703,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        16.0,
+        0.0
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.00617462488322414,
+      "example_error_upper": 0.0038571216475504853,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        15.454813220625093,
+        4.141104721640332
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.0028746292022905793,
+      "example_error_upper": 0.0014219093005271195,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        13.85640646055102,
+        7.999999999999999
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.004540280692721862,
+      "example_error_upper": 0.004420602396544323,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        11.313708498984761,
+        11.31370849898476
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.010383054251617575,
+      "example_error_upper": 0.002934389261400663,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.000000000000002,
+        13.856406460551018
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.016386843563549393,
+      "example_error_upper": 0.0023211336093932706,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        4.141104721640332,
+        15.454813220625093
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.021146812187088228,
+      "example_error_upper": 0.0017982729226802448,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        9.797174393178826e-16,
+        16.0
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.025590607459603048,
+      "example_error_upper": 0.004874054273743773,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -4.141104721640334,
+        15.454813220625093
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.023367248088898705,
+      "example_error_upper": 0.004330064852142821,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -7.9999999999999964,
+        13.85640646055102
+      ],
+      "length_Glambda": 15.999999999999998,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.02110835077223641,
+      "example_error_upper": 0.0004553839540729337,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -11.31370849898476,
+        11.313708498984761
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.017809069914198374,
+      "example_error_upper": 0.0028663494963109206,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -13.85640646055102,
+        7.999999999999999
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.014150642534989877,
+      "example_error_upper": 0.0002936077665722965,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -15.454813220625091,
+        4.141104721640336
+      ],
+      "length_Glambda": 16.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.010497758878451793,
+      "example_error_upper": 0.002111267612418784,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        17.0,
+        0.0
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.013117658600797031,
+      "example_error_upper": 0.0035250809814568558,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        16.42073904691416,
+        4.399923766742853
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.009715883447874102,
+      "example_error_upper": 0.002309773499188521,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        14.722431864335459,
+        8.499999999999998
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.009804087968706276,
+      "example_error_upper": 0.004965582776622523,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        12.020815280171309,
+        12.020815280171307
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.012858271416191043,
+      "example_error_upper": 0.0010168139326000442,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.500000000000002,
+        14.722431864335457
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.017448456344442868,
+      "example_error_upper": 0.0012094597572372238,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        4.399923766742853,
+        16.42073904691416
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.02160520267925276,
+      "example_error_upper": 0.0012755260925680556,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.0409497792752501e-15,
+        17.0
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.02392249974693989,
+      "example_error_upper": 0.009089122471150846,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -4.399923766742854,
+        16.42073904691416
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.02398267973158167,
+      "example_error_upper": 0.0037300820694202773,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -8.499999999999996,
+        14.722431864335459
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.02223457316573607,
+      "example_error_upper": 0.0012309280962284445,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -12.020815280171307,
+        12.020815280171309
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.019550851577594657,
+      "example_error_upper": 0.003028430031210204,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -14.722431864335459,
+        8.499999999999998
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.016685903371791898,
+      "example_error_upper": 0.003092371760327128,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -16.42073904691416,
+        4.399923766742857
+      ],
+      "length_Glambda": 17.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.013993701539245413,
+      "example_error_upper": 0.002476693893516511,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        18.0,
+        0.0
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.012449351535269599,
+      "example_error_upper": 0.0011218067341741429,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        17.38666487320323,
+        4.658742811845373
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.011056124405547839,
+      "example_error_upper": 0.0036110974772633935,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        15.588457268119896,
+        8.999999999999998
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.01149036282272227,
+      "example_error_upper": 0.000853979083633263,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.727922061357857,
+        12.727922061357855
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.013798931330806289,
+      "example_error_upper": 0.000914928092186235,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        9.000000000000002,
+        15.588457268119894
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.017488977708040455,
+      "example_error_upper": 0.0025950050410260776,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        4.658742811845373,
+        17.38666487320323
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.020897757858490292,
+      "example_error_upper": 0.002232832833944754,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.102182119232618e-15,
+        18.0
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.022322604676448865,
+      "example_error_upper": 0.005180308714004388,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -4.658742811845375,
+        17.38666487320323
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.022595304265525078,
+      "example_error_upper": 0.001004218383646031,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -8.999999999999996,
+        15.588457268119896
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.020839949081761164,
+      "example_error_upper": 0.004705432969347747,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -12.727922061357855,
+        12.727922061357857
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.01830546355790655,
+      "example_error_upper": 0.0022306738704708576,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -15.588457268119896,
+        8.999999999999998
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.01579111039342416,
+      "example_error_upper": 0.0034061381575386483,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -17.386664873203227,
+        4.658742811845379
+      ],
+      "length_Glambda": 18.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.01362630699298326,
+      "example_error_upper": 0.001965272735664757,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        19.0,
+        0.0
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.00617150549520646,
+      "example_error_upper": 0.0015195820518680817,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        18.352590699492296,
+        4.917561856947894
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.007580872478897507,
+      "example_error_upper": 0.0020881749821926986,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        16.454482671904337,
+        9.499999999999998
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.008417465816736398,
+      "example_error_upper": 0.0037716876392444535,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        13.435028842544403,
+        13.435028842544401
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.010687005342496197,
+      "example_error_upper": 0.0005030653071118035,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        9.500000000000002,
+        16.454482671904334
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.013892482977213464,
+      "example_error_upper": 0.0028465439762046067,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        4.917561856947894,
+        18.352590699492296
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.016838418761120993,
+      "example_error_upper": 0.000951337372751191,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        1.1634144591899855e-15,
+        19.0
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.017278043938869395,
+      "example_error_upper": 0.0022032221867851042,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -4.917561856947896,
+        18.352590699492296
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.017789865556189877,
+      "example_error_upper": 0.001657469738183365,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -9.499999999999996,
+        16.454482671904337
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.015739500262294044,
+      "example_error_upper": 0.003536475497868963,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -13.435028842544401,
+        13.435028842544403
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.013056240200279262,
+      "example_error_upper": 0.0019123022794649384,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -16.454482671904337,
+        9.499999999999998
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.010541347271656216,
+      "example_error_upper": 0.0012351387051686303,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -18.352590699492296,
+        4.917561856947899
+      ],
+      "length_Glambda": 19.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.008747695413913277,
+      "example_error_upper": 0.0017384000419252785,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        20.0,
+        0.0
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.00207299529954066,
+      "example_error_upper": 0.004205181756035675,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        19.318516525781366,
+        5.176380902050415
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.002632342668963796,
+      "example_error_upper": 0.00026708474997554294,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        17.320508075688775,
+        9.999999999999998
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.0039376310385677285,
+      "example_error_upper": 0.0019638767270942505,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        14.142135623730951,
+        14.14213562373095
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.005997373901527907,
+      "example_error_upper": 0.001688730965850302,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        10.000000000000002,
+        17.32050807568877
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.009062909491348125,
+      "example_error_upper": 0.0019129332281242967,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        5.176380902050415,
+        19.318516525781366
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.011793768914021391,
+      "example_error_upper": 0.005167966365109985,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.2246467991473533e-15,
+        20.0
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.015020697732097701,
+      "example_error_upper": 0.0013932399871957176,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -5.176380902050417,
+        19.318516525781366
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.012454644486057724,
+      "example_error_upper": 0.004137376468486633,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -9.999999999999996,
+        17.320508075688775
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.010181772470765887,
+      "example_error_upper": 0.0009219160005511672,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -14.14213562373095,
+        14.142135623730951
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.006991301290782654,
+      "example_error_upper": 0.0012307521768186438,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -17.320508075688775,
+        9.999999999999998
+      ],
+      "length_Glambda": 20.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0039298696080055815,
+      "example_error_upper": 0.0018441223916768968,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -19.318516525781362,
+        5.17638090205042
+      ],
+      "length_Glambda": 19.999999999999996,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0013984435117355644,
+      "example_error_upper": 0.0013417536673456533,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        21.0,
+        0.0
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.005934536943869063,
+      "example_error_upper": 0.002095461263390999,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        20.284442352070435,
+        5.4351999471529355
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.006550437558068854,
+      "example_error_upper": 0.001087078421501261,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        18.186533479473212,
+        10.499999999999998
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.006303280009888076,
+      "example_error_upper": 0.0014904886113505894,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        14.849242404917499,
+        14.849242404917497
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.006637327469559507,
+      "example_error_upper": 0.0038831182122968984,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        10.500000000000002,
+        18.186533479473212
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.008396233944475785,
+      "example_error_upper": 0.00233988678375722,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        5.4351999471529355,
+        20.284442352070435
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.010714552899965566,
+      "example_error_upper": 0.00608139875704669,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.2858791391047208e-15,
+        21.0
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.012668271031188146,
+      "example_error_upper": 0.004200550213789879,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -5.435199947152938,
+        20.284442352070435
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.012036865621554016,
+      "example_error_upper": 0.0049700273529155875,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -10.499999999999995,
+        18.186533479473212
+      ],
+      "length_Glambda": 20.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.010569439443642852,
+      "example_error_upper": 0.0013119364840475057,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -14.849242404917497,
+        14.849242404917499
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.008543551775275058,
+      "example_error_upper": 0.002975147425899903,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -18.186533479473212,
+        10.499999999999998
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.00698903057788791,
+      "example_error_upper": 0.004053876353609127,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -20.284442352070432,
+        5.435199947152942
+      ],
+      "length_Glambda": 21.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.006415556002682407,
+      "example_error_upper": 0.003371983499958337,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        22.0,
+        0.0
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0125168806897207,
+      "example_error_upper": 0.0005495996026589644,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        21.2503681783595,
+        5.694018992255456
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.01045080430581965,
+      "example_error_upper": 0.00040125298983337797,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        19.052558883257653,
+        10.999999999999998
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.009963846636449959,
+      "example_error_upper": 0.0010754406736790626,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        15.556349186104047,
+        15.556349186104043
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.009907498388942736,
+      "example_error_upper": 0.0017907574085981662,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        11.000000000000002,
+        19.05255888325765
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.010996815977999091,
+      "example_error_upper": 0.0016635992621674887,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        5.694018992255456,
+        21.2503681783595
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.013029680824596155,
+      "example_error_upper": 0.004675547479340746,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.3471114790620886e-15,
+        22.0
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.013433091628474678,
+      "example_error_upper": 0.002257518061598563,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -5.694018992255459,
+        21.2503681783595
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.01504800620828911,
+      "example_error_upper": 0.0036436130062448037,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -10.999999999999995,
+        19.052558883257653
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.014248181318716822,
+      "example_error_upper": 0.0009403042130085911,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -15.556349186104043,
+        15.556349186104047
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.012949830914541285,
+      "example_error_upper": 0.0036610236644815343,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -19.052558883257653,
+        10.999999999999998
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.011846619005626445,
+      "example_error_upper": 0.004938062389501711,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -21.2503681783595,
+        5.6940189922554625
+      ],
+      "length_Glambda": 22.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.011178355325554867,
+      "example_error_upper": 0.00200893082162896,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        23.0,
+        0.0
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.010440851030504843,
+      "example_error_upper": 0.0008218109988494182,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        22.21629400464857,
+        5.952838037357977
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.011002679351173647,
+      "example_error_upper": 0.0012346553539728314,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        19.91858428704209,
+        11.499999999999998
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.010564591376151101,
+      "example_error_upper": 0.000814935960885655,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        16.263455967290593,
+        16.263455967290593
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.010440046408532383,
+      "example_error_upper": 0.00227358280958344,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        11.500000000000002,
+        19.918584287042087
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.011414807340042169,
+      "example_error_upper": 0.0007126767909228244,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        5.952838037357977,
+        22.21629400464857
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.013334498748836774,
+      "example_error_upper": 0.000402834139437651,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        1.4083438190194562e-15,
+        23.0
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.015445567521114438,
+      "example_error_upper": 0.0014275539971514203,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -5.95283803735798,
+        22.21629400464857
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.01563790322248686,
+      "example_error_upper": 0.0029694194538166523,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -11.499999999999995,
+        19.91858428704209
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.015067845880484937,
+      "example_error_upper": 0.002605181938632036,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -16.263455967290593,
+        16.263455967290593
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.013942718814314988,
+      "example_error_upper": 0.0015606462780902493,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -19.91858428704209,
+        11.499999999999998
+      ],
+      "length_Glambda": 23.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.012837550196552163,
+      "example_error_upper": 0.0004895411776503818,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -22.216294004648567,
+        5.952838037357983
+      ],
+      "length_Glambda": 22.999999999999996,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.012020071588972638,
+      "example_error_upper": 0.001255705449130961,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        24.0,
+        0.0
+      ],
+      "length_Glambda": 24.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.008475893163869323,
+      "example_error_upper": 0.0009781059269215716,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        23.18221983093764,
+        6.211657082460498
+      ],
+      "length_Glambda": 24.000000000000004,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.008458335907682267,
+      "example_error_upper": 0.0017017372608837183,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        20.784609690826528,
+        11.999999999999998
+      ],
+      "length_Glambda": 24.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.008195955671978714,
+      "example_error_upper": 0.0013349050423082862,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        16.970562748477143,
+        16.97056274847714
+      ],
+      "length_Glambda": 24.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.0080328683561443,
+      "example_error_upper": 0.0016805988901476333,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        12.000000000000004,
+        20.784609690826528
+      ],
+      "length_Glambda": 24.000000000000004,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.008668092576813672,
+      "example_error_upper": 0.0007471080792779868,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        6.211657082460498,
+        23.18221983093764
+      ],
+      "length_Glambda": 24.000000000000004,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.010280771052392846,
+      "example_error_upper": 0.002633576876073719,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.4695761589768238e-15,
+        24.0
+      ],
+      "length_Glambda": 24.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.012215294956460497,
+      "example_error_upper": 0.0003454922662009738,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -6.2116570824605,
+        23.18221983093764
+      ],
+      "length_Glambda": 24.000000000000004,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.012373170532440723,
+      "example_error_upper": 0.0011498451663593907,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -11.999999999999995,
+        20.784609690826528
+      ],
+      "length_Glambda": 23.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.011849369721152055,
+      "example_error_upper": 0.0015648846231901964,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -16.97056274847714,
+        16.970562748477143
+      ],
+      "length_Glambda": 24.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.01077622009305576,
+      "example_error_upper": 0.0009127686447959055,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -20.784609690826528,
+        11.999999999999998
+      ],
+      "length_Glambda": 24.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.009716293130955749,
+      "example_error_upper": 0.00462006817615929,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -23.182219830937637,
+        6.211657082460505
+      ],
+      "length_Glambda": 24.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.009000623923286166,
+      "example_error_upper": 0.0013668112169813022,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        25.0,
+        0.0
+      ],
+      "length_Glambda": 25.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.005008424585551869,
+      "example_error_upper": 0.001274345276624387,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        24.148145657226706,
+        6.4704761275630185
+      ],
+      "length_Glambda": 24.999999999999996,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.005881748687216791,
+      "example_error_upper": 0.0019879660492674897,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        21.65063509461097,
+        12.499999999999998
+      ],
+      "length_Glambda": 25.000000000000004,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.006301405821891478,
+      "example_error_upper": 0.003054893955150911,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        17.67766952966369,
+        17.677669529663685
+      ],
+      "length_Glambda": 24.999999999999996,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.006043575017771281,
+      "example_error_upper": 0.0007902181181290717,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.500000000000004,
+        21.650635094610966
+      ],
+      "length_Glambda": 25.000000000000004,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.005665307296817537,
+      "example_error_upper": 0.0035489896621059887,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        6.4704761275630185,
+        24.148145657226706
+      ],
+      "length_Glambda": 25.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.006002027473121749,
+      "example_error_upper": 0.0005128083154712954,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        1.5308084989341915e-15,
+        25.0
+      ],
+      "length_Glambda": 25.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.0076869064038843846,
+      "example_error_upper": 0.000573562194233726,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -6.470476127563021,
+        24.148145657226706
+      ],
+      "length_Glambda": 25.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.0067520969748165,
+      "example_error_upper": 0.001507809517770367,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -12.499999999999995,
+        21.65063509461097
+      ],
+      "length_Glambda": 25.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.00591536736098271,
+      "example_error_upper": 0.0021230458809525414,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -17.677669529663685,
+        17.67766952966369
+      ],
+      "length_Glambda": 24.999999999999996,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.004692994087772231,
+      "example_error_upper": 0.001208644297611288,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -21.65063509461097,
+        12.499999999999998
+      ],
+      "length_Glambda": 25.000000000000004,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0038928853549887138,
+      "example_error_upper": 0.0015531339055843449,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -24.148145657226706,
+        6.470476127563026
+      ],
+      "length_Glambda": 25.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.004076959406375724,
+      "example_error_upper": 0.002560571934190066,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        26.0,
+        0.0
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.007389973168836557,
+      "example_error_upper": 0.000724254366901606,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        25.114071483515776,
+        6.729295172665539
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.007843650276187598,
+      "example_error_upper": 0.0016691106516064855,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        22.516660498395407,
+        12.999999999999998
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.008809756186565274,
+      "example_error_upper": 0.002645906229734615,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        18.38477631085024,
+        18.384776310850235
+      ],
+      "length_Glambda": 26.000000000000004,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.008838696371448497,
+      "example_error_upper": 0.0019983291447104915,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        13.000000000000004,
+        22.516660498395403
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.008084071359908877,
+      "example_error_upper": 0.0047383193155413825,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        6.729295172665539,
+        25.114071483515776
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.0071429856369476545,
+      "example_error_upper": 0.001196198230485137,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.592040838891559e-15,
+        26.0
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.00486176177287173,
+      "example_error_upper": 0.0013044216146207198,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -6.729295172665542,
+        25.114071483515776
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.005226340419465204,
+      "example_error_upper": 0.0007669008755730531,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -12.999999999999995,
+        22.516660498395407
+      ],
+      "length_Glambda": 25.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.003756748576439086,
+      "example_error_upper": 0.0026373887157632014,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -18.384776310850235,
+        18.38477631085024
+      ],
+      "length_Glambda": 26.000000000000004,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0025864139945994424,
+      "example_error_upper": 0.000271446171085249,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -22.516660498395407,
+        12.999999999999998
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0029704044516051767,
+      "example_error_upper": 0.001733743895067396,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -25.114071483515772,
+        6.729295172665546
+      ],
+      "length_Glambda": 26.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.004498188473886044,
+      "example_error_upper": 0.0026006233372219707,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        27.0,
+        0.0
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.010196501086373821,
+      "example_error_upper": 0.003964162302827534,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        26.079997309804845,
+        6.98811421776806
+      ],
+      "length_Glambda": 27.000000000000004,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.010971012731863239,
+      "example_error_upper": 0.0033187164234446363,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        23.382685902179844,
+        13.499999999999998
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.011945748595970345,
+      "example_error_upper": 0.0033932480750841834,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        19.091883092036785,
+        19.09188309203678
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.012289656350717208,
+      "example_error_upper": 0.002367210836783813,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        13.500000000000004,
+        23.38268590217984
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.011953520201002883,
+      "example_error_upper": 0.006480805861458361,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        6.98811421776806,
+        26.079997309804845
+      ],
+      "length_Glambda": 27.000000000000004,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.011253852220172672,
+      "example_error_upper": 0.0035962227422328243,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.6532731788489269e-15,
+        27.0
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.010122168394624636,
+      "example_error_upper": 0.0033481097623081608,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -6.988114217768063,
+        26.079997309804845
+      ],
+      "length_Glambda": 27.000000000000004,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.009553870418940897,
+      "example_error_upper": 0.0031213788561350025,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -13.499999999999995,
+        23.382685902179844
+      ],
+      "length_Glambda": 26.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.008571639279359876,
+      "example_error_upper": 0.0038418104652596687,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -19.09188309203678,
+        19.091883092036785
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.007882230524896838,
+      "example_error_upper": 0.0006122018108137019,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -23.382685902179844,
+        13.499999999999998
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.007839117921941759,
+      "example_error_upper": 0.0005580652465322763,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -26.079997309804842,
+        6.988114217768067
+      ],
+      "length_Glambda": 27.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.008527481461237808,
+      "example_error_upper": 0.0006360656909271817,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        28.0,
+        0.0
+      ],
+      "length_Glambda": 28.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.009092886976494742,
+      "example_error_upper": 0.006944780658703465,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        27.04592313609391,
+        7.246933262870581
+      ],
+      "length_Glambda": 28.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.0115947658923577,
+      "example_error_upper": 0.0014593766161071454,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        24.248711305964285,
+        13.999999999999998
+      ],
+      "length_Glambda": 28.000000000000004,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.012580755157333935,
+      "example_error_upper": 0.0007115273798966662,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        19.79898987322333,
+        19.798989873223327
+      ],
+      "length_Glambda": 27.999999999999996,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.013169943714268573,
+      "example_error_upper": 0.0007551656594726799,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        14.000000000000004,
+        24.24871130596428
+      ],
+      "length_Glambda": 28.000000000000004,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.013274220871656157,
+      "example_error_upper": 0.002000722113313488,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        7.246933262870581,
+        27.04592313609391
+      ],
+      "length_Glambda": 28.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.013069743662619216,
+      "example_error_upper": 0.0032680838395237714,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.7145055188062944e-15,
+        28.0
+      ],
+      "length_Glambda": 28.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.013569809695188015,
+      "example_error_upper": 0.0011745560748398342,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -7.246933262870584,
+        27.04592313609391
+      ],
+      "length_Glambda": 28.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.012013104959852246,
+      "example_error_upper": 0.0009945923790951813,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -13.999999999999993,
+        24.248711305964285
+      ],
+      "length_Glambda": 28.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.01107682413053863,
+      "example_error_upper": 0.002143992710111362,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -19.798989873223327,
+        19.79898987322333
+      ],
+      "length_Glambda": 27.999999999999996,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.010209795370293066,
+      "example_error_upper": 0.0007766198951554594,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -24.248711305964285,
+        13.999999999999998
+      ],
+      "length_Glambda": 28.000000000000004,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.00976602375625407,
+      "example_error_upper": 0.0017976516210978857,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -27.04592313609391,
+        7.246933262870589
+      ],
+      "length_Glambda": 28.000000000000004,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.009895387871876146,
+      "example_error_upper": 0.001171240287986432,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        29.0,
+        0.0
+      ],
+      "length_Glambda": 29.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.009343139787640122,
+      "example_error_upper": 0.0023644607587644754,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        28.01184896238298,
+        7.5057523079731014
+      ],
+      "length_Glambda": 29.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.00922293965087697,
+      "example_error_upper": 0.00020168297700256903,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        25.114736709748723,
+        14.499999999999998
+      ],
+      "length_Glambda": 29.000000000000004,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.010221361963759473,
+      "example_error_upper": 0.00020334495625274132,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        20.50609665440988,
+        20.506096654409877
+      ],
+      "length_Glambda": 29.000000000000004,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.010965557372372193,
+      "example_error_upper": 0.001645543414445047,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        14.500000000000004,
+        25.11473670974872
+      ],
+      "length_Glambda": 29.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.011395543783231963,
+      "example_error_upper": 0.004147037580213428,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        7.5057523079731014,
+        28.01184896238298
+      ],
+      "length_Glambda": 29.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.011538183892415005,
+      "example_error_upper": 0.0007895388846121971,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        1.7757378587636622e-15,
+        29.0
+      ],
+      "length_Glambda": 29.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.011447929426412942,
+      "example_error_upper": 0.0002686664853127907,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -7.505752307973105,
+        28.01184896238298
+      ],
+      "length_Glambda": 29.000000000000004,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.01096069919008903,
+      "example_error_upper": 0.0020129182725434763,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -14.499999999999993,
+        25.114736709748723
+      ],
+      "length_Glambda": 28.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.010032036679279198,
+      "example_error_upper": 0.0020356024381106216,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -20.506096654409877,
+        20.50609665440988
+      ],
+      "length_Glambda": 29.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.009024893203947655,
+      "example_error_upper": 0.0008593734966138716,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -25.114736709748723,
+        14.499999999999998
+      ],
+      "length_Glambda": 29.000000000000004,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.008292019324318771,
+      "example_error_upper": 0.0018798333138854446,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -28.011848962382977,
+        7.505752307973109
+      ],
+      "length_Glambda": 28.999999999999996,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.008064902508766696,
+      "example_error_upper": 0.000985190719943324,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        30.0,
+        0.0
+      ],
+      "length_Glambda": 30.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.004408661343376191,
+      "example_error_upper": 0.0008302496613301364,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        28.97777478867205,
+        7.764571353075622
+      ],
+      "length_Glambda": 30.000000000000004,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.004997717435383056,
+      "example_error_upper": 0.00015463215675342538,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        25.98076211353316,
+        14.999999999999998
+      ],
+      "length_Glambda": 30.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.006223622273014406,
+      "example_error_upper": 0.0019760201869126037,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        21.213203435596427,
+        21.213203435596423
+      ],
+      "length_Glambda": 29.999999999999996,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.007247487682046338,
+      "example_error_upper": 0.0009067259307991528,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        15.000000000000004,
+        25.980762113533157
+      ],
+      "length_Glambda": 30.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.007799695743946,
+      "example_error_upper": 0.004132742049672614,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        7.764571353075622,
+        28.97777478867205
+      ],
+      "length_Glambda": 30.000000000000004,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.00796649451184115,
+      "example_error_upper": 0.0005382580617094941,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        1.83697019872103e-15,
+        30.0
+      ],
+      "length_Glambda": 30.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.007594283857236624,
+      "example_error_upper": 0.001227255967478475,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -7.764571353075626,
+        28.97777478867205
+      ],
+      "length_Glambda": 30.000000000000004,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.007319974870587098,
+      "example_error_upper": 0.0003727280026501452,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -14.999999999999993,
+        25.98076211353316
+      ],
+      "length_Glambda": 29.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.006340804828407785,
+      "example_error_upper": 0.002834725112271273,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -21.213203435596423,
+        21.213203435596427
+      ],
+      "length_Glambda": 29.999999999999996,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.005183808007868563,
+      "example_error_upper": 0.0007317561818171881,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -25.98076211353316,
+        14.999999999999998
+      ],
+      "length_Glambda": 30.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.004232247056519669,
+      "example_error_upper": 0.0003770007819423821,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -28.977774788672047,
+        7.76457135307563
+      ],
+      "length_Glambda": 30.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.003783031252799308,
+      "example_error_upper": 0.00046053328631889606,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        31.0,
+        0.0
+      ],
+      "length_Glambda": 31.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.003647126345614195,
+      "example_error_upper": 0.0004424040554770383,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        29.943700614961116,
+        8.023390398178144
+      ],
+      "length_Glambda": 31.0,
+      "angle_deg": 15.000000000000002,
+      "target_visibility_modulus": 0.0037014388750270153,
+      "example_error_upper": 0.000323282438135714,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        26.8467875173176,
+        15.499999999999998
+      ],
+      "length_Glambda": 31.000000000000004,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.0052539980851538,
+      "example_error_upper": 0.0013050896502102313,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        21.920310216782976,
+        21.920310216782973
+      ],
+      "length_Glambda": 31.000000000000004,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.006440973755794358,
+      "example_error_upper": 0.0005851895316126982,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        15.500000000000004,
+        26.846787517317598
+      ],
+      "length_Glambda": 31.000000000000004,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.006920201569259532,
+      "example_error_upper": 0.001698823214293314,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.023390398178144,
+        29.943700614961116
+      ],
+      "length_Glambda": 31.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.006651363539960666,
+      "example_error_upper": 0.0015275963091142463,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.8982025386783976e-15,
+        31.0
+      ],
+      "length_Glambda": 31.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.004690889247619254,
+      "example_error_upper": 0.0018260558377677105,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -8.023390398178146,
+        29.943700614961116
+      ],
+      "length_Glambda": 31.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.004963042343943437,
+      "example_error_upper": 0.0009009766769595561,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -15.499999999999993,
+        26.8467875173176
+      ],
+      "length_Glambda": 30.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.00373972518646957,
+      "example_error_upper": 0.0037656744638170695,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -21.920310216782973,
+        21.920310216782976
+      ],
+      "length_Glambda": 31.000000000000004,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0024625289595748144,
+      "example_error_upper": 0.0007016780470743875,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -26.8467875173176,
+        15.499999999999998
+      ],
+      "length_Glambda": 31.000000000000004,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0015305347087742947,
+      "example_error_upper": 0.001815562947132128,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -29.943700614961113,
+        8.023390398178151
+      ],
+      "length_Glambda": 30.999999999999996,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.001397074732538854,
+      "example_error_upper": 0.0003551456301245144,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        32.0,
+        0.0
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.00525290898038403,
+      "example_error_upper": 0.0011191873206703043,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        30.909626441250186,
+        8.282209443280664
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.007041315256472958,
+      "example_error_upper": 0.0013665858016079055,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        27.71281292110204,
+        15.999999999999998
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.008362678411780832,
+      "example_error_upper": 0.002610760059705819,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        22.627416997969522,
+        22.62741699796952
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.00948977657974263,
+      "example_error_upper": 0.0022153758222243324,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        16.000000000000004,
+        27.712812921102035
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.009947087571020538,
+      "example_error_upper": 0.006030578627500737,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.282209443280664,
+        30.909626441250186
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.009656763845408575,
+      "example_error_upper": 0.0033237183170836022,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        1.959434878635765e-15,
+        32.0
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.009887081363224736,
+      "example_error_upper": 0.0006287906217337406,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -8.282209443280667,
+        30.909626441250186
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.007726065416750029,
+      "example_error_upper": 0.0013589877914821089,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -15.999999999999993,
+        27.71281292110204
+      ],
+      "length_Glambda": 31.999999999999996,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.006664438561055496,
+      "example_error_upper": 0.0059631251199027905,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -22.62741699796952,
+        22.627416997969522
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.005952925462719848,
+      "example_error_upper": 0.0013321509624789705,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -27.71281292110204,
+        15.999999999999998
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.005614493520308244,
+      "example_error_upper": 0.0021673969358739645,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -30.909626441250182,
+        8.282209443280673
+      ],
+      "length_Glambda": 32.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0056361214732807505,
+      "example_error_upper": 0.00044047772805241425,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        33.0,
+        0.0
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.007618794731896605,
+      "example_error_upper": 0.0016850441094470661,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        31.875552267539256,
+        8.541028488383184
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 14.999999999999996,
+      "target_visibility_modulus": 0.009024687913652506,
+      "example_error_upper": 0.0002517075115521378,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        28.578838324886476,
+        16.499999999999996
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.010328369596172277,
+      "example_error_upper": 7.32040058619779e-05,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        23.33452377915607,
+        23.334523779156065
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.011590758063539,
+      "example_error_upper": 0.0007222842863895071,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        16.500000000000004,
+        28.578838324886473
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.012268204707670163,
+      "example_error_upper": 0.007139737056174279,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.541028488383184,
+        31.875552267539256
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.012144454777237567,
+      "example_error_upper": 0.003040932970723431,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.0206672185931327e-15,
+        33.0
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.011709380687345389,
+      "example_error_upper": 0.0006421839959920295,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -8.541028488383189,
+        31.875552267539256
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.010338376850060085,
+      "example_error_upper": 0.00050515392438839,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -16.499999999999993,
+        28.578838324886476
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.009265463427194887,
+      "example_error_upper": 0.006623961864677917,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -23.334523779156065,
+        23.33452377915607
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.00838310267322117,
+      "example_error_upper": 0.003963675710767002,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -28.578838324886476,
+        16.499999999999996
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.007858685443306472,
+      "example_error_upper": 0.0007331469097709327,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -31.875552267539252,
+        8.541028488383194
+      ],
+      "length_Glambda": 33.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.007744611890559019,
+      "example_error_upper": 0.0005897768624675385,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        34.0,
+        0.0
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.008652812790718244,
+      "example_error_upper": 0.0008635356269104917,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        32.84147809382832,
+        8.799847533485705
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.008275279672155104,
+      "example_error_upper": 0.0006640972045473181,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        29.444863728670917,
+        16.999999999999996
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.009632045067175016,
+      "example_error_upper": 0.0003514954245855736,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        24.041630560342618,
+        24.041630560342615
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.011029979719138529,
+      "example_error_upper": 0.000417125494976897,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        17.000000000000004,
+        29.444863728670914
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.011957857569245523,
+      "example_error_upper": 0.002763083269062293,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        8.799847533485705,
+        32.84147809382832
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.012106002339432995,
+      "example_error_upper": 0.0011571262019370197,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.0818995585505003e-15,
+        34.0
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.010775338884935605,
+      "example_error_upper": 0.0011373427949615813,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -8.799847533485709,
+        32.84147809382832
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.010494498763094075,
+      "example_error_upper": 0.0007477277891982589,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -16.999999999999993,
+        29.444863728670917
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.009283557999559308,
+      "example_error_upper": 0.0036744648424254915,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -24.041630560342615,
+        24.041630560342618
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.008194261250762539,
+      "example_error_upper": 0.0015382337286177585,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -29.444863728670917,
+        16.999999999999996
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.007433460185161215,
+      "example_error_upper": 0.00022240106293538878,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -32.84147809382832,
+        8.799847533485714
+      ],
+      "length_Glambda": 34.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.007128921656635619,
+      "example_error_upper": 0.0002459725628216197,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        35.0,
+        0.0
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0036463569362261737,
+      "example_error_upper": 0.0007853262582430375,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        33.80740392011739,
+        9.058666578588227
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 15.000000000000002,
+      "target_visibility_modulus": 0.005166902043225997,
+      "example_error_upper": 0.0002483268396816815,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        30.310889132455355,
+        17.499999999999996
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.006529765098182959,
+      "example_error_upper": 0.001886130440272903,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        24.748737341529164,
+        24.74873734152916
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.008117938806222115,
+      "example_error_upper": 0.0015041129693101629,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        17.500000000000004,
+        30.31088913245535
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.009318450069121373,
+      "example_error_upper": 0.002048923220952023,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        9.058666578588227,
+        33.80740392011739
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.009762830105101759,
+      "example_error_upper": 0.00031095273581253045,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.1431318985078682e-15,
+        35.0
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.009570811379527913,
+      "example_error_upper": 0.0009563336224534362,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -9.05866657858823,
+        33.80740392011739
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.008392490017413412,
+      "example_error_upper": 0.00044811079560704275,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -17.499999999999993,
+        30.310889132455355
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.007095455073228139,
+      "example_error_upper": 0.0009397286899988577,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -24.74873734152916,
+        24.748737341529164
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.005834827085318448,
+      "example_error_upper": 0.00014784377427919798,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -30.310889132455355,
+        17.499999999999996
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.004855810631191088,
+      "example_error_upper": 0.0009120614661779951,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -33.80740392011739,
+        9.058666578588236
+      ],
+      "length_Glambda": 35.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.004337354755479344,
+      "example_error_upper": 0.0007451157919436987,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        36.0,
+        0.0
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0006043118123918652,
+      "example_error_upper": 0.0013002406960480103,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        34.77332974640646,
+        9.317485623690747
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.0009284694448096978,
+      "example_error_upper": 0.0004954758057093621,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        31.176914536239792,
+        17.999999999999996
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.0027193763944307176,
+      "example_error_upper": 0.0023794584587302557,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        25.455844122715714,
+        25.45584412271571
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.0047714917411347145,
+      "example_error_upper": 0.0012313471055501435,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        18.000000000000004,
+        31.17691453623979
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.006438359551211712,
+      "example_error_upper": 0.0022129083023168065,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        9.317485623690747,
+        34.77332974640646
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.007253467052805146,
+      "example_error_upper": 0.000975252467031177,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.204364238465236e-15,
+        36.0
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.007309340185734247,
+      "example_error_upper": 0.0014244213091301897,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -9.31748562369075,
+        34.77332974640646
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.006256260163433434,
+      "example_error_upper": 0.0008202801695583357,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -17.999999999999993,
+        31.176914536239792
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.005037461312715446,
+      "example_error_upper": 0.002779897796837363,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -25.45584412271571,
+        25.455844122715714
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0038137274180313303,
+      "example_error_upper": 0.0013628540740469649,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -31.176914536239792,
+        17.999999999999996
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0027643553959478206,
+      "example_error_upper": 0.00056063069893335,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -34.77332974640645,
+        9.317485623690757
+      ],
+      "length_Glambda": 36.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0018462105026014637,
+      "example_error_upper": 9.998371434656855e-05,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        37.0,
+        0.0
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.002996885635632708,
+      "example_error_upper": 0.0008407101005943928,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        35.73925557269553,
+        9.576304668793266
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.003289535365846633,
+      "example_error_upper": 0.00022512992679090587,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        32.04293994002423,
+        18.499999999999996
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.003581881999814522,
+      "example_error_upper": 0.0018713896661527291,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        26.16295090390226,
+        26.162950903902257
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.0050416567586422,
+      "example_error_upper": 0.000689430232133673,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        18.500000000000004,
+        32.042939940024226
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.006659120737740482,
+      "example_error_upper": 0.0015139188736968331,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        9.576304668793266,
+        35.73925557269553
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.007638947977933739,
+      "example_error_upper": 0.0020239093410905594,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.2655965784226034e-15,
+        37.0
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.008874920246765342,
+      "example_error_upper": 0.0021068362120735193,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -9.576304668793272,
+        35.73925557269553
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.007171512725127898,
+      "example_error_upper": 0.0016671013651740636,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -18.499999999999993,
+        32.04293994002423
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.006341727892839124,
+      "example_error_upper": 0.004814665097445836,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -26.162950903902257,
+        26.16295090390226
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.005600355845342158,
+      "example_error_upper": 0.0008916957985863356,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -32.04293994002423,
+        18.499999999999996
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.004984290575221192,
+      "example_error_upper": 0.0009061397642521297,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -35.73925557269553,
+        9.576304668793277
+      ],
+      "length_Glambda": 37.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.004444146764735471,
+      "example_error_upper": 0.0009267574780447022,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        38.0,
+        0.0
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.006746711524361384,
+      "example_error_upper": 0.00030938696808388956,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        36.70518139898459,
+        9.835123713895788
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.005813125522107882,
+      "example_error_upper": 0.0008923276453560508,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        32.908965343808674,
+        18.999999999999996
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.006139603946949128,
+      "example_error_upper": 0.0022556188536629095,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        26.870057685088806,
+        26.870057685088803
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.007261181958304104,
+      "example_error_upper": 0.000658394636356115,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        19.000000000000004,
+        32.90896534380867
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.00867292512418051,
+      "example_error_upper": 0.003024464161487407,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        9.835123713895788,
+        36.70518139898459
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.00965217848622428,
+      "example_error_upper": 0.0021008275060206815,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.326828918379971e-15,
+        38.0
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.008746302670821372,
+      "example_error_upper": 0.0026945474839772878,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -9.835123713895792,
+        36.70518139898459
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.00935480874346807,
+      "example_error_upper": 0.0007502347780145155,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -18.999999999999993,
+        32.908965343808674
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.008564908792996899,
+      "example_error_upper": 0.005258890293244101,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -26.870057685088803,
+        26.870057685088806
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.007815369405814161,
+      "example_error_upper": 0.00031605670206953825,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -32.908965343808674,
+        18.999999999999996
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.007168309608477214,
+      "example_error_upper": 0.0003515934488185022,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -36.70518139898459,
+        9.835123713895799
+      ],
+      "length_Glambda": 38.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.006619716701864367,
+      "example_error_upper": 0.0013849464454513088,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        39.0,
+        0.0
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.006722951067136176,
+      "example_error_upper": 0.00020663771395688544,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        37.671107225273666,
+        10.09394275899831
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.006227703418803761,
+      "example_error_upper": 0.0006834842416159098,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        33.77499074759311,
+        19.499999999999996
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.006744423403016891,
+      "example_error_upper": 0.0013909966038302447,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        27.577164466275356,
+        27.577164466275352
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.007937668043931864,
+      "example_error_upper": 0.00022355813268866518,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        19.500000000000004,
+        33.77499074759311
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.009351004683883531,
+      "example_error_upper": 0.0014467734430085753,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        10.09394275899831,
+        37.671107225273666
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.010307195462115726,
+      "example_error_upper": 0.0005120481249441203,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.388061258337339e-15,
+        39.0
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.010284311946178551,
+      "example_error_upper": 0.0018019339804991978,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -10.093942758998313,
+        37.671107225273666
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.009978670955788112,
+      "example_error_upper": 0.00042524256189798056,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -19.499999999999993,
+        33.77499074759311
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.009112161024000925,
+      "example_error_upper": 0.003847434047865889,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -27.577164466275352,
+        27.577164466275356
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0081871565090568,
+      "example_error_upper": 0.0008965760654073528,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -33.77499074759311,
+        19.499999999999996
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.007377662697743976,
+      "example_error_upper": 0.00046369165501867777,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -37.67110722527366,
+        10.09394275899832
+      ],
+      "length_Glambda": 39.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0067479659927661695,
+      "example_error_upper": 0.0011112165810469518,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        40.0,
+        0.0
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0035055295655305224,
+      "example_error_upper": 0.0010023392437151055,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        38.63703305156273,
+        10.35276180410083
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.004535188320163223,
+      "example_error_upper": 0.00012086289808385837,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        34.64101615137755,
+        19.999999999999996
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.005217917233991129,
+      "example_error_upper": 0.0012056114720095197,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        28.284271247461902,
+        28.2842712474619
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.006508419458278487,
+      "example_error_upper": 0.0012193925021864631,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        20.000000000000004,
+        34.64101615137754
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.007965553265800507,
+      "example_error_upper": 0.0007543380170999172,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        10.35276180410083,
+        38.63703305156273
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.008956973048824052,
+      "example_error_upper": 0.0027945826272618773,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.4492935982947065e-15,
+        40.0
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.010126105156207352,
+      "example_error_upper": 0.0007370759065754157,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -10.352761804100833,
+        38.63703305156273
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.008591721058612342,
+      "example_error_upper": 0.0009118552555165979,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -19.999999999999993,
+        34.64101615137755
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.00761251627761086,
+      "example_error_upper": 0.0021513903579394485,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -28.2842712474619,
+        28.284271247461902
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.00653241284938707,
+      "example_error_upper": 0.0020924857272726404,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -34.64101615137755,
+        19.999999999999996
+      ],
+      "length_Glambda": 40.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.005571476095235691,
+      "example_error_upper": 0.002719094912247538,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -38.637033051562724,
+        10.35276180410084
+      ],
+      "length_Glambda": 39.99999999999999,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.004858481806478891,
+      "example_error_upper": 0.0023120988508096643,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        41.0,
+        0.0
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0020044987778919028,
+      "example_error_upper": 0.0012433128268481692,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        39.6029588778518,
+        10.61158084920335
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.0014689327854600092,
+      "example_error_upper": 0.0007790000065189689,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        35.50704155516199,
+        20.499999999999996
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.0023129841854143333,
+      "example_error_upper": 0.0017328601251165438,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        28.99137802864845,
+        28.991378028648445
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.0037710188214119503,
+      "example_error_upper": 0.004551433681577282,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        20.500000000000004,
+        35.50704155516198
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.005383811991788533,
+      "example_error_upper": 0.0006413128779158116,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        10.61158084920335,
+        39.6029588778518
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.006524936262282249,
+      "example_error_upper": 0.0024892934849026892,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.510525938252074e-15,
+        41.0
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.00661162745082604,
+      "example_error_upper": 0.0002180408494536351,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -10.611580849203355,
+        39.6029588778518
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.0062845453631129415,
+      "example_error_upper": 0.001294359099143654,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -20.49999999999999,
+        35.50704155516199
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.005259820358079217,
+      "example_error_upper": 0.0010434792294819178,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -28.991378028648445,
+        28.99137802864845
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0040726190719046805,
+      "example_error_upper": 0.0023399642058040257,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -35.50704155516199,
+        20.499999999999996
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0029448799544734006,
+      "example_error_upper": 0.001197842234269376,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -39.6029588778518,
+        10.611580849203362
+      ],
+      "length_Glambda": 41.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0020052027209295255,
+      "example_error_upper": 0.0011176426750249663,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        42.0,
+        0.0
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.002036483614239254,
+      "example_error_upper": 0.0011632615679741342,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        40.56888470414087,
+        10.870399894305871
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.0018510433374668144,
+      "example_error_upper": 0.0009428621295142882,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        36.373066958946424,
+        20.999999999999996
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.001639455823838739,
+      "example_error_upper": 0.0018702389245077626,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        29.698484809834998,
+        29.698484809834994
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.002492373885876225,
+      "example_error_upper": 0.004810788588562105,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        21.000000000000004,
+        36.373066958946424
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.004124259668390086,
+      "example_error_upper": 0.001810565912971186,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        10.870399894305871,
+        40.56888470414087
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.0054715988225723855,
+      "example_error_upper": 0.0021386452080088807,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.5717582782094417e-15,
+        42.0
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.005837766491178094,
+      "example_error_upper": 0.0003955543573345736,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -10.870399894305876,
+        40.56888470414087
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.005692550681455555,
+      "example_error_upper": 0.0028049268574717704,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -20.99999999999999,
+        36.373066958946424
+      ],
+      "length_Glambda": 41.99999999999999,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.004914975389189468,
+      "example_error_upper": 0.0016890808941774434,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -29.698484809834994,
+        29.698484809834998
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.004018122155339599,
+      "example_error_upper": 0.0012904654644398223,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -36.373066958946424,
+        20.999999999999996
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0032420789969902285,
+      "example_error_upper": 0.0007081689053292529,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -40.568884704140864,
+        10.870399894305883
+      ],
+      "length_Glambda": 42.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0026504471689473477,
+      "example_error_upper": 0.0014177462021044314,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        43.0,
+        0.0
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.005515219558193375,
+      "example_error_upper": 0.0006646232214331397,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        41.53481053042994,
+        11.129218939408393
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.004347952200239457,
+      "example_error_upper": 0.001875177298624429,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        37.239092362730865,
+        21.499999999999996
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.004039282300526104,
+      "example_error_upper": 0.0013023073704896183,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        30.405591591021544,
+        30.40559159102154
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.0043277560815444946,
+      "example_error_upper": 0.003356966376602177,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        21.500000000000004,
+        37.23909236273086
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.005497486281114906,
+      "example_error_upper": 0.001522470218558918,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        11.129218939408393,
+        41.53481053042994
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.006782345232933045,
+      "example_error_upper": 0.0023855301871019436,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.6329906181668092e-15,
+        43.0
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.006636834292263897,
+      "example_error_upper": 0.0013015713834805525,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -11.129218939408396,
+        41.53481053042994
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.007344944929450746,
+      "example_error_upper": 0.0026849702115374526,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -21.49999999999999,
+        37.239092362730865
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.00678337591571583,
+      "example_error_upper": 0.003366348910660144,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -30.40559159102154,
+        30.405591591021544
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.006091786357311107,
+      "example_error_upper": 0.0025340553653068693,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -37.239092362730865,
+        21.499999999999996
+      ],
+      "length_Glambda": 43.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.005481910324517309,
+      "example_error_upper": 0.0016873308684965055,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -41.53481053042993,
+        11.129218939408403
+      ],
+      "length_Glambda": 42.99999999999999,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.005024670009340812,
+      "example_error_upper": 0.0009294945196895005,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        44.0,
+        0.0
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0051038886926361,
+      "example_error_upper": 0.0008334472811951766,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        42.500736356719,
+        11.388037984510913
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.00523163108113724,
+      "example_error_upper": 0.0022257069086256795,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        38.105117766515306,
+        21.999999999999996
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.005065126029410533,
+      "example_error_upper": 0.0031879069801201408,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        31.112698372208094,
+        31.112698372208087
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.005455785974662438,
+      "example_error_upper": 0.0004148473842738821,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        22.000000000000004,
+        38.1051177665153
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.006626300832647546,
+      "example_error_upper": 0.0017014500111838101,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        11.388037984510913,
+        42.500736356719
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.00794071816211419,
+      "example_error_upper": 0.0018095637429692095,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        2.6942229581241772e-15,
+        44.0
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.009588058394634894,
+      "example_error_upper": 0.0006770649966974115,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -11.388037984510918,
+        42.500736356719
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.008607711616700103,
+      "example_error_upper": 0.001713359395215282,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -21.99999999999999,
+        38.105117766515306
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.008012008809272952,
+      "example_error_upper": 0.0031289323564628775,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -31.112698372208087,
+        31.112698372208094
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.007223965809029151,
+      "example_error_upper": 0.0009117814427134436,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -38.105117766515306,
+        21.999999999999996
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.00652410812922026,
+      "example_error_upper": 0.0009191179801180446,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -42.500736356719,
+        11.388037984510925
+      ],
+      "length_Glambda": 44.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.005963920098947424,
+      "example_error_upper": 0.000599259689762115,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        45.0,
+        0.0
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.004364513894322421,
+      "example_error_upper": 0.000660834940850728,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        43.466662183008076,
+        11.646857029613432
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 14.999999999999996,
+      "target_visibility_modulus": 0.004417075104044771,
+      "example_error_upper": 0.0009850000965347422,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        38.97114317029974,
+        22.499999999999996
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.004376923877190626,
+      "example_error_upper": 0.0018416292818026036,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        31.81980515339464,
+        31.819805153394636
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.00489955467379043,
+      "example_error_upper": 0.0029637333159946203,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        22.500000000000004,
+        38.97114317029974
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.006118003135589266,
+      "example_error_upper": 0.0004115161632215949,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        11.646857029613432,
+        43.466662183008076
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.007455063690357178,
+      "example_error_upper": 0.0007625677308459385,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.7554552980815448e-15,
+        45.0
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.00833451089127849,
+      "example_error_upper": 0.0008908127722829463,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -11.646857029613438,
+        43.466662183008076
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.008161554815480077,
+      "example_error_upper": 0.0009901802489527191,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -22.49999999999999,
+        38.97114317029974
+      ],
+      "length_Glambda": 44.99999999999999,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.007519301066723875,
+      "example_error_upper": 0.0034904101127193827,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -31.819805153394636,
+        31.81980515339464
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.006648286447511633,
+      "example_error_upper": 0.002434170627402584,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -38.97114317029974,
+        22.499999999999996
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.005825381104194023,
+      "example_error_upper": 0.0015551386492773265,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -43.46666218300807,
+        11.646857029613447
+      ],
+      "length_Glambda": 45.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.005169803010379224,
+      "example_error_upper": 0.0010167948644315451,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        46.0,
+        0.0
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0034293709032853187,
+      "example_error_upper": 0.0004353160357586745,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        44.43258800929714,
+        11.905676074715954
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.002300251911617807,
+      "example_error_upper": 0.00016312177293753398,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        39.83716857408418,
+        22.999999999999996
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.002375664156742068,
+      "example_error_upper": 0.002545021875307336,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        32.526911934581186,
+        32.526911934581186
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 45.0,
+      "target_visibility_modulus": 0.0029753308995052216,
+      "example_error_upper": 0.001082316753987005,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        23.000000000000004,
+        39.837168574084174
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.004189531413119234,
+      "example_error_upper": 0.00026781324176957397,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        11.905676074715954,
+        44.43258800929714
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.00551050388591941,
+      "example_error_upper": 0.00029703898214327677,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.8166876380389124e-15,
+        46.0
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.0053457335187878105,
+      "example_error_upper": 0.0006367519827891422,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -11.90567607471596,
+        44.43258800929714
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.006293540383405434,
+      "example_error_upper": 0.003248526425816124,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -22.99999999999999,
+        39.83716857408418
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.005678238233712788,
+      "example_error_upper": 0.0021745916308069883,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -32.526911934581186,
+        32.526911934581186
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.004762739467487666,
+      "example_error_upper": 0.0011755615797152583,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -39.83716857408418,
+        22.999999999999996
+      ],
+      "length_Glambda": 46.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.003853201912636457,
+      "example_error_upper": 0.0002268070179374628,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -44.432588009297135,
+        11.905676074715966
+      ],
+      "length_Glambda": 45.99999999999999,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.003076336016786536,
+      "example_error_upper": 0.0014961796053629575,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        47.0,
+        0.0
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.0006426930215971701,
+      "example_error_upper": 0.0007278238854962791,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        45.39851383558621,
+        12.164495119818476
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 15.000000000000002,
+      "target_visibility_modulus": 0.0006896225008354158,
+      "example_error_upper": 0.0012561478079845076,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        40.70319397786862,
+        23.499999999999996
+      ],
+      "length_Glambda": 47.00000000000001,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.001153291229205267,
+      "example_error_upper": 0.0013564646694398542,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        33.23401871576774,
+        33.23401871576773
+      ],
+      "length_Glambda": 47.00000000000001,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.0014585332039526058,
+      "example_error_upper": 0.0004382125289438771,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        23.500000000000004,
+        40.703193977868615
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.00231876627337557,
+      "example_error_upper": 0.0006126415147063478,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.164495119818476,
+        45.39851383558621
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.0035503675696772347,
+      "example_error_upper": 0.0006959417180016844,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.87791997799628e-15,
+        47.0
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.004823012126873946,
+      "example_error_upper": 0.001467867653699364,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -12.16449511981848,
+        45.39851383558621
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.004504819526114408,
+      "example_error_upper": 0.0014860492583494268,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -23.49999999999999,
+        40.70319397786862
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.0039965123141463815,
+      "example_error_upper": 0.0016767910226016592,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -33.23401871576773,
+        33.23401871576774
+      ],
+      "length_Glambda": 47.00000000000001,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.0031601339449701285,
+      "example_error_upper": 0.0010164326149522277,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -40.70319397786862,
+        23.499999999999996
+      ],
+      "length_Glambda": 47.00000000000001,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0022048292566213385,
+      "example_error_upper": 0.0011262170848548346,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -45.39851383558621,
+        12.164495119818488
+      ],
+      "length_Glambda": 47.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.001219739428117032,
+      "example_error_upper": 0.001286949217914212,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        48.0,
+        0.0
+      ],
+      "length_Glambda": 48.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.002980876082208062,
+      "example_error_upper": 0.0007743202574787499,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        46.36443966187528,
+        12.423314164920995
+      ],
+      "length_Glambda": 48.00000000000001,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.0028632176604418097,
+      "example_error_upper": 0.0038697036120975085,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        41.569219381653056,
+        23.999999999999996
+      ],
+      "length_Glambda": 48.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.0031133924026086972,
+      "example_error_upper": 0.001229490998496406,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        33.941125496954285,
+        33.94112549695428
+      ],
+      "length_Glambda": 48.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.0031215941246609184,
+      "example_error_upper": 0.002813934404636595,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        24.000000000000007,
+        41.569219381653056
+      ],
+      "length_Glambda": 48.00000000000001,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.00328402898390755,
+      "example_error_upper": 0.00041512663273225985,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.423314164920995,
+        46.36443966187528
+      ],
+      "length_Glambda": 48.00000000000001,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.003978838269324789,
+      "example_error_upper": 0.0007203222606037194,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        2.9391523179536475e-15,
+        48.0
+      ],
+      "length_Glambda": 48.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.004812871132701393,
+      "example_error_upper": 0.00047808763116556543,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -12.423314164921,
+        46.36443966187528
+      ],
+      "length_Glambda": 48.00000000000001,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.004817813855059419,
+      "example_error_upper": 0.0019611707593283545,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -23.99999999999999,
+        41.569219381653056
+      ],
+      "length_Glambda": 47.99999999999999,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.004470148842874079,
+      "example_error_upper": 0.0004700835675032983,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -33.94112549695428,
+        33.941125496954285
+      ],
+      "length_Glambda": 48.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.003863906765041494,
+      "example_error_upper": 0.0014582322901955922,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -41.569219381653056,
+        23.999999999999996
+      ],
+      "length_Glambda": 48.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.0032113040008644738,
+      "example_error_upper": 0.0025958542604454394,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -46.364439661875274,
+        12.42331416492101
+      ],
+      "length_Glambda": 48.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0027286370290487724,
+      "example_error_upper": 0.005606791918223741,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        49.0,
+        0.0
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.003245244418198499,
+      "example_error_upper": 0.00036717287653523787,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        47.33036548816435,
+        12.682133210023515
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.00417871964032816,
+      "example_error_upper": 0.0018846151616294343,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        42.4352447854375,
+        24.499999999999996
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 29.999999999999996,
+      "target_visibility_modulus": 0.004393979003405823,
+      "example_error_upper": 0.0028319613791250487,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        34.64823227814083,
+        34.648232278140824
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.004509425830583029,
+      "example_error_upper": 0.0025683527605004945,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        24.500000000000007,
+        42.43524478543749
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.004777475616277897,
+      "example_error_upper": 0.002095130159094833,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        12.682133210023515,
+        47.33036548816435
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.0053963706166766014,
+      "example_error_upper": 0.00018465995467682088,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        3.0003846579110155e-15,
+        49.0
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.006661634383762228,
+      "example_error_upper": 0.0004390400946317776,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -12.682133210023522,
+        47.33036548816435
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.006096753254658814,
+      "example_error_upper": 0.00022750695188391385,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -24.49999999999999,
+        42.4352447854375
+      ],
+      "length_Glambda": 48.99999999999999,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.005736293064567427,
+      "example_error_upper": 0.0017774126296578531,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -34.648232278140824,
+        34.64823227814083
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.005113616838423934,
+      "example_error_upper": 0.00010931263811310606,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -42.4352447854375,
+        24.499999999999996
+      ],
+      "length_Glambda": 49.0,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.004498354052236105,
+      "example_error_upper": 0.000880720138583601,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -47.33036548816434,
+        12.68213321002353
+      ],
+      "length_Glambda": 48.99999999999999,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.00407117454959598,
+      "example_error_upper": 0.004107974058500737,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        50.0,
+        0.0
+      ],
+      "length_Glambda": 50.0,
+      "angle_deg": 0.0,
+      "target_visibility_modulus": 0.004401059956099687,
+      "example_error_upper": 0.0002319194474389892,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        48.29629131445341,
+        12.940952255126037
+      ],
+      "length_Glambda": 49.99999999999999,
+      "angle_deg": 14.999999999999998,
+      "target_visibility_modulus": 0.0041065257749304685,
+      "example_error_upper": 0.0011816882946715352,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        43.30127018922194,
+        24.999999999999996
+      ],
+      "length_Glambda": 50.00000000000001,
+      "angle_deg": 29.999999999999993,
+      "target_visibility_modulus": 0.004314817088846353,
+      "example_error_upper": 0.0046969540257814505,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        35.35533905932738,
+        35.35533905932737
+      ],
+      "length_Glambda": 49.99999999999999,
+      "angle_deg": 44.99999999999999,
+      "target_visibility_modulus": 0.00455211640660495,
+      "example_error_upper": 0.00015718312256652938,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        25.000000000000007,
+        43.30127018922193
+      ],
+      "length_Glambda": 50.00000000000001,
+      "angle_deg": 59.99999999999999,
+      "target_visibility_modulus": 0.005015338224573527,
+      "example_error_upper": 0.00022075031513647814,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        12.940952255126037,
+        48.29629131445341
+      ],
+      "length_Glambda": 50.0,
+      "angle_deg": 75.0,
+      "target_visibility_modulus": 0.005787055073218407,
+      "example_error_upper": 0.0013800875440552669,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        3.061616997868383e-15,
+        50.0
+      ],
+      "length_Glambda": 50.0,
+      "angle_deg": 90.0,
+      "target_visibility_modulus": 0.005629480581766041,
+      "example_error_upper": 0.0017618342216866117,
+      "minimax_error": 0.0
+    },
+    {
+      "uv_Glambda": [
+        -12.940952255126042,
+        48.29629131445341
+      ],
+      "length_Glambda": 50.0,
+      "angle_deg": 105.00000000000001,
+      "target_visibility_modulus": 0.0064838671494929605,
+      "example_error_upper": 0.00028747483875472693,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -24.99999999999999,
+        43.30127018922194
+      ],
+      "length_Glambda": 50.0,
+      "angle_deg": 119.99999999999999,
+      "target_visibility_modulus": 0.006031172138897463,
+      "example_error_upper": 0.0004893028373612494,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -35.35533905932737,
+        35.35533905932738
+      ],
+      "length_Glambda": 49.99999999999999,
+      "angle_deg": 135.0,
+      "target_visibility_modulus": 0.005329113053214906,
+      "example_error_upper": 0.0003035566772281828,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -43.30127018922194,
+        24.999999999999996
+      ],
+      "length_Glambda": 50.00000000000001,
+      "angle_deg": 150.0,
+      "target_visibility_modulus": 0.004640124226809376,
+      "example_error_upper": 0.0008431707202025879,
+      "minimax_error": null
+    },
+    {
+      "uv_Glambda": [
+        -48.29629131445341,
+        12.940952255126051
+      ],
+      "length_Glambda": 50.0,
+      "angle_deg": 165.0,
+      "target_visibility_modulus": 0.0041571490443837854,
+      "example_error_upper": 0.0035615294227573525,
+      "minimax_error": 0.0
+    }
+  ],
+  "closure_triangle": {
+    "utc_decimal_hours": 4.89861095,
+    "stations": [
+      "AA",
+      "PV",
+      "SM"
+    ],
+    "BC_BA_CA_Glambda": [
+      [
+        8.101279744,
+        1.455295232
+      ],
+      [
+        2.475823616,
+        5.460496896
+      ],
+      [
+        -5.625507328,
+        4.005178624
+      ]
+    ]
+  },
+  "closure_candidate_count": 484,
+  "closure_tested_sites": [
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.2567086280745903,
+      "certificate_margin": -0.2567086280745903,
+      "target_closures": [
+        [
+          -0.6699444010884027,
+          -0.5776342874012517
+        ],
+        [
+          -4.616919196221704,
+          0.9892550230872577
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.6704946264374559,
+          -0.5776737821705471
+        ],
+        [
+          -4.616287133837676,
+          0.9920766547777583
+        ]
+      ],
+      "gain_invariance_max_error": 1.831026719408895e-15,
+      "space_uv_relative_to_first_Glambda": [
+        8.693332436601615,
+        2.3293714059226867
+      ],
+      "lengths_Glambda": [
+        9.0,
+        6.961419594369441,
+        14.4165703978615
+      ],
+      "uv_Glambda": [
+        [
+          8.693332436601615,
+          2.3293714059226867
+        ],
+        [
+          6.217508820601616,
+          -3.1311254900773138
+        ],
+        [
+          14.318839764601616,
+          -1.6758072180773134
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.032062475314048516,
+        0.09654575903685834,
+        0.014808958961024219
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.28674658468559205,
+      "certificate_margin": -0.28674658468559205,
+      "target_closures": [
+        [
+          0.18186874413849635,
+          -0.5598432459111726
+        ],
+        [
+          -5.002824976125268,
+          1.6943422638792562
+        ]
+      ],
+      "example_null_closures": [
+        [
+          0.18101690120979724,
+          -0.559614747422657
+        ],
+        [
+          -5.0003104726767145,
+          1.695558294132496
+        ]
+      ],
+      "gain_invariance_max_error": 9.155133597044475e-16,
+      "space_uv_relative_to_first_Glambda": [
+        8.660254037844387,
+        4.999999999999999
+      ],
+      "lengths_Glambda": [
+        10.0,
+        6.20155117965336,
+        14.320357794831756
+      ],
+      "uv_Glambda": [
+        [
+          8.660254037844387,
+          4.999999999999999
+        ],
+        [
+          6.184430421844388,
+          -0.4604968960000013
+        ],
+        [
+          14.285761365844387,
+          0.9948213759999991
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.020607308512257328,
+        0.10431315900753092,
+        0.014303266346436633
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.15897455888116513,
+      "certificate_margin": -0.15897455888116513,
+      "target_closures": [
+        [
+          0.44865985371119155,
+          -0.20273930425221404
+        ],
+        [
+          -2.3734408735295296,
+          1.6670689492613466
+        ]
+      ],
+      "example_null_closures": [
+        [
+          0.4480292124722944,
+          -0.20317094552034853
+        ],
+        [
+          -2.3720082622254184,
+          1.667611047203835
+        ]
+      ],
+      "gain_invariance_max_error": 9.155133597044475e-16,
+      "space_uv_relative_to_first_Glambda": [
+        5.500000000000001,
+        9.526279441628825
+      ],
+      "lengths_Glambda": [
+        11.0,
+        5.067171845308122,
+        12.42012349148765
+      ],
+      "uv_Glambda": [
+        [
+          5.500000000000001,
+          9.526279441628825
+        ],
+        [
+          3.024176384000001,
+          4.065782545628824
+        ],
+        [
+          11.125507328000001,
+          5.521100817628825
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.041471367819727684,
+        0.13782138673852415,
+        0.034415101718311296
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.17461579010636818,
+      "certificate_margin": -0.17461579010636818,
+      "target_closures": [
+        [
+          0.5996607204698476,
+          -0.09254055128043226
+        ],
+        [
+          -2.8461924525728985,
+          1.4216867664112847
+        ]
+      ],
+      "example_null_closures": [
+        [
+          0.6003026236488588,
+          -0.09326557826633536
+        ],
+        [
+          -2.845481371611963,
+          1.4226682716748291
+        ]
+      ],
+      "gain_invariance_max_error": 1.1102230246251565e-15,
+      "space_uv_relative_to_first_Glambda": [
+        6.000000000000002,
+        10.392304845413264
+      ],
+      "lengths_Glambda": [
+        12.000000000000002,
+        6.061563233641895,
+        13.264531729452292
+      ],
+      "uv_Glambda": [
+        [
+          6.000000000000002,
+          10.392304845413264
+        ],
+        [
+          3.5241763840000018,
+          4.931807949413264
+        ],
+        [
+          11.625507328000001,
+          6.387126221413264
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.04562781617116376,
+        0.13496517617093512,
+        0.030724110639957898
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.024119814322210387,
+      "certificate_margin": -0.024119814322210387,
+      "target_closures": [
+        [
+          -0.13193471405797175,
+          0.023271894369202926
+        ],
+        [
+          0.04604949522570837,
+          0.08460829365637769
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.13179481884940675,
+          0.023397102614649647
+        ],
+        [
+          0.046088399049455456,
+          0.08452031771266298
+        ]
+      ],
+      "gain_invariance_max_error": 1.734723475976807e-17,
+      "space_uv_relative_to_first_Glambda": [
+        -5.999999999999997,
+        10.392304845413264
+      ],
+      "lengths_Glambda": [
+        11.999999999999998,
+        9.80623860710309,
+        6.398095508012253
+      ],
+      "uv_Glambda": [
+        [
+          -5.999999999999997,
+          10.392304845413264
+        ],
+        [
+          -8.475823615999998,
+          4.931807949413264
+        ],
+        [
+          -0.37449267199999703,
+          6.387126221413264
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.04288828659853576,
+        0.01739622285697759,
+        0.13079539220343273
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 3.594626793400198,
+      "certificate_margin": -3.594626793400198,
+      "target_closures": [
+        [
+          14.307328679052656,
+          -10.353859316226414
+        ],
+        [
+          -36.790812582757525,
+          55.644550396558884
+        ]
+      ],
+      "example_null_closures": [
+        [
+          14.304720175992475,
+          -10.373486672929875
+        ],
+        [
+          -36.74715233888889,
+          55.66244739217899
+        ]
+      ],
+      "gain_invariance_max_error": 7.105427357601002e-15,
+      "space_uv_relative_to_first_Glambda": [
+        9.19238815542512,
+        9.192388155425117
+      ],
+      "lengths_Glambda": [
+        13.000000000000002,
+        7.683700383567579,
+        15.699591373045928
+      ],
+      "uv_Glambda": [
+        [
+          9.19238815542512,
+          9.192388155425117
+        ],
+        [
+          6.71656453942512,
+          3.731891259425117
+        ],
+        [
+          14.817895483425119,
+          5.187209531425117
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.037683136321312205,
+        0.08029476188872242,
+        0.0008717740419919675
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.1981069868181892,
+      "certificate_margin": -0.1981069868181892,
+      "target_closures": [
+        [
+          0.7704143936428528,
+          -0.026044413317526806
+        ],
+        [
+          -3.331044484302398,
+          1.4193851026653903
+        ]
+      ],
+      "example_null_closures": [
+        [
+          0.7714340641565522,
+          -0.02686157287459345
+        ],
+        [
+          -3.330115205684234,
+          1.4207106301849997
+        ]
+      ],
+      "gain_invariance_max_error": 1.8388068845354155e-16,
+      "space_uv_relative_to_first_Glambda": [
+        6.500000000000002,
+        11.258330249197702
+      ],
+      "lengths_Glambda": [
+        13.0,
+        7.0575397385346,
+        14.129265248394544
+      ],
+      "uv_Glambda": [
+        [
+          6.500000000000002,
+          11.258330249197702
+        ],
+        [
+          4.024176384000002,
+          5.797833353197701
+        ],
+        [
+          12.125507328000001,
+          7.2531516251977015
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.04217501449679961,
+        0.11175521480374254,
+        0.022353670425955572
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.02662531032728073,
+      "certificate_margin": -0.02662531032728073,
+      "target_closures": [
+        [
+          -0.15420970956735422,
+          0.018403028216545828
+        ],
+        [
+          -0.05021908732023821,
+          0.15698765056077488
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.15429344707293585,
+          0.018586227240296384
+        ],
+        [
+          -0.05009209650448291,
+          0.15695532563798095
+        ]
+      ],
+      "gain_invariance_max_error": 4.5102810375396984e-17,
+      "space_uv_relative_to_first_Glambda": [
+        -6.499999999999997,
+        11.258330249197703
+      ],
+      "lengths_Glambda": [
+        12.999999999999998,
+        10.685517356543622,
+        7.305679019193889
+      ],
+      "uv_Glambda": [
+        [
+          -6.499999999999997,
+          11.258330249197703
+        ],
+        [
+          -8.975823615999998,
+          5.797833353197703
+        ],
+        [
+          -0.874492671999997,
+          7.253151625197703
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.039735778090898614,
+        0.023790082098998442,
+        0.10453586789819044
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.020529143874003255,
+      "certificate_margin": -0.020529143874003255,
+      "target_closures": [
+        [
+          -0.11615240219095332,
+          -0.009064972313849144
+        ],
+        [
+          -0.13635189796187233,
+          0.0414085037146335
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.11617955471816248,
+          -0.008940347361272206
+        ],
+        [
+          -0.13633021946425147,
+          0.0414524828170545
+        ]
+      ],
+      "gain_invariance_max_error": 1.1188630228279524e-16,
+      "space_uv_relative_to_first_Glambda": [
+        -11.258330249197703,
+        6.499999999999999
+      ],
+      "lengths_Glambda": [
+        13.0,
+        13.773436357574338,
+        6.1605866408741266
+      ],
+      "uv_Glambda": [
+        [
+          -11.258330249197703,
+          6.499999999999999
+        ],
+        [
+          -13.734153865197703,
+          1.0395031039999987
+        ],
+        [
+          -5.632822921197703,
+          2.494821375999999
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.03119580490336612,
+        0.021524949229079358,
+        0.10939951964707259
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.25999592307017577,
+      "certificate_margin": -0.25999592307017577,
+      "target_closures": [
+        [
+          1.1124587929791045,
+          -0.06709399030644009
+        ],
+        [
+          -4.274301952182337,
+          2.1524329384914713
+        ]
+      ],
+      "example_null_closures": [
+        [
+          1.1139020156733754,
+          -0.06816102108941899
+        ],
+        [
+          -4.272889391020885,
+          2.153948198584861
+        ]
+      ],
+      "gain_invariance_max_error": 9.930136612989092e-16,
+      "space_uv_relative_to_first_Glambda": [
+        7.000000000000002,
+        12.12435565298214
+      ],
+      "lengths_Glambda": [
+        14.000000000000002,
+        8.054513361249759,
+        15.010811800743255
+      ],
+      "uv_Glambda": [
+        [
+          7.000000000000002,
+          12.12435565298214
+        ],
+        [
+          4.524176384000002,
+          6.66385875698214
+        ],
+        [
+          12.625507328000001,
+          8.11917702898214
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.032579950999832054,
+        0.07892159202480892,
+        0.011943842598319952
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.027161548948995255,
+      "certificate_margin": -0.027161548948995255,
+      "target_closures": [
+        [
+          -0.16472131711653198,
+          0.01308723339804428
+        ],
+        [
+          -0.10772621655211609,
+          0.2899462411498369
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.1649638635841011,
+          0.013285957850956421
+        ],
+        [
+          -0.10755611551858373,
+          0.2899882470776608
+        ]
+      ],
+      "gain_invariance_max_error": 5.551115123125783e-17,
+      "space_uv_relative_to_first_Glambda": [
+        -6.9999999999999964,
+        12.124355652982143
+      ],
+      "lengths_Glambda": [
+        13.999999999999998,
+        11.584396692730737,
+        8.234698885407589
+      ],
+      "uv_Glambda": [
+        [
+          -6.9999999999999964,
+          12.124355652982143
+        ],
+        [
+          -9.475823615999996,
+          6.663858756982142
+        ],
+        [
+          -1.3744926719999961,
+          8.119177028982143
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.03135233669404563,
+        0.03310741416966967,
+        0.07752105995234204
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.017669622877421524,
+      "certificate_margin": -0.017669622877421524,
+      "target_closures": [
+        [
+          -0.1008132374356234,
+          -0.026040209425164933
+        ],
+        [
+          -0.09396659281245652,
+          0.01044557725728791
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.10091290296691026,
+          -0.025956881567825368
+        ],
+        [
+          -0.0939580831363799,
+          0.010502988970341043
+        ]
+      ],
+      "gain_invariance_max_error": 1.734723475976807e-17,
+      "space_uv_relative_to_first_Glambda": [
+        -12.124355652982143,
+        6.999999999999999
+      ],
+      "lengths_Glambda": [
+        14.0,
+        14.681120682483389,
+        7.155695956737523
+      ],
+      "uv_Glambda": [
+        [
+          -12.124355652982143,
+          6.999999999999999
+        ],
+        [
+          -14.600179268982142,
+          1.5395031039999987
+        ],
+        [
+          -6.498848324982142,
+          2.994821375999999
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.023154037621520067,
+        0.01186040520299213,
+        0.09085525142794228
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.02997957677803516,
+      "certificate_margin": -0.02997957677803516,
+      "target_closures": [
+        [
+          -0.19099273344768125,
+          0.010241712299200182
+        ],
+        [
+          -0.018540424606561714,
+          0.5119867865038648
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.19127918155610693,
+          0.010441494570712365
+        ],
+        [
+          -0.018259801016978883,
+          0.5120377321671399
+        ]
+      ],
+      "gain_invariance_max_error": 2.237726045655905e-16,
+      "space_uv_relative_to_first_Glambda": [
+        -7.4999999999999964,
+        12.99038105676658
+      ],
+      "lengths_Glambda": [
+        14.999999999999998,
+        12.498648418613376,
+        9.178648350120849
+      ],
+      "uv_Glambda": [
+        [
+          -7.4999999999999964,
+          12.99038105676658
+        ],
+        [
+          -9.975823615999996,
+          7.52988416076658
+        ],
+        [
+          -1.8744926719999961,
+          8.985202432766581
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.023260408842193065,
+        0.03514758293426923,
+        0.04968702596111694
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.01660398900896178,
+      "certificate_margin": -0.01660398900896178,
+      "target_closures": [
+        [
+          -0.07863339581876883,
+          -0.06646292582724159
+        ],
+        [
+          -0.06606078682949046,
+          -0.06408883615272548
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.07880764490106913,
+          -0.06648798828889153
+        ],
+        [
+          -0.06609322968844125,
+          -0.06404398781184403
+        ]
+      ],
+      "gain_invariance_max_error": 1.3877787807814457e-17,
+      "space_uv_relative_to_first_Glambda": [
+        -12.99038105676658,
+        7.499999999999999
+      ],
+      "lengths_Glambda": [
+        15.0,
+        15.600098073125451,
+        8.152002299485854
+      ],
+      "uv_Glambda": [
+        [
+          -12.99038105676658,
+          7.499999999999999
+        ],
+        [
+          -15.46620467276658,
+          2.0395031039999987
+        ],
+        [
+          -7.36487372876658,
+          3.494821375999999
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.015029000527251968,
+        0.007579127082403114,
+        0.05963926622155247
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.03288168369889737,
+      "certificate_margin": -0.03288168369889737,
+      "target_closures": [
+        [
+          -0.21366303184406887,
+          0.028555205791569657
+        ],
+        [
+          0.26861694170267014,
+          0.48049162194564893
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.21396589432768773,
+          0.028838467307442474
+        ],
+        [
+          0.26891487046801543,
+          0.4804003872828924
+        ]
+      ],
+      "gain_invariance_max_error": 7.850462293418876e-17,
+      "space_uv_relative_to_first_Glambda": [
+        -7.9999999999999964,
+        13.85640646055102
+      ],
+      "lengths_Glambda": [
+        15.999999999999998,
+        13.425132321495475,
+        10.13335607471776
+      ],
+      "uv_Glambda": [
+        [
+          -7.9999999999999964,
+          13.85640646055102
+        ],
+        [
+          -10.475823615999996,
+          8.395909564551019
+        ],
+        [
+          -2.374492671999996,
+          9.851227836551018
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.02110835077223641,
+        0.030408613851748777,
+        0.04000798113327478
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.1409677034421872,
+      "certificate_margin": -0.1409677034421872,
+      "target_closures": [
+        [
+          0.4964860344091472,
+          0.4698710567285251
+        ],
+        [
+          -2.261394059804799,
+          -1.3120957692687054
+        ]
+      ],
+      "example_null_closures": [
+        [
+          0.49776174201922646,
+          0.4700099592606773
+        ],
+        [
+          -2.2625960745557863,
+          -1.3111390815486303
+        ]
+      ],
+      "gain_invariance_max_error": 4.440892098500626e-16,
+      "space_uv_relative_to_first_Glambda": [
+        4.399923766742853,
+        16.42073904691416
+      ],
+      "lengths_Glambda": [
+        17.0,
+        11.127851068232541,
+        15.957926220235176
+      ],
+      "uv_Glambda": [
+        [
+          4.399923766742853,
+          16.42073904691416
+        ],
+        [
+          1.9241001507428526,
+          10.96024215091416
+        ],
+        [
+          10.025431094742853,
+          12.415560422914162
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.02160520267925276,
+        0.04661560171562904,
+        0.012913294749896087
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.0311600596255811,
+      "certificate_margin": -0.0311600596255811,
+      "target_closures": [
+        [
+          -0.2001262099237379,
+          0.04755560352179899
+        ],
+        [
+          0.25298615616984343,
+          0.2659600376116689
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.200382988139778,
+          0.04782409367539636
+        ],
+        [
+          0.2531451750113958,
+          0.2658513367777819
+        ]
+      ],
+      "gain_invariance_max_error": 1.2412670766236366e-16,
+      "space_uv_relative_to_first_Glambda": [
+        -8.499999999999996,
+        14.722431864335459
+      ],
+      "lengths_Glambda": [
+        17.0,
+        14.361481240012061,
+        11.096045472999045
+      ],
+      "uv_Glambda": [
+        [
+          -8.499999999999996,
+          14.722431864335459
+        ],
+        [
+          -10.975823615999996,
+          9.261934968335458
+        ],
+        [
+          -2.874492671999996,
+          10.71725324033546
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.022234573165736075,
+        0.022382830168744955,
+        0.04416343545159005
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.12897112665172927,
+      "certificate_margin": -0.12897112665172927,
+      "target_closures": [
+        [
+          0.5189689424987938,
+          0.2521282727336157
+        ],
+        [
+          -2.3822576738772976,
+          -0.4101485373180302
+        ]
+      ],
+      "example_null_closures": [
+        [
+          0.5199496605916148,
+          0.2520343162415862
+        ],
+        [
+          -2.3828063664798087,
+          -0.40923370162887585
+        ]
+      ],
+      "gain_invariance_max_error": 1.2412670766236366e-16,
+      "space_uv_relative_to_first_Glambda": [
+        4.658742811845373,
+        17.38666487320323
+      ],
+      "lengths_Glambda": [
+        18.0,
+        12.12429869460737,
+        16.87690656419371
+      ],
+      "uv_Glambda": [
+        [
+          4.658742811845373,
+          17.38666487320323
+        ],
+        [
+          2.1829191958453733,
+          11.92616797720323
+        ],
+        [
+          10.284250139845373,
+          13.381486249203231
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.020897757858490292,
+        0.04939141200185837,
+        0.014798254197905038
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.02753833821846237,
+      "certificate_margin": -0.02753833821846237,
+      "target_closures": [
+        [
+          -0.17629776599126395,
+          0.04420698403656019
+        ],
+        [
+          0.12262124439776788,
+          0.23136344861658245
+        ]
+      ],
+      "example_null_closures": [
+        [
+          -0.17651332826537597,
+          0.04444500521277975
+        ],
+        [
+          0.12273444631177834,
+          0.2312960248931723
+        ]
+      ],
+      "gain_invariance_max_error": 6.938893903907228e-17,
+      "space_uv_relative_to_first_Glambda": [
+        -8.999999999999996,
+        15.588457268119896
+      ],
+      "lengths_Glambda": [
+        18.0,
+        15.30588478216056,
+        12.064806046543216
+      ],
+      "uv_Glambda": [
+        [
+          -8.999999999999996,
+          15.588457268119896
+        ],
+        [
+          -11.475823615999996,
+          10.127960372119896
+        ],
+        [
+          -3.374492671999996,
+          11.583278644119897
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.020839949081761167,
+        0.016936937463229912,
+        0.04684620980556378
+      ]
+    },
+    {
+      "linear_mismatch_lower": 0.0,
+      "ground_ratio_error_upper": 0.10628249253406843,
+      "certificate_margin": -0.10628249253406843,
+      "target_closures": [
+        [
+          0.38346144814684036,
+          0.18787354415856694
+        ],
+        [
+          -2.006680143176,
+          -0.13374805730010356
+        ]
+      ],
+      "example_null_closures": [
+        [
+          0.38417391939507006,
+          0.1878162340585938
+        ],
+        [
+          -2.0071082907825546,
+          -0.13273936881521076
+        ]
+      ],
+      "gain_invariance_max_error": 1.3506446028928517e-15,
+      "space_uv_relative_to_first_Glambda": [
+        4.917561856947894,
+        18.352590699492296
+      ],
+      "lengths_Glambda": [
+        19.0,
+        13.121286837629599,
+        17.804621341173757
+      ],
+      "uv_Glambda": [
+        [
+          4.917561856947894,
+          18.352590699492296
+        ],
+        [
+          2.441738240947894,
+          12.892093803492296
+        ],
+        [
+          10.543069184947894,
+          14.347412075492297
+        ]
+      ],
+      "target_visibility_moduli": [
+        0.016838418761120993,
+        0.04473806173440427,
+        0.016111180124451903
+      ]
+    }
+  ]
+}

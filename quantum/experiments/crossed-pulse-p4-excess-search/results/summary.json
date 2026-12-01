@@ -1,0 +1,188 @@
+{
+  "models": [
+    "QED through F8",
+    "QED through F12",
+    "F12 plus 1% P4",
+    "F12 plus 10% P4"
+  ],
+  "positive_gains": [
+    0.25,
+    0.3090169943749474,
+    0.5,
+    0.8090169943749475,
+    1.0
+  ],
+  "optical_scale": {
+    "assumed_intensity_per_beam_w_cm2": 1e+23,
+    "assumed_pump_intensity_fwhm_fs": 25.0,
+    "assumed_wavelength_nm": 800.0,
+    "normalized_peak_field": 0.0006559590620489395,
+    "leading_quadrature_over_probe_peak": 4.8708781229525665e-09,
+    "one_loop_P4_third_harmonic_over_probe_peak": 2.967139580641593e-21,
+    "ten_percent_excess_over_probe_peak": 2.967139580641593e-22
+  },
+  "runs": [
+    {
+      "spatial_points": 512,
+      "time_steps": 288,
+      "peak_field_over_schwinger_field": 0.16,
+      "max_relative_energy_error": 1.2290527133918933e-14,
+      "receivers": {
+        "four": {
+          "fitted_P4_over_one_loop_reference": [
+            0.9996274992387731,
+            1.0985796233271086,
+            1.1085795976820303,
+            1.1985793668750486
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 0.09895212408833542,
+          "recovered_excess_relative_to_P4": [
+            0.009999974354921726,
+            0.09999974354794006
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 2.1081851067789192,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 0.00015897252230758597
+        },
+        "original_six": {
+          "fitted_P4_over_one_loop_reference": [
+            0.999629945096419,
+            0.9996300458830253,
+            1.009630046025293,
+            1.0996300473106084
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 1.0078660628298763e-07,
+          "recovered_excess_relative_to_P4": [
+            0.010000000142267651,
+            0.10000000142758314
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 22.77750677345558,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 0.0001575246420277321
+        },
+        "golden_six": {
+          "fitted_P4_over_one_loop_reference": [
+            0.9996299450667262,
+            0.9996301975015994,
+            1.0096301980247515,
+            1.0996302027342633
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 2.524348732269033e-07,
+          "recovered_excess_relative_to_P4": [
+            0.010000000523152086,
+            0.10000000523266384
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 9.13892772703669,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 0.00015747976074667673
+        }
+      },
+      "traces": "traces-512-0.16.npz"
+    },
+    {
+      "spatial_points": 1024,
+      "time_steps": 576,
+      "peak_field_over_schwinger_field": 0.16,
+      "max_relative_energy_error": 6.302834427647763e-16,
+      "receivers": {
+        "four": {
+          "fitted_P4_over_one_loop_reference": [
+            0.9996267803077246,
+            1.0985789027128006,
+            1.1085788769279543,
+            1.1985786448644917
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 0.098952122405076,
+          "recovered_excess_relative_to_P4": [
+            0.00999997421515375,
+            0.09999974215169116
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 2.1081851067789192,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 0.00015896435341823534
+        },
+        "original_six": {
+          "fitted_P4_over_one_loop_reference": [
+            0.999629240277139,
+            0.9996293414446832,
+            1.0096293415788784,
+            1.0996293427893276
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 1.0116754423084018e-07,
+          "recovered_excess_relative_to_P4": [
+            0.01000000013419522,
+            0.10000000134464437
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 22.77750677345558,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 0.00015752246785321033
+        },
+        "golden_six": {
+          "fitted_P4_over_one_loop_reference": [
+            0.9996292402677001,
+            0.999629493640273,
+            1.0096294941560395,
+            1.0996294987949373
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 2.533725729225722e-07,
+          "recovered_excess_relative_to_P4": [
+            0.01000000051576655,
+            0.10000000515466434
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 9.13892772703669,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 0.00015747761461280585
+        }
+      },
+      "traces": "traces-1024-0.16.npz"
+    },
+    {
+      "spatial_points": 512,
+      "time_steps": 288,
+      "peak_field_over_schwinger_field": 0.08,
+      "max_relative_energy_error": 9.454251641476103e-16,
+      "receivers": {
+        "four": {
+          "fitted_P4_over_one_loop_reference": [
+            0.9996320621838957,
+            1.0058165935281727,
+            1.0158165920133273,
+            1.1058165783822445
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 0.006184531344276989,
+          "recovered_excess_relative_to_P4": [
+            0.009999998485154649,
+            0.0999999848540718
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 2.1081851067789192,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 3.941919949373818e-05
+        },
+        "original_six": {
+          "fitted_P4_over_one_loop_reference": [
+            0.9996322122529209,
+            0.9996322126362565,
+            1.0096322126323698,
+            1.0996322125955145
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 3.833355854965248e-10,
+          "recovered_excess_relative_to_P4": [
+            0.00999999999611334,
+            0.09999999995925801
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 22.77750677345558,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 3.939735155330617e-05
+        },
+        "golden_six": {
+          "fitted_P4_over_one_loop_reference": [
+            0.9996322122643635,
+            0.9996322131966944,
+            1.0096322131906201,
+            1.099632213164613
+          ],
+          "qed_F10_F12_bias_relative_to_P4": 9.32330879166443e-10,
+          "recovered_excess_relative_to_P4": [
+            0.009999999993925757,
+            0.09999999996791864
+          ],
+          "unit_shot_noise_multiplier_one_per_sign": 9.13892772703669,
+          "ten_percent_injection_shape_error_vs_matched_cubic_background": 3.939734081127848e-05
+        }
+      },
+      "traces": "traces-512-0.08.npz"
+    }
+  ]
+}

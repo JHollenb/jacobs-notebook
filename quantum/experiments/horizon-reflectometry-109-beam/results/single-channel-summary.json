@@ -1,0 +1,1421 @@
+{
+  "architecture": "x86_64",
+  "backend": "CPU SciPy DOP853 and NumPy FFT",
+  "control_design": {
+    "detuned_wall": "unknown round-trip delay uniform in 0.85\u20131.15 of nominal, no delay optimization",
+    "matched_exterior_cavity": "a separate calibrated external feedback circuit with the same transfer",
+    "ordinary_echo": "two weaker off-grid delayed paths with additional quadratic phase",
+    "pulse_operator": "synthetic matched direct and delayed voltages, 32 pulses per trace"
+  },
+  "host": "gpuhost",
+  "numpy": "2.5.1",
+  "panels": {
+    "conjugate_512": {
+      "coherence": null,
+      "complex_noise_rms_at_each_sweep_point": 0.22,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5032789442274306,
+              "count_above_threshold": 12,
+              "rate": 0.03125,
+              "trials": 384,
+              "wilson_95": [
+                0.017965044570583188,
+                0.053820625030989
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.546051025390625,
+              "count_above_threshold": 14,
+              "rate": 0.036458333333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.02183959713055302,
+                0.0602595650310017
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5316602918836806,
+              "count_above_threshold": 16,
+              "rate": 0.041666666666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.02580757098919637,
+                0.06660508373234088
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4967210557725694,
+              "count_above_threshold": 18,
+              "rate": 0.046875,
+              "trials": 384,
+              "wilson_95": [
+                0.029853471204759174,
+                0.07287267607676061
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5272115071614584,
+              "count_above_threshold": 16,
+              "rate": 0.041666666666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.02580757098919637,
+                0.06660508373234088
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5229593912760416,
+              "count_above_threshold": 10,
+              "rate": 0.026041666666666668,
+              "trials": 384,
+              "wilson_95": [
+                0.01420563786094874,
+                0.047266539180640915
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4916178385416667,
+              "count_above_threshold": 13,
+              "rate": 0.033854166666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.01988946748706286,
+                0.05705294839450059
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5346950954861112,
+              "count_above_threshold": 19,
+              "rate": 0.049479166666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.03190192889424609,
+                0.07598096466726495
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.029657625430175215
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4933437771267361,
+              "count_above_threshold": 17,
+              "rate": 0.044270833333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.027821574909213317,
+                0.06974782609231521
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.51861572265625,
+              "count_above_threshold": 27,
+              "rate": 0.0703125,
+              "trials": 384,
+              "wilson_95": [
+                0.0487697734438949,
+                0.10036709035754629
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5170932345920138,
+              "count_above_threshold": 23,
+              "rate": 0.059895833333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.04023995133735721,
+                0.08826992734411891
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5066562228732638,
+              "count_above_threshold": 22,
+              "rate": 0.057291666666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.03813565840647077,
+                0.08521747399501409
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4794955783420139,
+              "count_above_threshold": 18,
+              "rate": 0.046875,
+              "trials": 384,
+              "wilson_95": [
+                0.029853471204759174,
+                0.07287267607676061
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4947238498263889,
+              "count_above_threshold": 18,
+              "rate": 0.046875,
+              "trials": 384,
+              "wilson_95": [
+                0.029853471204759174,
+                0.07287267607676061
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4911397298177083,
+              "count_above_threshold": 26,
+              "rate": 0.06770833333333333,
+              "trials": 384,
+              "wilson_95": [
+                0.04662162341601651,
+                0.0973584941054334
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5253126356336806,
+              "count_above_threshold": 28,
+              "rate": 0.07291666666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.05092751760126572,
+                0.10336609248016672
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.009816553150929204
+        }
+      },
+      "frequency_points": 512,
+      "input_mode": "conjugate_with_jitter",
+      "seed": 11466
+    },
+    "pulse_coherence_000": {
+      "coherence": 0.0,
+      "complex_noise_rms_at_each_sweep_point": null,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4457872178819444,
+              "count_above_threshold": 7,
+              "rate": 0.018229166666666668,
+              "trials": 384,
+              "wilson_95": [
+                0.00885765182049983,
+                0.037144286381116026
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4623345269097222,
+              "count_above_threshold": 8,
+              "rate": 0.020833333333333332,
+              "trials": 384,
+              "wilson_95": [
+                0.010593552545021144,
+                0.04056513193658597
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5542127821180556,
+              "count_above_threshold": 29,
+              "rate": 0.07552083333333333,
+              "trials": 384,
+              "wilson_95": [
+                0.053094401270895625,
+                0.10635595509052806
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4565667046440972,
+              "count_above_threshold": 8,
+              "rate": 0.020833333333333332,
+              "trials": 384,
+              "wilson_95": [
+                0.010593552545021144,
+                0.04056513193658597
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4584520128038194,
+              "count_above_threshold": 7,
+              "rate": 0.018229166666666668,
+              "trials": 384,
+              "wilson_95": [
+                0.00885765182049983,
+                0.037144286381116026
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.02913115906985815
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4356553819444444,
+              "count_above_threshold": 10,
+              "rate": 0.026041666666666668,
+              "trials": 384,
+              "wilson_95": [
+                0.01420563786094874,
+                0.047266539180640915
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4602254231770833,
+              "count_above_threshold": 6,
+              "rate": 0.015625,
+              "trials": 384,
+              "wilson_95": [
+                0.007180241793067196,
+                0.0336649501285574
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5643446180555556,
+              "count_above_threshold": 25,
+              "rate": 0.06510416666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.044483564254837085,
+                0.09433980698662155
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4755147298177083,
+              "count_above_threshold": 11,
+              "rate": 0.028645833333333332,
+              "trials": 384,
+              "wilson_95": [
+                0.01606925258365148,
+                0.05055967073792944
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4800957573784722,
+              "count_above_threshold": 15,
+              "rate": 0.0390625,
+              "trials": 384,
+              "wilson_95": [
+                0.023812988215915137,
+                0.06344292022563085
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.010632499343304269
+        }
+      },
+      "frequency_points": 512,
+      "input_mode": "w54_with_jitter",
+      "seed": 16466
+    },
+    "pulse_coherence_010": {
+      "coherence": 0.1,
+      "complex_noise_rms_at_each_sweep_point": null,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4403720431857639,
+              "count_above_threshold": 6,
+              "rate": 0.015625,
+              "trials": 384,
+              "wilson_95": [
+                0.007180241793067196,
+                0.0336649501285574
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5148417154947916,
+              "count_above_threshold": 9,
+              "rate": 0.0234375,
+              "trials": 384,
+              "wilson_95": [
+                0.012378572462114837,
+                0.04393685829948355
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5596279568142362,
+              "count_above_threshold": 26,
+              "rate": 0.06770833333333333,
+              "trials": 384,
+              "wilson_95": [
+                0.04662162341601651,
+                0.0973584941054334
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4661492241753472,
+              "count_above_threshold": 6,
+              "rate": 0.015625,
+              "trials": 384,
+              "wilson_95": [
+                0.007180241793067196,
+                0.0336649501285574
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5093282063802084,
+              "count_above_threshold": 16,
+              "rate": 0.041666666666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.02580757098919637,
+                0.06660508373234088
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.029325977492097293
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4318203396267361,
+              "count_above_threshold": 6,
+              "rate": 0.015625,
+              "trials": 384,
+              "wilson_95": [
+                0.007180241793067196,
+                0.0336649501285574
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4550069173177083,
+              "count_above_threshold": 9,
+              "rate": 0.0234375,
+              "trials": 384,
+              "wilson_95": [
+                0.012378572462114837,
+                0.04393685829948355
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5681796603732638,
+              "count_above_threshold": 28,
+              "rate": 0.07291666666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.05092751760126572,
+                0.10336609248016672
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4606458875868056,
+              "count_above_threshold": 8,
+              "rate": 0.020833333333333332,
+              "trials": 384,
+              "wilson_95": [
+                0.010593552545021144,
+                0.04056513193658597
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4794514973958333,
+              "count_above_threshold": 11,
+              "rate": 0.028645833333333332,
+              "trials": 384,
+              "wilson_95": [
+                0.01606925258365148,
+                0.05055967073792944
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.01247072135143884
+        }
+      },
+      "frequency_points": 512,
+      "input_mode": "w54_with_jitter",
+      "seed": 16466
+    },
+    "pulse_coherence_050": {
+      "coherence": 0.5,
+      "complex_noise_rms_at_each_sweep_point": null,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3325093587239583,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9923163519965278,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6674906412760416,
+              "count_above_threshold": 40,
+              "rate": 0.10416666666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.0774337467209094,
+                0.1387408187204182
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9502427842881944,
+              "count_above_threshold": 210,
+              "rate": 0.546875,
+              "trials": 384,
+              "wilson_95": [
+                0.4968664854587732,
+                0.5959549475810695
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9917636447482638,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.04483587271181787
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3468661838107639,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3695136176215278,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6531338161892362,
+              "count_above_threshold": 46,
+              "rate": 0.11979166666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.09102214372834826,
+                0.15609289939292698
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4103766547309028,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3588222927517361,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.02780323622316772
+        }
+      },
+      "frequency_points": 512,
+      "input_mode": "w54_with_jitter",
+      "seed": 16466
+    },
+    "pulse_coherence_100": {
+      "coherence": 1.0,
+      "complex_noise_rms_at_each_sweep_point": null,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.263885498046875,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9945068359375,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.736114501953125,
+              "count_above_threshold": 44,
+              "rate": 0.11458333333333333,
+              "trials": 384,
+              "wilson_95": [
+                0.08647201594187051,
+                0.15032953461942217
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9501410590277778,
+              "count_above_threshold": 288,
+              "rate": 0.75,
+              "trials": 384,
+              "wilson_95": [
+                0.7043582636350357,
+                0.7906893792441257
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9945916069878472,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.0867387402579898
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.2723422580295139,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.2780626085069444,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7276577419704862,
+              "count_above_threshold": 40,
+              "rate": 0.10416666666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.0774337467209094,
+                0.1387408187204182
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7807176378038194,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.2971157497829861,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.09285954345820008
+        }
+      },
+      "frequency_points": 512,
+      "input_mode": "w54_with_jitter",
+      "seed": 16466
+    },
+    "single_512": {
+      "coherence": null,
+      "complex_noise_rms_at_each_sweep_point": 0.22,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4881930881076389,
+              "count_above_threshold": 18,
+              "rate": 0.046875,
+              "trials": 384,
+              "wilson_95": [
+                0.029853471204759174,
+                0.07287267607676061
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5424702962239584,
+              "count_above_threshold": 30,
+              "rate": 0.078125,
+              "trials": 384,
+              "wilson_95": [
+                0.05527000709995157,
+                0.10933709554146341
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.532806396484375,
+              "count_above_threshold": 27,
+              "rate": 0.0703125,
+              "trials": 384,
+              "wilson_95": [
+                0.0487697734438949,
+                0.10036709035754629
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5118069118923612,
+              "count_above_threshold": 23,
+              "rate": 0.059895833333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.04023995133735721,
+                0.08826992734411891
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5022311740451388,
+              "count_above_threshold": 14,
+              "rate": 0.036458333333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.02183959713055302,
+                0.0602595650310017
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4863416883680556,
+              "count_above_threshold": 13,
+              "rate": 0.033854166666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.01988946748706286,
+                0.05705294839450059
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5428670247395834,
+              "count_above_threshold": 24,
+              "rate": 0.0625,
+              "trials": 384,
+              "wilson_95": [
+                0.04235614052084536,
+                0.09131048444062204
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5145670572916666,
+              "count_above_threshold": 26,
+              "rate": 0.06770833333333333,
+              "trials": 384,
+              "wilson_95": [
+                0.04662162341601651,
+                0.0973584941054334
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.02938982698937293
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5052897135416666,
+              "count_above_threshold": 20,
+              "rate": 0.052083333333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.03396578059933422,
+                0.0790738592421681
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4864942762586806,
+              "count_above_threshold": 13,
+              "rate": 0.033854166666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.01988946748706286,
+                0.05705294839450059
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5308397081163194,
+              "count_above_threshold": 18,
+              "rate": 0.046875,
+              "trials": 384,
+              "wilson_95": [
+                0.029853471204759174,
+                0.07287267607676061
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4947102864583333,
+              "count_above_threshold": 17,
+              "rate": 0.044270833333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.027821574909213317,
+                0.06974782609231521
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5041063096788194,
+              "count_above_threshold": 11,
+              "rate": 0.028645833333333332,
+              "trials": 384,
+              "wilson_95": [
+                0.01606925258365148,
+                0.05055967073792944
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5054558648003472,
+              "count_above_threshold": 12,
+              "rate": 0.03125,
+              "trials": 384,
+              "wilson_95": [
+                0.017965044570583188,
+                0.053820625030989
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5093451605902778,
+              "count_above_threshold": 17,
+              "rate": 0.044270833333333336,
+              "trials": 384,
+              "wilson_95": [
+                0.027821574909213317,
+                0.06974782609231521
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5263739691840278,
+              "count_above_threshold": 19,
+              "rate": 0.049479166666666664,
+              "trials": 384,
+              "wilson_95": [
+                0.03190192889424609,
+                0.07598096466726495
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.011550707573395904
+        }
+      },
+      "frequency_points": 512,
+      "input_mode": "single_beam",
+      "seed": 11466
+    },
+    "sweep_128": {
+      "coherence": null,
+      "complex_noise_rms_at_each_sweep_point": 0.11,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.2883572048611111,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9499240451388888,
+              "count_above_threshold": 285,
+              "rate": 0.7421875,
+              "trials": 384,
+              "wilson_95": [
+                0.6961885425440778,
+                0.78338886149511
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9734564887152778,
+              "count_above_threshold": 299,
+              "rate": 0.7786458333333334,
+              "trials": 384,
+              "wilson_95": [
+                0.7344762777740934,
+                0.8172955741849721
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7116427951388888,
+              "count_above_threshold": 32,
+              "rate": 0.08333333333333333,
+              "trials": 384,
+              "wilson_95": [
+                0.05964587778385248,
+                0.11527471741754501
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4680718315972222,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.757293701171875,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9488898383246528,
+              "count_above_threshold": 118,
+              "rate": 0.3072916666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.26324393718401834,
+                0.35515683809662807
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9725986056857638,
+              "count_above_threshold": 293,
+              "rate": 0.7630208333333334,
+              "trials": 384,
+              "wilson_95": [
+                0.7180157151552702,
+                0.8028156591238478
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.0924587024476621
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3115946451822917,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3122490776909722,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3114895290798611,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6884053548177084,
+              "count_above_threshold": 35,
+              "rate": 0.09114583333333333,
+              "trials": 384,
+              "wilson_95": [
+                0.06626639137824891,
+                0.12412444266312236
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3909810384114583,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6212327745225694,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6803012424045138,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3296983506944444,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.09818414476626625
+        }
+      },
+      "frequency_points": 128,
+      "input_mode": "w54_with_jitter",
+      "seed": 11082
+    },
+    "sweep_2048": {
+      "coherence": null,
+      "complex_noise_rms_at_each_sweep_point": 0.44,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.2997063530815972,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9566514756944444,
+              "count_above_threshold": 367,
+              "rate": 0.9557291666666666,
+              "trials": 384,
+              "wilson_95": [
+                0.9302521739076848,
+                0.9721784250907868
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9890306260850694,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7002936469184028,
+              "count_above_threshold": 49,
+              "rate": 0.12760416666666666,
+              "trials": 384,
+              "wilson_95": [
+                0.09788289783122196,
+                0.16470238413002708
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4610324435763889,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7663947211371528,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9456075032552084,
+              "count_above_threshold": 271,
+              "rate": 0.7057291666666666,
+              "trials": 384,
+              "wilson_95": [
+                0.6582919322884501,
+                0.7490910238308598
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9892917209201388,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.08830896293968912
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3212958441840278,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3369920518663194,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3391554090711806,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6787041558159722,
+              "count_above_threshold": 39,
+              "rate": 0.1015625,
+              "trials": 384,
+              "wilson_95": [
+                0.07518803984215044,
+                0.13582977931918594
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3685065375434028,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5804477267795138,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6926710340711806,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3262430826822917,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.1007012587456285
+        }
+      },
+      "frequency_points": 2048,
+      "input_mode": "w54_with_jitter",
+      "seed": 13002
+    },
+    "sweep_512": {
+      "coherence": null,
+      "complex_noise_rms_at_each_sweep_point": 0.22,
+      "detectors": {
+        "complex": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.2911851671006944,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9623955620659722,
+              "count_above_threshold": 366,
+              "rate": 0.953125,
+              "trials": 384,
+              "wilson_95": [
+                0.9271273239232394,
+                0.9701465287952409
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9909227159288194,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7088148328993056,
+              "count_above_threshold": 30,
+              "rate": 0.078125,
+              "trials": 384,
+              "wilson_95": [
+                0.05527000709995157,
+                0.10933709554146341
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.4547593858506944,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7692803276909722,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9561191134982638,
+              "count_above_threshold": 192,
+              "rate": 0.5,
+              "trials": 384,
+              "wilson_95": [
+                0.4502387845765475,
+                0.5497612154234525
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.9910515679253472,
+              "count_above_threshold": 384,
+              "rate": 1.0,
+              "trials": 384,
+              "wilson_95": [
+                0.9900952857583231,
+                1.0
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.09096366293517033
+        },
+        "power": {
+          "groups": {
+            "absorber": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3199191623263889,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "detuned_wall": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3517015245225694,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "external_cavity": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3222079806857639,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "ordinary_echo": {
+              "auroc_against_absorber_and_ordinary_echo": 0.6800808376736112,
+              "count_above_threshold": 46,
+              "rate": 0.11979166666666667,
+              "trials": 384,
+              "wilson_95": [
+                0.09102214372834826,
+                0.15609289939292698
+              ]
+            },
+            "wall_a0.85": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3590426974826389,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.95": {
+              "auroc_against_absorber_and_ordinary_echo": 0.5832078721788194,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a0.99": {
+              "auroc_against_absorber_and_ordinary_echo": 0.7135823567708334,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            },
+            "wall_a1": {
+              "auroc_against_absorber_and_ordinary_echo": 0.3383755154079861,
+              "count_above_threshold": 0,
+              "rate": 0.0,
+              "trials": 384,
+              "wilson_95": [
+                0.0,
+                0.009904714241676993
+              ]
+            }
+          },
+          "target_null_rate_from_calibration": 0.05,
+          "threshold": 0.0967056010851382
+        }
+      },
+      "frequency_points": 512,
+      "input_mode": "w54_with_jitter",
+      "seed": 11466
+    }
+  },
+  "radial": {
+    "dirichlet_complex_max_error": 4.9836933027277985e-09,
+    "ell": 54,
+    "frequency_omega_rh_over_c": 20.734511513692635,
+    "fwhm_hz_at_reference_ghz": 219005.35816541704,
+    "local_free_spectral_range_hz_at_reference_ghz": 71096012.0109177,
+    "outer_radius_peak_magnitude_max_change": 8.826073205625562e-11,
+    "peak_complex_delta": 1.9903695214573898,
+    "peak_reflected_power_delta": 0.019168211363312926,
+    "relative_fwhm": 2.1900535816541703e-05,
+    "transmission": 0.01916821116578717,
+    "wall_offset_above_would_be_horizon_over_rh": 4.256526338873153e-08,
+    "wall_tortoise_radius_over_rh": -15.972227287146229
+  },
+  "schema": "109-horizon-reflectometry-v1",
+  "scipy": "1.18.0",
+  "seed": 10954,
+  "source_sha256": "13a992ec3d2b6d70e328b0fc22674b9f4f579a12fff0c1af941646b79cc3a4c2"
+}

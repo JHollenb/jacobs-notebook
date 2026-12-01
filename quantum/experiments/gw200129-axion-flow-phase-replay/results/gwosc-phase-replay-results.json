@@ -1,0 +1,61 @@
+{
+  "scope": "Synthetic two-hypothesis phase replay in real detector strain noise",
+  "event": "GW200129_065458",
+  "catalog_api": "https://gwosc.org/eventapi/json/GWTC-3-confident/GW200129_065458/v1/",
+  "gps_start": 1264316101,
+  "duration_seconds": 32,
+  "sample_rate_hz": 4096,
+  "files": {
+    "H1": {
+      "url": "https://gwosc.org/eventapi/json/GWTC-3-confident/GW200129_065458/v1/H-H1_GWOSC_4KHZ_R1-1264316101-32.hdf5",
+      "sha256": "89fa62876daca38da9ea35dd0a33be9f7dee7ccb6ac0d00b955ae7b781c24aa4"
+    },
+    "L1": {
+      "url": "https://gwosc.org/eventapi/json/GWTC-3-confident/GW200129_065458/v1/L-L1_GWOSC_4KHZ_R1-1264316101-32.hdf5",
+      "sha256": "e741131be64f7c377bbba67c173af13d873074853a99cd1a9376fd01e8d4ae7d"
+    },
+    "V1": {
+      "url": "https://gwosc.org/eventapi/json/GWTC-3-confident/GW200129_065458/v1/V-V1_GWOSC_4KHZ_R1-1264316101-32.hdf5",
+      "sha256": "065e29cd1fbb66be9096c4d3edbe82a951e25b96c77119cf86fade2368572e85"
+    }
+  },
+  "fft_window_seconds": 1,
+  "frequency_bins_hz_inclusive": [
+    730,
+    749
+  ],
+  "fit_baseline": "H1-L1",
+  "fit_window_indices": [
+    0,
+    15
+  ],
+  "holdout_window_indices": [
+    16,
+    31
+  ],
+  "amplitude_in_local_median_fft_noise_units": 1.5,
+  "phase_offsets_radians_for_positive_sign": {
+    "H1": 0.0,
+    "L1": 0.7,
+    "V1": -1.1
+  },
+  "seed": 18,
+  "outcomes": [
+    {
+      "injected_sign": 1,
+      "recovered_sign": 1,
+      "held_out_phase_residual_degrees": {
+        "H1-V1": -9.842127554905856,
+        "L1-V1": -4.252524073355092
+      }
+    },
+    {
+      "injected_sign": -1,
+      "recovered_sign": -1,
+      "held_out_phase_residual_degrees": {
+        "H1-V1": 4.647695892318876,
+        "L1-V1": 10.412461066404898
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "seed": 109241204,
+  "trials_per_case_and_noise": 128,
+  "candidate_delays_samples": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "shots_per_split": 24,
+  "single_pass_coupling_power": 0.019168,
+  "mechanics_status": "pass",
+  "instrument_status": "exercised in simulation",
+  "trend_status": "see dose-specific values",
+  "terminal_status": "not evaluated",
+  "maximum_diagnostics": {
+    "reflection_power_difference": 6.838973831690964e-14,
+    "live_relay_complex_difference": 1.3904866443919908e-17
+  },
+  "by_complex_impulse_noise_rms": {
+    "0.015": {
+      "cases": {
+        "connected": {
+          "correct_delays": 128,
+          "held_first_aligned_median": 0.018979143639599124,
+          "held_second_abs_median": 0.0024188121770640043,
+          "held_third_aligned_median": 0.018027495053127597
+        },
+        "first_echo_pickup": {
+          "correct_delays": 128,
+          "held_first_aligned_median": 0.018979143639599124,
+          "held_second_abs_median": 0.0024188121770640043,
+          "held_third_aligned_median": 7.150481222416952e-06
+        },
+        "fixed_local_loop": {
+          "correct_delays": 6,
+          "held_first_aligned_median": -5.15431262716724e-05,
+          "held_second_abs_median": 0.0024513934744879633,
+          "held_third_aligned_median": -4.248802607252995e-06
+        },
+        "live_ordinary_relay": {
+          "correct_delays": 128,
+          "held_first_aligned_median": 0.018979143639599124,
+          "held_second_abs_median": 0.0024188121770640043,
+          "held_third_aligned_median": 0.018027495053127597
+        },
+        "mismatched_code": {
+          "correct_delays": 46,
+          "held_first_aligned_median": 8.91096299107782e-05,
+          "held_second_abs_median": 0.002629604621746602,
+          "held_third_aligned_median": -0.00011018224334272878
+        }
+      },
+      "connected_vs_control_auc": {
+        "first_echo_pickup": {
+          "held_first_aligned": 0.5,
+          "held_third_aligned": 1.0
+        },
+        "fixed_local_loop": {
+          "held_first_aligned": 1.0,
+          "held_third_aligned": 1.0
+        },
+        "live_ordinary_relay": {
+          "held_first_aligned": 0.5006103515625,
+          "held_third_aligned": 0.5006103515625
+        },
+        "mismatched_code": {
+          "held_first_aligned": 1.0,
+          "held_third_aligned": 0.99993896484375
+        }
+      }
+    },
+    "0.04": {
+      "cases": {
+        "connected": {
+          "correct_delays": 114,
+          "held_first_aligned_median": 0.017141794818372517,
+          "held_second_abs_median": 0.007020941907551055,
+          "held_third_aligned_median": 0.013383865374523058
+        },
+        "first_echo_pickup": {
+          "correct_delays": 114,
+          "held_first_aligned_median": 0.017141794818372517,
+          "held_second_abs_median": 0.006978320913616793,
+          "held_third_aligned_median": 0.0015961159715574855
+        },
+        "fixed_local_loop": {
+          "correct_delays": 8,
+          "held_first_aligned_median": 0.000483881319126711,
+          "held_second_abs_median": 0.006367999079390053,
+          "held_third_aligned_median": -0.00045918914847682386
+        },
+        "live_ordinary_relay": {
+          "correct_delays": 114,
+          "held_first_aligned_median": 0.017141794818372517,
+          "held_second_abs_median": 0.007020941907551055,
+          "held_third_aligned_median": 0.013383865374523057
+        },
+        "mismatched_code": {
+          "correct_delays": 16,
+          "held_first_aligned_median": -0.0006800449076349718,
+          "held_second_abs_median": 0.006828871407147507,
+          "held_third_aligned_median": 0.0007306247693728814
+        }
+      },
+      "connected_vs_control_auc": {
+        "first_echo_pickup": {
+          "held_first_aligned": 0.5,
+          "held_third_aligned": 0.842041015625
+        },
+        "fixed_local_loop": {
+          "held_first_aligned": 0.931549072265625,
+          "held_third_aligned": 0.856842041015625
+        },
+        "live_ordinary_relay": {
+          "held_first_aligned": 0.501190185546875,
+          "held_third_aligned": 0.501007080078125
+        },
+        "mismatched_code": {
+          "held_first_aligned": 0.931884765625,
+          "held_third_aligned": 0.83612060546875
+        }
+      }
+    },
+    "0.1": {
+      "cases": {
+        "connected": {
+          "correct_delays": 36,
+          "held_first_aligned_median": 0.0009800058263361067,
+          "held_second_abs_median": 0.015675639236546957,
+          "held_third_aligned_median": 0.0001827041602367682
+        },
+        "first_echo_pickup": {
+          "correct_delays": 36,
+          "held_first_aligned_median": 0.0009800058263361067,
+          "held_second_abs_median": 0.015326419555742633,
+          "held_third_aligned_median": -1.166188359298256e-05
+        },
+        "fixed_local_loop": {
+          "correct_delays": 13,
+          "held_first_aligned_median": -0.002707699783369141,
+          "held_second_abs_median": 0.01668989054911462,
+          "held_third_aligned_median": 0.0001827041602367682
+        },
+        "live_ordinary_relay": {
+          "correct_delays": 36,
+          "held_first_aligned_median": 0.0009800058263361067,
+          "held_second_abs_median": 0.015675639236546957,
+          "held_third_aligned_median": 0.0001827041602367682
+        },
+        "mismatched_code": {
+          "correct_delays": 13,
+          "held_first_aligned_median": 0.001733706932836821,
+          "held_second_abs_median": 0.01518724001140942,
+          "held_third_aligned_median": -0.0009678066715019583
+        }
+      },
+      "connected_vs_control_auc": {
+        "first_echo_pickup": {
+          "held_first_aligned": 0.5,
+          "held_third_aligned": 0.5250244140625
+        },
+        "fixed_local_loop": {
+          "held_first_aligned": 0.5845947265625,
+          "held_third_aligned": 0.52655029296875
+        },
+        "live_ordinary_relay": {
+          "held_first_aligned": 0.500091552734375,
+          "held_third_aligned": 0.50018310546875
+        },
+        "mismatched_code": {
+          "held_first_aligned": 0.52630615234375,
+          "held_third_aligned": 0.5400390625
+        }
+      }
+    }
+  }
+}

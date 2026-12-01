@@ -1,0 +1,1058 @@
+{
+  "schema": "109-logarithmic-geometry-v1",
+  "regular_log_109": 4.6913478822291435,
+  "golden_intervals_per_log_scale": 4.8745143385120135,
+  "schwarzschild_rays": {
+    "10": {
+      "radix": 10,
+      "charge_over_M": 0,
+      "matching_radius_over_M": 30,
+      "photon_sphere_over_M": 3.0,
+      "omega_times_M": 0.1924500897298753,
+      "lyapunov_times_M": 0.1924500897298753,
+      "predicted_angle_increment": 2.302585092994046,
+      "predicted_time_increment_over_M": 11.964583109449185,
+      "rows": [
+        {
+          "depth": 1,
+          "total_azimuth_radians": 4.838850781120272,
+          "killing_time_over_M": 81.46465031301553,
+          "angle_quadrature_error": 2.1351953602025072e-12,
+          "time_quadrature_error": 5.664147689517292e-12
+        },
+        {
+          "depth": 2,
+          "total_azimuth_radians": 7.01966259113868,
+          "killing_time_over_M": 93.23155237132619,
+          "angle_quadrature_error": 7.793391033783277e-14,
+          "time_quadrature_error": 3.899638026197709e-10,
+          "increment": {
+            "angle": 2.1808118100184073,
+            "time_over_M": 11.766902058310663,
+            "angle_times_gamma": 2.1808118100184073,
+            "time_times_lyapunov": 2.2645413569645414,
+            "time_over_angle": 5.395652208161576
+          }
+        },
+        {
+          "depth": 3,
+          "total_azimuth_radians": 9.30380919759388,
+          "killing_time_over_M": 105.14658432880083,
+          "angle_quadrature_error": 1.444076226175486e-11,
+          "time_quadrature_error": 8.063469186367511e-11,
+          "increment": {
+            "angle": 2.2841466064552005,
+            "time_over_M": 11.915031957474639,
+            "angle_times_gamma": 2.2841466064552005,
+            "time_times_lyapunov": 2.293048969350326,
+            "time_over_angle": 5.216404202690714
+          }
+        },
+        {
+          "depth": 4,
+          "total_azimuth_radians": 11.603967039063587,
+          "killing_time_over_M": 117.10322486148469,
+          "angle_quadrature_error": 1.74317497069768e-11,
+          "time_quadrature_error": 9.160198742497264e-11,
+          "increment": {
+            "angle": 2.300157841469707,
+            "time_over_M": 11.956640532683863,
+            "angle_times_gamma": 2.300157841469707,
+            "time_times_lyapunov": 2.3010565433828734,
+            "time_over_angle": 5.198182627781779
+          }
+        },
+        {
+          "depth": 5,
+          "total_azimuth_radians": 13.906251739760213,
+          "killing_time_over_M": 129.06671465655074,
+          "angle_quadrature_error": 2.6467672204773796e-12,
+          "time_quadrature_error": 1.4388495392597501e-11,
+          "increment": {
+            "angle": 2.3022847006966263,
+            "time_over_M": 11.963489795066053,
+            "angle_times_gamma": 2.3022847006966263,
+            "time_times_lyapunov": 2.3023746845429094,
+            "time_over_angle": 5.196355512177158
+          }
+        },
+        {
+          "depth": 6,
+          "total_azimuth_radians": 16.20880103579072,
+          "killing_time_over_M": 141.03115852388913,
+          "angle_quadrature_error": 2.0778193165240949e-13,
+          "time_quadrature_error": 1.7112115898554065e-12,
+          "increment": {
+            "angle": 2.3025492960305076,
+            "time_over_M": 11.964443867338389,
+            "angle_times_gamma": 2.3025492960305076,
+            "time_times_lyapunov": 2.302558295837329,
+            "time_over_angle": 5.196172732529356
+          }
+        }
+      ]
+    },
+    "107": {
+      "radix": 107,
+      "charge_over_M": 0,
+      "matching_radius_over_M": 30,
+      "photon_sphere_over_M": 3.0,
+      "omega_times_M": 0.1924500897298753,
+      "lyapunov_times_M": 0.1924500897298753,
+      "predicted_angle_increment": 4.672828834461906,
+      "predicted_time_increment_over_M": 24.280730869082635,
+      "rows": [
+        {
+          "depth": 1,
+          "total_azimuth_radians": 7.086114335724784,
+          "killing_time_over_M": 93.58018445944005,
+          "angle_quadrature_error": 7.867167290649419e-14,
+          "time_quadrature_error": 4.1267853013723726e-10
+        },
+        {
+          "depth": 2,
+          "total_azimuth_radians": 11.739244478718806,
+          "killing_time_over_M": 117.80621280105534,
+          "angle_quadrature_error": 2.3367718122639846e-11,
+          "time_quadrature_error": 1.2254886222892382e-10,
+          "increment": {
+            "angle": 4.653130142994022,
+            "time_over_M": 24.22602834161529,
+            "angle_times_gamma": 4.653130142994022,
+            "time_times_lyapunov": 4.662301328142364,
+            "time_over_angle": 5.206393889088009
+          }
+        },
+        {
+          "depth": 3,
+          "total_azimuth_radians": 16.411776166017315,
+          "killing_time_over_M": 142.08584919310553,
+          "angle_quadrature_error": 6.015341096510071e-13,
+          "time_quadrature_error": 3.755579402345415e-12,
+          "increment": {
+            "angle": 4.672531687298509,
+            "time_over_M": 24.279636392050193,
+            "angle_times_gamma": 4.672531687298509,
+            "time_times_lyapunov": 4.672618202258805,
+            "time_over_angle": 5.19624863284508
+          }
+        },
+        {
+          "depth": 4,
+          "total_azimuth_radians": 21.0846011736403,
+          "killing_time_over_M": 166.3665643793089,
+          "angle_quadrature_error": 2.331494691641618e-13,
+          "time_quadrature_error": 1.844825356032963e-12,
+          "increment": {
+            "angle": 4.672825007622986,
+            "time_over_M": 24.280715186203366,
+            "angle_times_gamma": 4.672825007622986,
+            "time_times_lyapunov": 4.672825816290383,
+            "time_over_angle": 5.19615332193976
+          }
+        },
+        {
+          "depth": 5,
+          "total_azimuth_radians": 25.757429962527457,
+          "killing_time_over_M": 190.64729505084887,
+          "angle_quadrature_error": 2.4240440692023236e-11,
+          "time_quadrature_error": 1.265870392439372e-10,
+          "increment": {
+            "angle": 4.672828788887156,
+            "time_over_M": 24.28073067153997,
+            "angle_times_gamma": 4.672828788887156,
+            "time_times_lyapunov": 4.6728287964448025,
+            "time_over_angle": 5.19615243111068
+          }
+        },
+        {
+          "depth": 6,
+          "total_azimuth_radians": 30.430258796472113,
+          "killing_time_over_M": 214.92802591761085,
+          "angle_quadrature_error": 1.6583094308243529e-12,
+          "time_quadrature_error": 1.8949769561560533e-09,
+          "increment": {
+            "angle": 4.672828833944656,
+            "time_over_M": 24.280730866761985,
+            "angle_times_gamma": 4.672828833944656,
+            "time_times_lyapunov": 4.672828834015297,
+            "time_over_angle": 5.1961524227851825
+          }
+        }
+      ]
+    },
+    "109": {
+      "radix": 109,
+      "charge_over_M": 0,
+      "matching_radius_over_M": 30,
+      "photon_sphere_over_M": 3.0,
+      "omega_times_M": 0.1924500897298753,
+      "lyapunov_times_M": 0.1924500897298753,
+      "predicted_angle_increment": 4.6913478822291435,
+      "predicted_time_increment_over_M": 24.376958664004587,
+      "rows": [
+        {
+          "depth": 1,
+          "total_azimuth_radians": 7.104314854206995,
+          "killing_time_over_M": 93.67563285018402,
+          "angle_quadrature_error": 7.887373925325554e-14,
+          "time_quadrature_error": 4.189659362916951e-10
+        },
+        {
+          "depth": 2,
+          "total_azimuth_radians": 11.776272495303003,
+          "killing_time_over_M": 117.99863251696894,
+          "angle_quadrature_error": 2.4489447579410223e-11,
+          "time_quadrature_error": 1.2839278565183829e-10,
+          "increment": {
+            "angle": 4.671957641096007,
+            "time_over_M": 24.322999666784924,
+            "angle_times_gamma": 4.671957641096007,
+            "time_times_lyapunov": 4.680963468372485,
+            "time_over_angle": 5.206168705990007
+          }
+        },
+        {
+          "depth": 3,
+          "total_azimuth_radians": 16.467333111934444,
+          "killing_time_over_M": 142.37453178145535,
+          "angle_quadrature_error": 8.342142850629841e-13,
+          "time_quadrature_error": 4.9652096840312725e-12,
+          "increment": {
+            "angle": 4.691060616631441,
+            "time_over_M": 24.375899264486407,
+            "angle_times_gamma": 4.691060616631441,
+            "time_times_lyapunov": 4.69114400069681,
+            "time_over_angle": 5.196244784828695
+          }
+        },
+        {
+          "depth": 4,
+          "total_azimuth_radians": 21.15867736156366,
+          "killing_time_over_M": 166.75147554548207,
+          "angle_quadrature_error": 2.357012972514992e-13,
+          "time_quadrature_error": 1.8667199503302687e-12,
+          "increment": {
+            "angle": 4.691344249629218,
+            "time_over_M": 24.37694376402672,
+            "angle_times_gamma": 4.691344249629218,
+            "time_times_lyapunov": 4.691345014727066,
+            "time_over_angle": 5.196153270132193
+          }
+        },
+        {
+          "depth": 5,
+          "total_azimuth_radians": 25.850025201319067,
+          "killing_time_over_M": 191.12843402525976,
+          "angle_quadrature_error": 1.7788918367672328e-11,
+          "time_quadrature_error": 9.303650498836567e-11,
+          "increment": {
+            "angle": 4.691347839755405,
+            "time_over_M": 24.3769584797777,
+            "angle_times_gamma": 4.691347839755405,
+            "time_times_lyapunov": 4.691347846774662,
+            "time_over_angle": 5.196152430481184
+          }
+        },
+        {
+          "depth": 6,
+          "total_azimuth_radians": 30.541373083077215,
+          "killing_time_over_M": 215.50539268715156,
+          "angle_quadrature_error": 2.906116197206527e-12,
+          "time_quadrature_error": 1.9014014457520004e-09,
+          "increment": {
+            "angle": 4.691347881758148,
+            "time_over_M": 24.37695866189179,
+            "angle_times_gamma": 4.691347881758148,
+            "time_times_lyapunov": 4.691347881822536,
+            "time_over_angle": 5.196152422777947
+          }
+        }
+      ]
+    },
+    "113": {
+      "radix": 113,
+      "charge_over_M": 0,
+      "matching_radius_over_M": 30,
+      "photon_sphere_over_M": 3.0,
+      "omega_times_M": 0.1924500897298753,
+      "lyapunov_times_M": 0.1924500897298753,
+      "predicted_angle_increment": 4.727387818712341,
+      "predicted_time_increment_over_M": 24.564227667275944,
+      "rows": [
+        {
+          "depth": 1,
+          "total_azimuth_radians": 7.139748987062084,
+          "killing_time_over_M": 93.86141311112927,
+          "angle_quadrature_error": 7.926713715480263e-14,
+          "time_quadrature_error": 4.3127379733103586e-10
+        },
+        {
+          "depth": 2,
+          "total_azimuth_radians": 11.848333703881947,
+          "killing_time_over_M": 118.37310394743078,
+          "angle_quadrature_error": 2.5364892742761412e-11,
+          "time_quadrature_error": 1.3294374574060292e-10,
+          "increment": {
+            "angle": 4.708584716819863,
+            "time_over_M": 24.51169083630151,
+            "angle_times_gamma": 4.708584716819863,
+            "time_times_lyapunov": 4.717277100877188,
+            "time_over_angle": 5.205744891610762
+          }
+        },
+        {
+          "depth": 3,
+          "total_azimuth_radians": 16.575452565528316,
+          "killing_time_over_M": 142.9363373533762,
+          "angle_quadrature_error": 1.5595030903128423e-12,
+          "time_quadrature_error": 8.733730487889013e-12,
+          "increment": {
+            "angle": 4.727118861646369,
+            "time_over_M": 24.56323340594541,
+            "angle_times_gamma": 4.727118861646369,
+            "time_times_lyapunov": 4.727196473030064,
+            "time_over_angle": 5.196237734836751
+          }
+        },
+        {
+          "depth": 4,
+          "total_azimuth_radians": 21.302837101975644,
+          "killing_time_over_M": 167.50055153482245,
+          "angle_quadrature_error": 2.3995647859888726e-13,
+          "time_quadrature_error": 1.8485768558474395e-12,
+          "increment": {
+            "angle": 4.727384536447328,
+            "time_over_M": 24.56421418144626,
+            "angle_times_gamma": 4.727384536447328,
+            "time_times_lyapunov": 4.727385223363208,
+            "time_over_angle": 5.196153177737153
+          }
+        },
+        {
+          "depth": 5,
+          "total_azimuth_radians": 26.030224883659702,
+          "killing_time_over_M": 192.06477904128064,
+          "angle_quadrature_error": 4.853846422794188e-12,
+          "time_quadrature_error": 1.9113338699497016e-09,
+          "increment": {
+            "angle": 4.727387781684058,
+            "time_over_M": 24.564227506458195,
+            "angle_times_gamma": 4.727387781684058,
+            "time_times_lyapunov": 4.72738778776295,
+            "time_over_angle": 5.196152429388302
+          }
+        },
+        {
+          "depth": 6,
+          "total_azimuth_radians": 30.757612702055535,
+          "killing_time_over_M": 216.6290067071915,
+          "angle_quadrature_error": 7.806305575520194e-12,
+          "time_quadrature_error": 1.9268919860334524e-09,
+          "increment": {
+            "angle": 4.727387818395833,
+            "time_over_M": 24.564227665910863,
+            "angle_times_gamma": 4.727387818395833,
+            "time_times_lyapunov": 4.727387818449631,
+            "time_over_angle": 5.196152422765763
+          }
+        }
+      ]
+    }
+  },
+  "radix_109_squared": {
+    "radix": 11881,
+    "charge_over_M": 0,
+    "matching_radius_over_M": 30,
+    "photon_sphere_over_M": 3.0,
+    "omega_times_M": 0.1924500897298753,
+    "lyapunov_times_M": 0.1924500897298753,
+    "predicted_angle_increment": 9.382695764458287,
+    "predicted_time_increment_over_M": 48.75391732800917,
+    "rows": [
+      {
+        "depth": 1,
+        "total_azimuth_radians": 11.776272495303003,
+        "killing_time_over_M": 117.99863251696894,
+        "angle_quadrature_error": 2.4489447579410223e-11,
+        "time_quadrature_error": 1.2839278565183829e-10
+      },
+      {
+        "depth": 2,
+        "total_azimuth_radians": 21.15867736156366,
+        "killing_time_over_M": 166.75147554548207,
+        "angle_quadrature_error": 2.357012972514992e-13,
+        "time_quadrature_error": 1.8667199503302687e-12,
+        "increment": {
+          "angle": 9.382404866260659,
+          "time_over_M": 48.75284302851313,
+          "angle_times_gamma": 9.382404866260659,
+          "time_times_lyapunov": 9.382489015423877,
+          "time_over_angle": 5.196199026097185
+        }
+      },
+      {
+        "depth": 3,
+        "total_azimuth_radians": 30.541373083077215,
+        "killing_time_over_M": 215.50539268715156,
+        "angle_quadrature_error": 2.906116197206527e-12,
+        "time_quadrature_error": 1.9014014457520004e-09,
+        "increment": {
+          "angle": 9.382695721513553,
+          "time_over_M": 48.75391714166949,
+          "angle_times_gamma": 9.382695721513553,
+          "time_times_lyapunov": 9.382695728597199,
+          "time_over_angle": 5.196152426629565
+        }
+      }
+    ]
+  },
+  "endpoint_control": {
+    "radix": 109,
+    "charge_over_M": 0,
+    "matching_radius_over_M": 10,
+    "photon_sphere_over_M": 3.0,
+    "omega_times_M": 0.1924500897298753,
+    "lyapunov_times_M": 0.1924500897298753,
+    "predicted_angle_increment": 4.6913478822291435,
+    "predicted_time_increment_over_M": 24.376958664004587,
+    "rows": [
+      {
+        "depth": 1,
+        "total_azimuth_radians": 6.361215499233775,
+        "killing_time_over_M": 46.656423513137156,
+        "angle_quadrature_error": 2.5690377579155975e-11,
+        "time_quadrature_error": 5.179903566393911e-13
+      },
+      {
+        "depth": 2,
+        "total_azimuth_radians": 11.040743358104715,
+        "killing_time_over_M": 71.01894139140188,
+        "angle_quadrature_error": 4.902229611065116e-12,
+        "time_quadrature_error": 2.5701935598799003e-11,
+        "increment": {
+          "angle": 4.67952785887094,
+          "time_over_M": 24.362517878264725,
+          "angle_times_gamma": 4.67952785887094,
+          "time_times_lyapunov": 4.688568751717737,
+          "time_over_angle": 5.206191439181394
+        }
+      },
+      {
+        "depth": 3,
+        "total_azimuth_radians": 15.731873296997296,
+        "killing_time_over_M": 95.39520088022161,
+        "angle_quadrature_error": 1.7466411411686985e-13,
+        "time_quadrature_error": 1.0589922702057143e-12,
+        "increment": {
+          "angle": 4.691129938892582,
+          "time_over_M": 24.376259488819727,
+          "angle_times_gamma": 4.691129938892582,
+          "time_times_lyapunov": 4.691213325902081,
+          "time_over_angle": 5.196244786724911
+        }
+      },
+      {
+        "depth": 4,
+        "total_azimuth_radians": 20.423218182599737,
+        "killing_time_over_M": 119.77214794886346,
+        "angle_quadrature_error": 1.2765008519408463e-10,
+        "time_quadrature_error": 6.634396188887406e-10,
+        "increment": {
+          "angle": 4.69134488560244,
+          "time_over_M": 24.376947068641854,
+          "angle_times_gamma": 4.69134488560244,
+          "time_times_lyapunov": 4.691345650700545,
+          "time_over_angle": 5.1961532701323625
+        }
+      },
+      {
+        "depth": 5,
+        "total_azimuth_radians": 25.114566028189753,
+        "killing_time_over_M": 144.1491064589587,
+        "angle_quadrature_error": 1.2877515028740654e-11,
+        "time_quadrature_error": 6.70926449944791e-11,
+        "increment": {
+          "angle": 4.691347845590016,
+          "time_over_M": 24.376958510095236,
+          "angle_times_gamma": 4.691347845590016,
+          "time_times_lyapunov": 4.691347852609275,
+          "time_over_angle": 5.1961524304811855
+        }
+      },
+      {
+        "depth": 6,
+        "total_azimuth_radians": 29.805913910001433,
+        "killing_time_over_M": 168.52606512112874,
+        "angle_quadrature_error": 3.3810047767057706e-13,
+        "time_quadrature_error": 1.9115392068246598e-12,
+        "increment": {
+          "angle": 4.69134788181168,
+          "time_over_M": 24.37695866217004,
+          "angle_times_gamma": 4.69134788181168,
+          "time_times_lyapunov": 4.6913478818760845,
+          "time_over_angle": 5.196152422777966
+        }
+      }
+    ]
+  },
+  "charged_control": {
+    "radix": 109,
+    "charge_over_M": 0.9,
+    "matching_radius_over_M": 30,
+    "photon_sphere_over_M": 2.2937253933193773,
+    "omega_times_M": 0.23152288182459255,
+    "lyapunov_times_M": 0.1926075661903867,
+    "predicted_angle_increment": 5.639209314662956,
+    "predicted_time_increment_over_M": 24.357027997497717,
+    "rows": [
+      {
+        "depth": 1,
+        "total_azimuth_radians": 8.053470600743239,
+        "killing_time_over_M": 94.84903036757846,
+        "angle_quadrature_error": 5.830378680968591e-12,
+        "time_quadrature_error": 1.0563757324523819e-12
+      },
+      {
+        "depth": 2,
+        "total_azimuth_radians": 13.669798290587176,
+        "killing_time_over_M": 119.15398966213469,
+        "angle_quadrature_error": 2.2267588883762346e-11,
+        "time_quadrature_error": 9.804314518494358e-11,
+        "increment": {
+          "angle": 5.616327689843937,
+          "time_over_M": 24.304959294556227,
+          "angle_times_gamma": 4.672312294765215,
+          "time_times_lyapunov": 4.681319056080892,
+          "time_over_angle": 4.327553632332945
+        }
+      },
+      {
+        "depth": 3,
+        "total_azimuth_radians": 19.308683643667642,
+        "killing_time_over_M": 143.51005132152216,
+        "angle_quadrature_error": 4.205074264639755e-13,
+        "time_quadrature_error": 3.5350947298472973e-12,
+        "increment": {
+          "angle": 5.638885353080466,
+          "time_over_M": 24.356061659387464,
+          "angle_times_gamma": 4.691078373438259,
+          "time_times_lyapunov": 4.691161758197611,
+          "time_over_angle": 4.319304283439988
+        }
+      },
+      {
+        "depth": 4,
+        "total_azimuth_radians": 24.947888948003346,
+        "killing_time_over_M": 167.86706596981927,
+        "angle_quadrature_error": 2.719556309785027e-13,
+        "time_quadrature_error": 2.932136997322102e-12,
+        "increment": {
+          "angle": 5.639205304335704,
+          "time_over_M": 24.35701464829711,
+          "angle_times_gamma": 4.691344545974145,
+          "time_times_lyapunov": 4.691345311072103,
+          "time_over_angle": 4.3192282128069035
+        }
+      },
+      {
+        "depth": 5,
+        "total_azimuth_radians": 30.58709821635594,
+        "killing_time_over_M": 192.2240938037353,
+        "angle_quadrature_error": 3.0589215434254015e-11,
+        "time_quadrature_error": 1.33856562303881e-10,
+        "increment": {
+          "angle": 5.6392092683525945,
+          "time_over_M": 24.35702783391602,
+          "angle_times_gamma": 4.691347843702817,
+          "time_times_lyapunov": 4.691347850722071,
+          "time_over_angle": 4.31922751485893
+        }
+      },
+      {
+        "depth": 6,
+        "total_azimuth_radians": 36.2263075303375,
+        "killing_time_over_M": 216.58112179862434,
+        "angle_quadrature_error": 1.6361369809758215e-12,
+        "time_quadrature_error": 8.774248265089862e-12,
+        "increment": {
+          "angle": 5.63920931398156,
+          "time_over_M": 24.35702799488905,
+          "angle_times_gamma": 4.691347881662279,
+          "time_times_lyapunov": 4.691347881726695,
+          "time_over_angle": 4.319227508455754
+        }
+      }
+    ]
+  },
+  "tree_quotient": {
+    "7": [
+      {
+        "edges": 1,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "7/36",
+        "one_winding_weight_exact": "1/7",
+        "minus_log_winding_weight": 1.9459101490553132
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "175/1152",
+        "one_winding_weight_exact": "1/49",
+        "minus_log_winding_weight": 3.8918202981106265
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "301/2052",
+        "one_winding_weight_exact": "1/343",
+        "minus_log_winding_weight": 5.8377304471659395
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "8407/57600",
+        "one_winding_weight_exact": "1/2401",
+        "minus_log_winding_weight": 7.783640596221253
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "14707/100836",
+        "one_winding_weight_exact": "1/16807",
+        "minus_log_winding_weight": 9.729550745276565
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "411775/2823552",
+        "one_winding_weight_exact": "1/117649",
+        "minus_log_winding_weight": 11.675460894331879
+      },
+      {
+        "edges": 1,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "49/2304",
+        "one_winding_weight_exact": "1/49",
+        "minus_log_winding_weight": 3.8918202981106265
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "58849/2880000",
+        "one_winding_weight_exact": "1/2401",
+        "minus_log_winding_weight": 7.783640596221253
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "115297/5647104",
+        "one_winding_weight_exact": "1/117649",
+        "minus_log_winding_weight": 11.675460894331879
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "141237649/6917760000",
+        "one_winding_weight_exact": "1/5764801",
+        "minus_log_winding_weight": 15.567281192442506
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "276825745/13558811904",
+        "one_winding_weight_exact": "1/282475249",
+        "minus_log_winding_weight": 19.45910149055313
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "339111536449/16609544640000",
+        "one_winding_weight_exact": "1/13841287201",
+        "minus_log_winding_weight": 23.350921788663758
+      }
+    ],
+    "107": [
+      {
+        "edges": 1,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "107/11236",
+        "one_winding_weight_exact": "1/107",
+        "minus_log_winding_weight": 4.672828834461906
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "612575/65528352",
+        "one_winding_weight_exact": "1/11449",
+        "minus_log_winding_weight": 9.345657668923812
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "1213701/129854452",
+        "one_winding_weight_exact": "1/1225043",
+        "minus_log_winding_weight": 14.018486503385716
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "7012758707/750299630400",
+        "one_winding_weight_exact": "1/131079601",
+        "minus_log_winding_weight": 18.691315337847623
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "13895651407/1486704834436",
+        "one_winding_weight_exact": "1/14025517307",
+        "minus_log_winding_weight": 23.36414417230953
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "80289073823975/8590180533977952",
+        "one_winding_weight_exact": "1/1500730351849",
+        "minus_log_winding_weight": 28.036973006771433
+      },
+      {
+        "edges": 1,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "11449/131056704",
+        "one_winding_weight_exact": "1/11449",
+        "minus_log_winding_weight": 9.345657668923812
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "750365181649/8590930768080000",
+        "one_winding_weight_exact": "1/131079601",
+        "minus_log_winding_weight": 18.691315337847623
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "1500599283697/17180361067955904",
+        "one_winding_weight_exact": "1/1500730351849",
+        "minus_log_winding_weight": 28.036973006771433
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "98357567864478271849/1126095785889480704160000",
+        "one_winding_weight_exact": "1/17181861798319201",
+        "minus_log_winding_weight": 37.382630675695246
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "196697955367757496745/2251994873825094381175104",
+        "one_winding_weight_exact": "1/196715135728956532249",
+        "minus_log_winding_weight": 46.72828834461906
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "12892670751006233196771282049/147608186302174569389422608240000",
+        "one_winding_weight_exact": "1/2252191588960823337718801",
+        "minus_log_winding_weight": 56.073946013542866
+      }
+    ],
+    "109": [
+      {
+        "edges": 1,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "109/11664",
+        "one_winding_weight_exact": "1/109",
+        "minus_log_winding_weight": 4.6913478822291435
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "647569/70567200",
+        "one_winding_weight_exact": "1/11881",
+        "minus_log_winding_weight": 9.382695764458287
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "1283257/139863024",
+        "one_winding_weight_exact": "1/1295029",
+        "minus_log_winding_weight": 14.07404364668743
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "7693119829/838479470400",
+        "one_winding_weight_exact": "1/141158161",
+        "minus_log_winding_weight": 18.765391528916574
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "15246364645/1661713871184",
+        "one_winding_weight_exact": "1/15386239549",
+        "minus_log_winding_weight": 23.45673941114572
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "91401956040889/9961974658389600",
+        "one_winding_weight_exact": "1/1677100110841",
+        "minus_log_winding_weight": 28.14808729337486
+      },
+      {
+        "edges": 1,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "11881/141134400",
+        "one_winding_weight_exact": "1/11881",
+        "minus_log_winding_weight": 9.382695764458287
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "838550061361/9962813067292800",
+        "one_winding_weight_exact": "1/141158161",
+        "minus_log_winding_weight": 18.765391528916574
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "1676958964561/19923949316779200",
+        "one_winding_weight_exact": "1/1677100110841",
+        "minus_log_winding_weight": 28.14808729337486
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "118368183729605867641/1406332380928633963833600",
+        "one_winding_weight_exact": "1/19925626416901921",
+        "minus_log_winding_weight": 37.53078305783315
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "236716443509753786041/2812428045415435273992000",
+        "one_winding_weight_exact": "1/236736367459211723401",
+        "minus_log_winding_weight": 46.91347882229144
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "16708635136181284692462918721/198515292646637452539704553302400",
+        "one_winding_weight_exact": "1/2812664781782894485727281",
+        "minus_log_winding_weight": 56.29617458674972
+      }
+    ],
+    "113": [
+      {
+        "edges": 1,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "113/12544",
+        "one_winding_weight_exact": "1/113",
+        "minus_log_winding_weight": 4.727387818712341
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "721505/81510912",
+        "one_winding_weight_exact": "1/12769",
+        "minus_log_winding_weight": 9.454775637424682
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "1430241/161604352",
+        "one_winding_weight_exact": "1/1442897",
+        "minus_log_winding_weight": 14.182163456137022
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "9212175953/1040894346240",
+        "one_winding_weight_exact": "1/163047361",
+        "minus_log_winding_weight": 18.909551274849363
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "18262734673/2063527400704",
+        "one_winding_weight_exact": "1/18424351793",
+        "minus_log_winding_weight": 23.636939093561704
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 1,
+        "green_at_source_exact": "117630274022465/13291179988649472",
+        "one_winding_weight_exact": "1/2081951752609",
+        "minus_log_winding_weight": 28.364326912274045
+      },
+      {
+        "edges": 1,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "12769/163021824",
+        "one_winding_weight_exact": "1/12769",
+        "minus_log_winding_weight": 9.454775637424682
+      },
+      {
+        "edges": 2,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "1040975882689/13292220801484800",
+        "one_winding_weight_exact": "1/163047361",
+        "minus_log_winding_weight": 18.909551274849363
+      },
+      {
+        "edges": 3,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "2081788718017/26582359977298944",
+        "one_winding_weight_exact": "1/2081951752609",
+        "minus_log_winding_weight": 28.364326912274045
+      },
+      {
+        "edges": 4,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "169728369496111163809/2167261536803622323097600",
+        "one_winding_weight_exact": "1/26584441929064321",
+        "minus_log_winding_weight": 37.81910254969873
+      },
+      {
+        "edges": 5,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "339430156632081968545/4334183643452694515979264",
+        "one_winding_weight_exact": "1/339456738992222314849",
+        "minus_log_winding_weight": 47.27387818712341
+      },
+      {
+        "edges": 6,
+        "scaling_dimension": 2,
+        "green_at_source_exact": "27673762733173823980720288129/353366274172635008313973826918400",
+        "one_winding_weight_exact": "1/4334523100191686738306881",
+        "minus_log_winding_weight": 56.72865382454809
+      }
+    ]
+  },
+  "oriented_boost_logs": {
+    "109/10000": [
+      {
+        "precision": 2,
+        "log_golden_return_divided_by_p": 55,
+        "log_boost_divided_by_p": 9,
+        "golden_return_count": 18,
+        "reverse_count": 91
+      },
+      {
+        "precision": 3,
+        "log_golden_return_divided_by_p": 6377,
+        "log_boost_divided_by_p": 7421,
+        "golden_return_count": 11027,
+        "reverse_count": 854
+      },
+      {
+        "precision": 4,
+        "log_golden_return_divided_by_p": 327164,
+        "log_boost_divided_by_p": 304446,
+        "golden_return_count": 1246651,
+        "reverse_count": 48378
+      },
+      {
+        "precision": 5,
+        "log_golden_return_divided_by_p": 13277454,
+        "log_boost_divided_by_p": 2894504,
+        "golden_return_count": 139814754,
+        "reverse_count": 1343407
+      },
+      {
+        "precision": 6,
+        "log_golden_return_divided_by_p": 2130649869,
+        "log_boost_divided_by_p": 9883965774,
+        "golden_return_count": 13832156371,
+        "reverse_count": 1554083178
+      },
+      {
+        "precision": 7,
+        "log_golden_return_divided_by_p": 1079167418299,
+        "log_boost_divided_by_p": 733037224577,
+        "golden_return_count": 1660159788114,
+        "reverse_count": 16940322727
+      },
+      {
+        "precision": 8,
+        "log_golden_return_divided_by_p": 172143378724081,
+        "log_boost_divided_by_p": 92973543320832,
+        "golden_return_count": 62035763778390,
+        "reverse_count": 120768148303279
+      }
+    ],
+    "11881/1000000": [
+      {
+        "precision": 2,
+        "log_golden_return_divided_by_p": 55,
+        "log_boost_divided_by_p": 0,
+        "golden_return_count": 0,
+        "reverse_count": 0
+      },
+      {
+        "precision": 3,
+        "log_golden_return_divided_by_p": 6377,
+        "log_boost_divided_by_p": 11772,
+        "golden_return_count": 11663,
+        "reverse_count": 218
+      },
+      {
+        "precision": 4,
+        "log_golden_return_divided_by_p": 327164,
+        "log_boost_divided_by_p": 1294920,
+        "golden_return_count": 189878,
+        "reverse_count": 1105151
+      },
+      {
+        "precision": 5,
+        "log_golden_return_divided_by_p": 13277454,
+        "log_boost_divided_by_p": 89356892,
+        "golden_return_count": 14435197,
+        "reverse_count": 126722964
+      },
+      {
+        "precision": 6,
+        "log_golden_return_divided_by_p": 2130649869,
+        "log_boost_divided_by_p": 9405795518,
+        "golden_return_count": 10883613594,
+        "reverse_count": 4502625955
+      },
+      {
+        "precision": 7,
+        "log_golden_return_divided_by_p": 1079167418299,
+        "log_boost_divided_by_p": 1671119666810,
+        "golden_return_count": 549401997809,
+        "reverse_count": 1127698113032
+      },
+      {
+        "precision": 8,
+        "log_golden_return_divided_by_p": 172143378724081,
+        "log_boost_divided_by_p": 55338323213722,
+        "golden_return_count": 37445604436311,
+        "reverse_count": 145358307645358
+      }
+    ]
+  },
+  "quantum_logs": [
+    {
+      "digits": 2,
+      "preserved_digits": 1,
+      "position_entropy_nats": 4.6913478822291435,
+      "minus_log_measured_fidelity": 4.691347882229145
+    },
+    {
+      "digits": 3,
+      "preserved_digits": 1,
+      "position_entropy_nats": 9.382695764458287,
+      "minus_log_measured_fidelity": 9.382695764458285
+    },
+    {
+      "digits": 3,
+      "preserved_digits": 2,
+      "position_entropy_nats": 4.6913478822291435,
+      "minus_log_measured_fidelity": 4.691347882229146
+    }
+  ]
+}

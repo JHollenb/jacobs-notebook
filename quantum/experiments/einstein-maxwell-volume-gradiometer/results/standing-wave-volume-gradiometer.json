@@ -1,0 +1,521 @@
+{
+  "controls": {
+    "clock_lag_null": {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.5,
+      "continuum_linear_prediction": -1.9347821708818674e-33,
+      "contrast_minus_continuum": 4.440892098500626e-16,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.934849140543872e-33,
+      "normalized_contrast": 4.440892098500626e-16,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -6.430462928691319,
+          -1.4956607281466385,
+          -6.430462928691319
+        ],
+        [
+          -4.878441474539059,
+          0.05636072600561925,
+          -4.878441474539059
+        ]
+      ],
+      "volume_reads": [
+        1.0000000000000004,
+        1.0
+      ]
+    },
+    "clock_quadrature_null": {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.125,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -6.319478145793343e-17,
+      "contrast_minus_continuum": -4.7827521004582225e-17,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -6.319696885309262e-17,
+      "normalized_contrast": -1.1102230246251565e-16,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.4956607281466385,
+          -1.644925413672637,
+          -2.41104037426672
+        ],
+        [
+          0.05636072600561925,
+          -0.41122486353646726,
+          -1.4956607281466385
+        ]
+      ],
+      "volume_reads": [
+        0.9999999999999997,
+        0.9999999999999998
+      ]
+    },
+    "quarter_period_reversal": {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.25,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": 1.0320491018623836,
+      "contrast_minus_continuum": 3.572287390718465e-05,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": 1.0320848247362884,
+      "normalized_contrast": 1.0320848247362908,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.644925413672637,
+          -2.41104037426672,
+          -4.112326513944977
+        ],
+        [
+          -0.41122486353646726,
+          -1.4956607281466385,
+          -2.8786259638088065
+        ]
+      ],
+      "volume_reads": [
+        1.5160424123681457,
+        0.4839575876318549
+      ]
+    },
+    "spatial_null": {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -6.319478145793343e-17,
+      "contrast_minus_continuum": -1.0470282431672232e-15,
+      "half_width_in_wavelengths": 0.25,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -6.320353167460239e-17,
+      "normalized_contrast": -1.1102230246251565e-15,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.953324591679911,
+          -1.6448994541458688,
+          -1.953324591679911
+        ],
+        [
+          -0.7196240415437413,
+          -0.41119890400969883,
+          -0.7196240415437413
+        ]
+      ],
+      "volume_reads": [
+        0.9999999999999989,
+        1.0
+      ]
+    }
+  },
+  "equation_checks": {
+    "flat_maxwell_closure": true,
+    "flat_maxwell_divergence": true,
+    "linearized_ricci_components_checked": 16,
+    "stress_invariant_under_field_sign": true,
+    "stress_trace_zero": true
+  },
+  "fixed_physics_grid_sweep": [
+    {
+      "axis_samples": 17,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -0.0014700218221121997,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0335191236844954,
+      "normalized_contrast": -1.0335191236844958,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6445783285119704,
+          -1.4955348299111548,
+          -1.6445783285119704
+        ],
+        [
+          -0.4108777783758005,
+          0.05692899809146873,
+          -0.4108777783758005
+        ]
+      ],
+      "volume_reads": [
+        0.4832404381577519,
+        1.5167595618422478
+      ]
+    },
+    {
+      "axis_samples": 33,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -0.0003898304836327249,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0324389323460172,
+      "normalized_contrast": -1.0324389323460164,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.644839660623086,
+          -1.4956295829412034,
+          -1.644839660623086
+        ],
+        [
+          -0.4111391104869161,
+          0.05650108689928653,
+          -0.4111391104869161
+        ]
+      ],
+      "volume_reads": [
+        0.4837805338269922,
+        1.5162194661730086
+      ]
+    },
+    {
+      "axis_samples": 65,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -0.00010045966865224187,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.032149561531036,
+      "normalized_contrast": -1.0321495615310359,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6449097335040421,
+          -1.4956550312054553,
+          -1.6449097335040421
+        ],
+        [
+          -0.41120918336787243,
+          0.05638638940162575,
+          -0.41120918336787243
+        ]
+      ],
+      "volume_reads": [
+        0.4839252192344823,
+        1.5160747807655182
+      ]
+    },
+    {
+      "axis_samples": 101,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -4.160623060989188e-05,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0320907080929944,
+      "normalized_contrast": -1.0320907080929935,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6449239885834308,
+          -1.4956602103449825,
+          -1.6449239885834308
+        ],
+        [
+          -0.4112234384472612,
+          0.05636305838237581,
+          -0.4112234384472612
+        ]
+      ],
+      "volume_reads": [
+        0.48395464595350396,
+        1.5160453540464975
+      ]
+    },
+    {
+      "axis_samples": 107,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -3.707082303061604e-05,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0320861726854151,
+      "normalized_contrast": -1.0320861726854142,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6449250871662298,
+          -1.4956606095109284,
+          -1.6449250871662298
+        ],
+        [
+          -0.41122453703006007,
+          0.0563612603827237,
+          -0.41122453703006007
+        ]
+      ],
+      "volume_reads": [
+        0.48395691365729326,
+        1.5160430863427075
+      ]
+    },
+    {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -3.572287390540829e-05,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0320848247362884,
+      "normalized_contrast": -1.032084824736289,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.644925413672637,
+          -1.4956607281466385,
+          -1.644925413672637
+        ],
+        [
+          -0.41122486353646726,
+          0.05636072600561925,
+          -0.41122486353646726
+        ]
+      ],
+      "volume_reads": [
+        0.48395758763185565,
+        1.5160424123681446
+      ]
+    },
+    {
+      "axis_samples": 113,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -3.323852687886486e-05,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0320823403892625,
+      "normalized_contrast": -1.0320823403892625,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6449260154441088,
+          -1.4956609468005737,
+          -1.6449260154441088
+        ],
+        [
+          -0.4112254653079389,
+          0.056359741116610816,
+          -0.4112254653079389
+        ]
+      ],
+      "volume_reads": [
+        0.48395882980536864,
+        1.516041170194631
+      ]
+    },
+    {
+      "axis_samples": 129,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -2.5504508345708388e-05,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0320746063707293,
+      "normalized_contrast": -1.0320746063707293,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6449278888313297,
+          -1.4956616275049297,
+          -1.6449278888313297
+        ],
+        [
+          -0.41122733869515987,
+          0.05635667504652506,
+          -0.41122733869515987
+        ]
+      ],
+      "volume_reads": [
+        0.4839626968146353,
+        1.5160373031853647
+      ]
+    },
+    {
+      "axis_samples": 257,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -6.425760136652414e-06,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.032055527622521,
+      "normalized_contrast": -1.0320555276225203,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6449325103011299,
+          -1.4956633067919596,
+          -1.6449325103011299
+        ],
+        [
+          -0.41123196016496005,
+          0.0563491113939548,
+          -0.41123196016496005
+        ]
+      ],
+      "volume_reads": [
+        0.48397223618874025,
+        1.5160277638112605
+      ]
+    },
+    {
+      "axis_samples": 1025,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -4.0396268707887373e-07,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0,
+      "midpoint_linear_prediction": -1.0320495058250705,
+      "normalized_contrast": -1.0320495058250707,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.644933968993731,
+          -1.4956638368477075,
+          -1.644933968993731
+        ],
+        [
+          -0.41123341885756126,
+          0.0563467240645002,
+          -0.41123341885756126
+        ]
+      ],
+      "volume_reads": [
+        0.4839752470874647,
+        1.5160247529125355
+      ]
+    }
+  ],
+  "scope": "Classical, first-order Einstein\u2013Maxwell and ideal comoving test masses",
+  "source": {
+    "aperture_center_in_axis_wavelengths": [
+      0.25,
+      0.0,
+      0.0
+    ],
+    "normalization": "8*pi*G*epsilon_0*E_0**2/c**2",
+    "optical_norm": 11881,
+    "wavevectors": [
+      [
+        -91,
+        60
+      ],
+      [
+        -60,
+        -91
+      ]
+    ]
+  },
+  "truncated_metric_determinant_checks": [
+    {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -0.010500404396004193,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.01,
+      "midpoint_linear_prediction": -1.0320848247362884,
+      "normalized_contrast": -1.0425495062583878,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6455604791948402,
+          -1.4991799878086225,
+          -1.6455604791948402
+        ],
+        [
+          -0.4118520538521192,
+          0.056076912387889775,
+          -0.4118520538521192
+        ]
+      ],
+      "volume_reads": [
+        0.4746062287807553,
+        1.5171557350391431
+      ]
+    },
+    {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -0.0010692222502610704,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.001,
+      "midpoint_linear_prediction": -1.0320848247362884,
+      "normalized_contrast": -1.0331183241126447,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.6449880127471008,
+          -1.4960079063128247,
+          -1.6449880127471008
+        ],
+        [
+          -0.41128738534299136,
+          0.056332382294666646,
+          -0.41128738534299136
+        ]
+      ],
+      "volume_reads": [
+        0.48303490313863434,
+        1.516153227251279
+      ]
+    },
+    {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -0.00013894547861181827,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 0.0001,
+      "midpoint_linear_prediction": -1.0320848247362884,
+      "normalized_contrast": -1.0321880473409955,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.64493166466183,
+          -1.4956953993603261,
+          -1.64493166466183
+        ],
+        [
+          -0.4112311137544363,
+          0.05635789200920879,
+          -0.4112311137544363
+        ]
+      ],
+      "volume_reads": [
+        0.4838654413667299,
+        1.5160534887077253
+      ]
+    },
+    {
+      "axis_samples": 109,
+      "clock_center_in_periods": 0.0,
+      "clock_lag_in_periods": 0.125,
+      "continuum_linear_prediction": -1.0320491018623836,
+      "contrast_minus_continuum": -4.604386335205213e-05,
+      "half_width_in_wavelengths": 0.125,
+      "metric_coupling": 1e-05,
+      "midpoint_linear_prediction": -1.0320848247362884,
+      "normalized_contrast": -1.0320951457257357,
+      "volume_first_variations_or_scaled_changes": [
+        [
+          -1.644926038682527,
+          -1.4956641948028346,
+          -1.644926038682527
+        ],
+        [
+          -0.4112254885386468,
+          0.05636044260972323,
+          -0.4112254885386468
+        ]
+      ],
+      "volume_reads": [
+        0.4839483742249046,
+        1.5160435199506404
+      ]
+    }
+  ]
+}

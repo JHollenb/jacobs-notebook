@@ -1,0 +1,88 @@
+{
+  "single_reflecting_block_power": 0.030533895904462302,
+  "resonance_gap_fraction_of_half_design_wavelength": 0.03943097690872323,
+  "continuous_gap_tuned_power_matrix": 0.9999999999999865,
+  "continuous_gap_antiresonance_power_matrix": 0.00024036289157621372,
+  "nearest_radix_gaps": [
+    {
+      "gap_fraction_base_109": [
+        4
+      ],
+      "gap_fraction_of_half_design_wavelength": 0.03669724770642202,
+      "phase_levels": 109,
+      "power_formula": 0.7652392582232119,
+      "power_matrix": 0.7652392582228679,
+      "guaranteed_power_nearest_gap_for_any_resonance_phase": 0.5365544742383654
+    },
+    {
+      "gap_fraction_base_109": [
+        4,
+        32
+      ],
+      "gap_fraction_of_half_design_wavelength": 0.03939062368487501,
+      "phase_levels": 11881,
+      "power_formula": 0.999933157087493,
+      "power_matrix": 0.9999331570874715,
+      "guaranteed_power_nearest_gap_for_any_resonance_phase": 0.9999273006772778
+    },
+    {
+      "gap_fraction_base_109": [
+        4,
+        32,
+        52
+      ],
+      "gap_fraction_of_half_design_wavelength": 0.03943077722583819,
+      "phase_levels": 1295029,
+      "power_formula": 0.9999999983631473,
+      "power_matrix": 0.9999999983631345,
+      "guaranteed_power_nearest_gap_for_any_resonance_phase": 0.9999999938805986
+    }
+  ],
+  "fixed_gap_nondispersive_detuning": [
+    {
+      "fractional_wavenumber_offset": -0.02,
+      "single_block_power": 0.07277145323762532,
+      "fixed_two_digit_gap_doublet_power": 0.0014424498815740088
+    },
+    {
+      "fractional_wavenumber_offset": -0.01,
+      "single_block_power": 0.0426790195888788,
+      "fixed_two_digit_gap_doublet_power": 0.001101197513883345
+    },
+    {
+      "fractional_wavenumber_offset": -0.005,
+      "single_block_power": 0.03531680139754493,
+      "fixed_two_digit_gap_doublet_power": 0.0026485728250788473
+    },
+    {
+      "fractional_wavenumber_offset": -0.001,
+      "single_block_power": 0.0313321951774988,
+      "fixed_two_digit_gap_doublet_power": 0.04771390835981399
+    },
+    {
+      "fractional_wavenumber_offset": 0,
+      "single_block_power": 0.030533895904462368,
+      "fixed_two_digit_gap_doublet_power": 0.9999331570874715
+    },
+    {
+      "fractional_wavenumber_offset": 0.001,
+      "single_block_power": 0.029803211760464625,
+      "fixed_two_digit_gap_doublet_power": 0.043679780651382685
+    },
+    {
+      "fractional_wavenumber_offset": 0.005,
+      "single_block_power": 0.02746949381278057,
+      "fixed_two_digit_gap_doublet_power": 0.001608416224169799
+    },
+    {
+      "fractional_wavenumber_offset": 0.01,
+      "single_block_power": 0.025634073092525217,
+      "fixed_two_digit_gap_doublet_power": 0.00039762703532015333
+    },
+    {
+      "fractional_wavenumber_offset": 0.02,
+      "single_block_power": 0.024670452424381914,
+      "fixed_two_digit_gap_doublet_power": 0.00015935766241263876
+    }
+  ]
+}

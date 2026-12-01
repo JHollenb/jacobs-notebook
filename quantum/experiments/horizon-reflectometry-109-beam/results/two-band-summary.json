@@ -1,0 +1,114 @@
+{
+  "architecture": "x86_64",
+  "backend": "CPU SciPy DOP853 and NumPy FFT",
+  "bands": [
+    {
+      "center_ghz": 10.0,
+      "center_phase": -9.9312094063253e-15,
+      "ell": 54,
+      "gamma": 0.01916821116578717,
+      "m": 54
+    },
+    {
+      "center_ghz": 10.185645458165018,
+      "center_phase": -0.8792404359541097,
+      "ell": 55,
+      "gamma": 0.0191682111657903,
+      "m": -55
+    }
+  ],
+  "control": "permute measured second-band rows within each split, preserving both marginal trace sets",
+  "coordinate_prior": "one first-band phase cycle of wall displacement",
+  "host": "gpuhost",
+  "panels": {
+    "0.22": {
+      "common_wall": {
+        "auroc_against_unrelated_cavities": 1.0,
+        "count_above_threshold": 640,
+        "rate": 1.0,
+        "trials": 640,
+        "wilson_95": [
+          0.994033532994706,
+          1.0
+        ]
+      },
+      "jointly_matched_exterior_cavity_max_voltage_delta": 3.803207220180484e-13,
+      "median_phase_error_a": 0.0010023382113335533,
+      "median_phase_error_b": 0.000963516401300657,
+      "threshold_phase_radians": 0.18041761994298033,
+      "unrelated_cavities": {
+        "auroc_against_unrelated_cavities": 0.5,
+        "count_above_threshold": 44,
+        "rate": 0.06875,
+        "trials": 640,
+        "wilson_95": [
+          0.051609737382340384,
+          0.09103634040972584
+        ]
+      }
+    },
+    "0.44": {
+      "common_wall": {
+        "auroc_against_unrelated_cavities": 0.996937255859375,
+        "count_above_threshold": 640,
+        "rate": 1.0,
+        "trials": 640,
+        "wilson_95": [
+          0.994033532994706,
+          1.0
+        ]
+      },
+      "jointly_matched_exterior_cavity_max_voltage_delta": 3.803207220180484e-13,
+      "median_phase_error_a": 0.0019726272580358195,
+      "median_phase_error_b": 0.0019735719985256583,
+      "threshold_phase_radians": 0.17701959922563404,
+      "unrelated_cavities": {
+        "auroc_against_unrelated_cavities": 0.5,
+        "count_above_threshold": 36,
+        "rate": 0.05625,
+        "trials": 640,
+        "wilson_95": [
+          0.0409046937683039,
+          0.07689054569889466
+        ]
+      }
+    },
+    "0.88": {
+      "common_wall": {
+        "auroc_against_unrelated_cavities": 0.93956298828125,
+        "count_above_threshold": 563,
+        "rate": 0.8796875,
+        "trials": 640,
+        "wilson_95": [
+          0.8521910275301501,
+          0.9026531865877048
+        ]
+      },
+      "jointly_matched_exterior_cavity_max_voltage_delta": 3.803207220180484e-13,
+      "median_phase_error_a": 0.004235859503153305,
+      "median_phase_error_b": 0.004282670978517089,
+      "threshold_phase_radians": 0.15279996660703965,
+      "unrelated_cavities": {
+        "auroc_against_unrelated_cavities": 0.5,
+        "count_above_threshold": 38,
+        "rate": 0.059375,
+        "trials": 640,
+        "wilson_95": [
+          0.04356118843740847,
+          0.08044676061100699
+        ]
+      }
+    }
+  },
+  "receiver_repair": {
+    "max_reconstruction_error": 6.919549057664249e-15,
+    "offset_radians": 0.028821950950365074,
+    "relative_second_mode_phase_at_offset": -1
+  },
+  "schema": "109-horizon-cross-channel-v1",
+  "seed": 5510954,
+  "source_sha256": {
+    "cross_channel.py": "4a904e13d9d0dcca02739e6dd63efca83128ba5161c0254a7738b674e5299fd4",
+    "run.py": "10abd2fda962a37b0fce2c2f432118cc65096c3d6129e4bca20656cc270320af"
+  }
+}

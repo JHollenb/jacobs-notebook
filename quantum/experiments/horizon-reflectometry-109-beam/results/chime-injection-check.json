@@ -1,0 +1,91 @@
+{
+  "event_id": 24366209,
+  "archive_md5": "e0bec2d07c48943ebe297bcecffa621f",
+  "noise_channels": 101,
+  "noise_frequency_range_mhz": [
+    400.78125,
+    445.703125
+  ],
+  "frame_us": 2.56,
+  "searched_lags": 1801,
+  "injected_delay_ms": 2.62144,
+  "injected_echo_to_direct_power": 0.01,
+  "background_blocks": [
+    {
+      "direct_only": {
+        "phase": {
+          "peak_lag_frames": 1890,
+          "injected_lag_rank": 629,
+          "injected_lag_score_to_median_absolute": 1.2434889366790893
+        },
+        "power": {
+          "peak_lag_frames": 1160,
+          "injected_lag_rank": 1096,
+          "injected_lag_score_to_median_absolute": 0.16117285263826592
+        }
+      },
+      "coherent_echo": {
+        "phase": {
+          "peak_lag_frames": 1024,
+          "injected_lag_rank": 1,
+          "injected_lag_score_to_median_absolute": 7.634977087063937
+        },
+        "power": {
+          "peak_lag_frames": 1160,
+          "injected_lag_rank": 452,
+          "injected_lag_score_to_median_absolute": 1.4931816560553863
+        }
+      },
+      "phase_scrambled_echo": {
+        "phase": {
+          "peak_lag_frames": 1890,
+          "injected_lag_rank": 793,
+          "injected_lag_score_to_median_absolute": 1.095057236056854
+        },
+        "power": {
+          "peak_lag_frames": 1160,
+          "injected_lag_rank": 460,
+          "injected_lag_score_to_median_absolute": 1.4708315849261022
+        }
+      }
+    },
+    {
+      "direct_only": {
+        "phase": {
+          "peak_lag_frames": 617,
+          "injected_lag_rank": 862,
+          "injected_lag_score_to_median_absolute": 1.0293439623808849
+        },
+        "power": {
+          "peak_lag_frames": 920,
+          "injected_lag_rank": 1136,
+          "injected_lag_score_to_median_absolute": 0.28632206628961493
+        }
+      },
+      "coherent_echo": {
+        "phase": {
+          "peak_lag_frames": 1024,
+          "injected_lag_rank": 1,
+          "injected_lag_score_to_median_absolute": 8.99762501418683
+        },
+        "power": {
+          "peak_lag_frames": 920,
+          "injected_lag_rank": 493,
+          "injected_lag_score_to_median_absolute": 1.3226368784607345
+        }
+      },
+      "phase_scrambled_echo": {
+        "phase": {
+          "peak_lag_frames": 617,
+          "injected_lag_rank": 300,
+          "injected_lag_score_to_median_absolute": 1.6255735359118522
+        },
+        "power": {
+          "peak_lag_frames": 920,
+          "injected_lag_rank": 546,
+          "injected_lag_score_to_median_absolute": 1.220780749949209
+        }
+      }
+    }
+  ]
+}

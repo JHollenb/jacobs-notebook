@@ -1,0 +1,14 @@
+{
+  "dirichlet_complex_max_error": 4.9836933027277985e-09,
+  "ell": 54,
+  "frequency_omega_rh_over_c": 20.734511513692635,
+  "fwhm_hz_at_reference_ghz": 219005.35816541704,
+  "local_free_spectral_range_hz_at_reference_ghz": 71096012.0109177,
+  "outer_radius_peak_magnitude_max_change": 8.826073205625562e-11,
+  "peak_complex_delta": 1.9903695214573898,
+  "peak_reflected_power_delta": 0.019168211363312926,
+  "relative_fwhm": 2.1900535816541703e-05,
+  "transmission": 0.01916821116578717,
+  "wall_offset_above_would_be_horizon_over_rh": 4.256526338873153e-08,
+  "wall_tortoise_radius_over_rh": -15.972227287146229
+}

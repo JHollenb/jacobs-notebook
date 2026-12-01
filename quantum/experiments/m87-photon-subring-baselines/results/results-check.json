@@ -1,0 +1,799 @@
+{
+  "spacing_M": [
+    0.10667,
+    0.05333,
+    0.06667
+  ],
+  "calibrated_samples": [
+    [
+      6.3639610306789285,
+      6.363961030678928
+    ]
+  ],
+  "results": [
+    {
+      "model": 0,
+      "compact_cap": 0.3,
+      "flux_fraction": 0.08210179475243698,
+      "ground_minimax_bounds": [
+        7.981677186988802e-05,
+        7.989580486597592e-05
+      ],
+      "ground_tolerance": 0.005,
+      "ground_fit_compact_flux": 0.09126100211683334,
+      "single_errors": [
+        0.0
+      ],
+      "ground_fit_visibility_differences": [
+        0.0015250697037499962
+      ],
+      "calibrated_pairs": [],
+      "sites": [
+        {
+          "uv_Glambda": [
+            [
+              -12.99038105676658,
+              7.499999999999999
+            ],
+            [
+              -15.46620467276658,
+              2.0395031039999987
+            ],
+            [
+              -7.36487372876658,
+              3.494821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.015032206033065803,
+            0.0075793715580189215,
+            0.05965016773450215
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.016603889556418724,
+            "certificate_margin": -0.016603889556418724,
+            "target_closures": [
+              [
+                -0.07858719702697323,
+                -0.06649597682335423
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.07870023233115321,
+                -0.06645923385782115
+              ]
+            ],
+            "gain_invariance_max_error": 1.3877787807814457e-17
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.005446731822824702,
+            "certificate_margin": -0.005446731822824702,
+            "target_closures": [
+              [
+                -0.06607666417983032,
+                -0.06405428925348658
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.06611756454677675,
+                -0.0640126110600169
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.016603889556418724,
+            "certificate_margin": -0.016603889556418724,
+            "target_closures": [
+              [
+                -0.07858719702697323,
+                -0.06649597682335423
+              ],
+              [
+                -0.06607666417983032,
+                -0.06405428925348658
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.0787621772507535,
+                -0.06652019940015248
+              ],
+              [
+                -0.06610659878776699,
+                -0.06400942235158014
+              ]
+            ],
+            "gain_invariance_max_error": 1.3877787807814457e-17
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            9.77409336801296e-08,
+            1.8966693072040614e-07
+          ]
+        },
+        {
+          "uv_Glambda": [
+            [
+              -12.124355652982143,
+              6.999999999999999
+            ],
+            [
+              -14.600179268982142,
+              1.5395031039999987
+            ],
+            [
+              -6.498848324982142,
+              2.994821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.023156514074394095,
+            0.0118650719116169,
+            0.09087331090198829
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.01766754847679056,
+            "certificate_margin": -0.01766754847679056,
+            "target_closures": [
+              [
+                -0.10077046133130049,
+                -0.026098480443381117
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.10085809958131604,
+                -0.02601140926126682
+              ]
+            ],
+            "gain_invariance_max_error": 1.4304896245381992e-17
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.005889645601847632,
+            "certificate_margin": -0.005889645601847632,
+            "target_closures": [
+              [
+                -0.09401124422469953,
+                0.010219109790781594
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.0940121606529787,
+                0.010278546557992048
+              ]
+            ],
+            "gain_invariance_max_error": 8.673617379884035e-18
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.01766754847679056,
+            "certificate_margin": -0.01766754847679056,
+            "target_closures": [
+              [
+                -0.10077046133130049,
+                -0.026098480443381117
+              ],
+              [
+                -0.09401124422469953,
+                0.010219109790781594
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.1008597647559789,
+                -0.026012170553291906
+              ],
+              [
+                -0.0939993972745876,
+                0.010276180301459242
+              ]
+            ],
+            "gain_invariance_max_error": 1.4304896245381992e-17
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            3.5401816672434346e-08,
+            1.388598179624773e-07
+          ]
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "compact_cap": 0.3,
+      "flux_fraction": 0.06101037910279226,
+      "ground_minimax_bounds": [
+        0.0001951869151758224,
+        0.0001952847301287114
+      ],
+      "ground_tolerance": 0.005,
+      "ground_fit_compact_flux": 0.06189335241225783,
+      "single_errors": [
+        0.0
+      ],
+      "ground_fit_visibility_differences": [
+        0.0015719838075916176
+      ],
+      "calibrated_pairs": [],
+      "sites": [
+        {
+          "uv_Glambda": [
+            [
+              -12.99038105676658,
+              7.499999999999999
+            ],
+            [
+              -15.46620467276658,
+              2.0395031039999987
+            ],
+            [
+              -7.36487372876658,
+              3.494821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.0076255367428132185,
+            0.005397355084828627,
+            0.031138936292545424
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.030273169284467497,
+            "certificate_margin": -0.030273169284467497,
+            "target_closures": [
+              [
+                -0.03746764376140929,
+                -0.07156021890711443
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.03780909647298104,
+                -0.07096799239950255
+              ]
+            ],
+            "gain_invariance_max_error": 6.938893903907228e-18
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.011562943380978475,
+            "certificate_margin": -0.011562943380978475,
+            "target_closures": [
+              [
+                0.002897951310581892,
+                -0.11664232796314551
+              ]
+            ],
+            "example_null_closures": [
+              [
+                0.0028701195131149077,
+                -0.11663880664297371
+              ]
+            ],
+            "gain_invariance_max_error": 1.4821483875836085e-17
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.030273169284467497,
+            "certificate_margin": -0.030273169284467497,
+            "target_closures": [
+              [
+                -0.03746764376140929,
+                -0.07156021890711443
+              ],
+              [
+                0.002897951310581892,
+                -0.11664232796314551
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.0378053182369589,
+                -0.07103995222848182
+              ],
+              [
+                0.0029445474762305724,
+                -0.11667441633349926
+              ]
+            ],
+            "gain_invariance_max_error": 1.4821483875836085e-17
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            1.4735877401073203e-07,
+            3.199963552946639e-07
+          ]
+        },
+        {
+          "uv_Glambda": [
+            [
+              -12.124355652982143,
+              6.999999999999999
+            ],
+            [
+              -14.600179268982142,
+              1.5395031039999987
+            ],
+            [
+              -6.498848324982142,
+              2.994821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.013061641975832719,
+            0.004154164254349438,
+            0.057370477753673474
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.02961701113275691,
+            "certificate_margin": -0.02961701113275691,
+            "target_closures": [
+              [
+                -0.07121774892073271,
+                -0.023824177850423983
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.0710652394191027,
+                -0.023243737132368224
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.0050830812838107186,
+            "certificate_margin": -0.0050830812838107186,
+            "target_closures": [
+              [
+                -0.04867634189963767,
+                -0.0025394723377819466
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.048685775542915116,
+                -0.002465602599597167
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.02961701113275691,
+            "certificate_margin": -0.02961701113275691,
+            "target_closures": [
+              [
+                -0.07121774892073271,
+                -0.023824177850423983
+              ],
+              [
+                -0.04867634189963767,
+                -0.0025394723377819466
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.07100789278169753,
+                -0.023209501057086662
+              ],
+              [
+                -0.04871968191906518,
+                -0.002539021740508563
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            1.1392121519186801e-07,
+            1.814622905470909e-07
+          ]
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "compact_cap": 0.1,
+      "flux_fraction": 0.08210179475243698,
+      "ground_minimax_bounds": [
+        7.981913122363869e-05,
+        7.98931132905828e-05
+      ],
+      "ground_tolerance": 0.005,
+      "ground_fit_compact_flux": 0.09126250525423232,
+      "single_errors": [
+        0.0
+      ],
+      "ground_fit_visibility_differences": [
+        0.0015204416612028572
+      ],
+      "calibrated_pairs": [],
+      "sites": [
+        {
+          "uv_Glambda": [
+            [
+              -12.99038105676658,
+              7.499999999999999
+            ],
+            [
+              -15.46620467276658,
+              2.0395031039999987
+            ],
+            [
+              -7.36487372876658,
+              3.494821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.015032206033065803,
+            0.0075793715580189215,
+            0.05965016773450215
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.007173381714980702,
+            "certificate_margin": -0.007173381714980702,
+            "target_closures": [
+              [
+                -0.07858719702697323,
+                -0.06649597682335423
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.07870005851004695,
+                -0.06645928601476758
+              ]
+            ],
+            "gain_invariance_max_error": 1.3877787807814457e-17
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.0023531526351998643,
+            "certificate_margin": -0.0023531526351998643,
+            "target_closures": [
+              [
+                -0.06607666417983032,
+                -0.06405428925348658
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.06611756351614696,
+                -0.06401261247314459
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.007173381714980702,
+            "certificate_margin": -0.007173381714980702,
+            "target_closures": [
+              [
+                -0.07858719702697323,
+                -0.06649597682335423
+              ],
+              [
+                -0.06607666417983032,
+                -0.06405428925348658
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.07876221025395709,
+                -0.06652025743648564
+              ],
+              [
+                -0.06610660046423694,
+                -0.06400943372914321
+              ]
+            ],
+            "gain_invariance_max_error": 1.3877787807814457e-17
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            9.774093362066844e-08,
+            1.8966693041100298e-07
+          ]
+        },
+        {
+          "uv_Glambda": [
+            [
+              -12.124355652982143,
+              6.999999999999999
+            ],
+            [
+              -14.600179268982142,
+              1.5395031039999987
+            ],
+            [
+              -6.498848324982142,
+              2.994821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.023156514074394095,
+            0.0118650719116169,
+            0.09087331090198829
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.00836426026093546,
+            "certificate_margin": -0.00836426026093546,
+            "target_closures": [
+              [
+                -0.10077046133130049,
+                -0.026098480443381117
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.10085808390322448,
+                -0.02601144482081684
+              ]
+            ],
+            "gain_invariance_max_error": 1.4304896245381992e-17
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.002788305843521101,
+            "certificate_margin": -0.002788305843521101,
+            "target_closures": [
+              [
+                -0.09401124422469953,
+                0.010219109790781594
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.09401244203082255,
+                0.010278554643963132
+              ]
+            ],
+            "gain_invariance_max_error": 8.673617379884035e-18
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.00836426026093546,
+            "certificate_margin": -0.00836426026093546,
+            "target_closures": [
+              [
+                -0.10077046133130049,
+                -0.026098480443381117
+              ],
+              [
+                -0.09401124422469953,
+                0.010219109790781594
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.1008597704484043,
+                -0.026012162499019206
+              ],
+              [
+                -0.09399939357421223,
+                0.01027618614254149
+              ]
+            ],
+            "gain_invariance_max_error": 1.4304896245381992e-17
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            3.54018166642617e-08,
+            1.3885981768661402e-07
+          ]
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "compact_cap": 0.1,
+      "flux_fraction": 0.06101037910279226,
+      "ground_minimax_bounds": [
+        0.0001951869151758224,
+        0.0001952847301287114
+      ],
+      "ground_tolerance": 0.005,
+      "ground_fit_compact_flux": 0.06189335241225783,
+      "single_errors": [
+        0.0
+      ],
+      "ground_fit_visibility_differences": [
+        0.0015719838075916176
+      ],
+      "calibrated_pairs": [],
+      "sites": [
+        {
+          "uv_Glambda": [
+            [
+              -12.99038105676658,
+              7.499999999999999
+            ],
+            [
+              -15.46620467276658,
+              2.0395031039999987
+            ],
+            [
+              -7.36487372876658,
+              3.494821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.0076255367428132185,
+            0.005397355084828627,
+            0.031138936292545424
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.013078923360807621,
+            "certificate_margin": -0.013078923360807621,
+            "target_closures": [
+              [
+                -0.03746764376140929,
+                -0.07156021890711443
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.03780909647298104,
+                -0.07096799239950255
+              ]
+            ],
+            "gain_invariance_max_error": 6.938893903907228e-18
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.004995540733912142,
+            "certificate_margin": -0.004995540733912142,
+            "target_closures": [
+              [
+                0.002897951310581892,
+                -0.11664232796314551
+              ]
+            ],
+            "example_null_closures": [
+              [
+                0.0028701195131149077,
+                -0.11663880664297371
+              ]
+            ],
+            "gain_invariance_max_error": 1.4821483875836085e-17
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.013078923360807621,
+            "certificate_margin": -0.013078923360807621,
+            "target_closures": [
+              [
+                -0.03746764376140929,
+                -0.07156021890711443
+              ],
+              [
+                0.002897951310581892,
+                -0.11664232796314551
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.0378053182369589,
+                -0.07103995222848182
+              ],
+              [
+                0.0029445474762305724,
+                -0.11667441633349926
+              ]
+            ],
+            "gain_invariance_max_error": 1.4821483875836085e-17
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            1.4735877401073203e-07,
+            3.199963552946639e-07
+          ]
+        },
+        {
+          "uv_Glambda": [
+            [
+              -12.124355652982143,
+              6.999999999999999
+            ],
+            [
+              -14.600179268982142,
+              1.5395031039999987
+            ],
+            [
+              -6.498848324982142,
+              2.994821375999999
+            ]
+          ],
+          "target_visibility_moduli": [
+            0.013061641975832719,
+            0.004154164254349438,
+            0.057370477753673474
+          ],
+          "SA_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.014021435378588682,
+            "certificate_margin": -0.014021435378588682,
+            "target_closures": [
+              [
+                -0.07121774892073271,
+                -0.023824177850423983
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.0710652394191027,
+                -0.023243737132368224
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "SB_SC": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.002406458079972744,
+            "certificate_margin": -0.002406458079972744,
+            "target_closures": [
+              [
+                -0.04867634189963767,
+                -0.0025394723377819466
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.048685775542915116,
+                -0.002465602599597167
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "joint": {
+            "linear_mismatch_lower": 0.0,
+            "ground_ratio_error_upper": 0.014021435378588682,
+            "certificate_margin": -0.014021435378588682,
+            "target_closures": [
+              [
+                -0.07121774892073271,
+                -0.023824177850423983
+              ],
+              [
+                -0.04867634189963767,
+                -0.0025394723377819466
+              ]
+            ],
+            "example_null_closures": [
+              [
+                -0.07100789278169753,
+                -0.023209501057086662
+              ],
+              [
+                -0.04871968191906518,
+                -0.002539021740508563
+              ]
+            ],
+            "gain_invariance_max_error": 0.0
+          },
+          "six_calibrated_gap": 0.0,
+          "six_sample_witness_closure_miss": [
+            1.1392121519186801e-07,
+            1.814622905470909e-07
+          ]
+        }
+      ]
+    }
+  ]
+}
