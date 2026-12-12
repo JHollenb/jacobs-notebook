@@ -1,0 +1,180 @@
+{
+ "clock_data": [
+  {
+   "p": 41,
+   "h": 20,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    7,
+    35
+   ],
+   "root_orders": [
+    40,
+    40
+   ],
+   "order_of_6": 40,
+   "hidden_qubit_planes_e_k1": 80
+  },
+  {
+   "p": 61,
+   "h": 30,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    18,
+    44
+   ],
+   "root_orders": [
+    60,
+    60
+   ],
+   "order_of_6": 60,
+   "hidden_qubit_planes_e_k1": 120
+  },
+  {
+   "p": 109,
+   "h": 54,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    11,
+    99
+   ],
+   "root_orders": [
+    108,
+    108
+   ],
+   "order_of_6": 108,
+   "hidden_qubit_planes_e_k1": 216
+  },
+  {
+   "p": 3889,
+   "h": 1944,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    1451,
+    2439
+   ],
+   "root_orders": [
+    3888,
+    3888
+   ],
+   "order_of_6": 648,
+   "hidden_qubit_planes_e_k1": 7776
+  },
+  {
+   "p": 10369,
+   "h": 5184,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    993,
+    9377
+   ],
+   "root_orders": [
+    10368,
+    10368
+   ],
+   "order_of_6": 1728,
+   "hidden_qubit_planes_e_k1": 20736
+  },
+  {
+   "p": 139969,
+   "h": 69984,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    18688,
+    121282
+   ],
+   "root_orders": [
+    139968,
+    139968
+   ],
+   "order_of_6": 5832,
+   "hidden_qubit_planes_e_k1": 279936
+  },
+  {
+   "p": 839809,
+   "h": 419904,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    365267,
+    474543
+   ],
+   "root_orders": [
+    839808,
+    839808
+   ],
+   "order_of_6": 419904,
+   "hidden_qubit_planes_e_k1": 1679616
+  },
+  {
+   "p": 1179649,
+   "h": 589824,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    210861,
+    968789
+   ],
+   "root_orders": [
+    1179648,
+    1179648
+   ],
+   "order_of_6": 196608,
+   "hidden_qubit_planes_e_k1": 2359296
+  },
+  {
+   "p": 5038849,
+   "h": 2519424,
+   "k": 1,
+   "sign": true,
+   "golden_roots": [
+    2019323,
+    3019527
+   ],
+   "root_orders": [
+    5038848,
+    5038848
+   ],
+   "order_of_6": 93312,
+   "hidden_qubit_planes_e_k1": 10077696
+  }
+ ],
+ "trace_C55_mod_109sq": 7088,
+ "leading_trace_digit_C54": 82,
+ "members_below_1e15": [
+  109,
+  3889,
+  10369,
+  139969,
+  839809,
+  1179649,
+  5038849,
+  57395629,
+  10871635969,
+  77309411329,
+  880602513409,
+  2783138807809,
+  44530220924929,
+  578415690713089
+ ],
+ "exact_fold_B3_eq_2pm1": {
+  "count": 22,
+  "first": [
+   109,
+   5038849,
+   57395629,
+   578415690713089
+  ]
+ },
+ "minus2_cube_count": 103,
+ "checks": {
+  "passed": 55,
+  "total": 55
+ }
+}
