@@ -177,9 +177,9 @@ The fixed-gain theorem concerns a prescribed lapse and a joint quantum scatterin
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
-- <a id="notebook-source-1"></a>Source 1 · `research/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md`
-- <a id="notebook-source-2"></a>Source 2 · `research/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md#1-from-a-tidal-clock-to-chronological-evolution`
-- <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/code/geometry-109/maxwell_clock_backreaction.py`
-- <a id="notebook-source-4"></a>Source 4 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/maxwell-clock-backreaction.json`
+- <a id="notebook-source-1"></a>Source 1 · [A Chronological Maxwell Gradiometer and Its Vacuum Clock](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md)
+- <a id="notebook-source-2"></a>Source 2 · [A Chronological Maxwell Gradiometer and Its Vacuum Clock · 1. From a tidal clock to chronological evolution](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md#1-from-a-tidal-clock-to-chronological-evolution)
+- <a id="notebook-source-3"></a>Source 3 · [Archive record for maxwell_clock_backreaction.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-29)
+- <a id="notebook-source-4"></a>Source 4 · [Archive record for maxwell-clock-backreaction.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-45)

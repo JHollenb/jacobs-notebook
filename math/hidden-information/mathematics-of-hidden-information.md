@@ -884,13 +884,13 @@ Correspondence*. Journal of High Energy Physics 2015(6), 149, 2015.
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
-- <a id="notebook-source-1"></a>Source 1 · `research/papers/finite-region-quantum-observables/README.md`
-- <a id="notebook-source-2"></a>Source 2 · `research/papers/mathematics-of-hidden-information/benchmark-results.md`
-- <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/benchmark-spec.md`
+- <a id="notebook-source-1"></a>Source 1 · [Finite-Region Quantum Observables](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/finite-region-quantum-observables/README.md)
+- <a id="notebook-source-2"></a>Source 2 · [Hidden-Information Benchmark: First Controlled C--F Run](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/benchmark-results.md)
+- <a id="notebook-source-3"></a>Source 3 · [Hidden-Information Benchmark: Corrected Organisms C--F](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/benchmark-spec.md)
 - <a id="notebook-source-4"></a>Source 4 · Observer experiment protocol in the research archive. `saturn-lab/experiments/observer-visibility/STRONG-PROTOCOL.md`
 - <a id="notebook-source-5"></a>Source 5 · Observer experiment findings in the research archive. `saturn-lab/experiments/observer-visibility/STRONG-FINDINGS.md`
 - <a id="notebook-source-6"></a>Source 6 · Archived rows for the sealed observer run. `saturn-lab/results/observer-visibility/job-05be42f17fef/published-rows.jsonl`
-- <a id="notebook-source-7"></a>Source 7 · `research/papers/finite-region-quantum-observables/low-dimensional-gravity-receivers.md#bilinear-error-budget-for-the-physical-test`
-- <a id="notebook-source-8"></a>Source 8 · `research/papers/finite-region-quantum-observables/low-dimensional-gravity-receivers.md#three-mode-vacuum-enclosure`
+- <a id="notebook-source-7"></a>Source 7 · [Continuum Receivers, Regulator Defects, and Capacity Bounds in Low-Dimensional Gravity · Bilinear error budget for the physical test](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/finite-region-quantum-observables/low-dimensional-gravity-receivers.md#bilinear-error-budget-for-the-physical-test)
+- <a id="notebook-source-8"></a>Source 8 · [Continuum Receivers, Regulator Defects, and Capacity Bounds in Low-Dimensional Gravity · Three-mode vacuum enclosure](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/finite-region-quantum-observables/low-dimensional-gravity-receivers.md#three-mode-vacuum-enclosure)

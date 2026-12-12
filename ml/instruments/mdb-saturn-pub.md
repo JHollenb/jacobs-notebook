@@ -348,7 +348,7 @@ port-level engine (mdb 0.2.0 was released on 2026-11-14,
 between saturn-pub and saturn-lab. None was run on mdb 0.3. Each is cited with its own headline
 numbers (MEASURED in the cited paper's folder; checked here only against those papers' text).
 
-**Time-Formed Circuits** (`research/papers/time-formed-circuits/paper.md`). Uses capture, fork,
+**Time-Formed Circuits** ([Time-Formed Circuits: Formation, Commitment, and Causal Use](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/time-formed-circuits/paper.md)). Uses capture, fork,
 a late key/value band cut, and a band transplant into an unseeded recipient, judged by the
 native consumer, across decoder families and a FLUX.2 diffusion transformer. Blocking the
 late recipient-formed K/V band removes **73–92%** of an early seed's effect in Qwen2.5-1.5B,
@@ -359,7 +359,7 @@ gain). A matched transcoder-feature interchange moves the identity answer at mos
 the way versus **0.94** for a native K/V cut.
 
 **Single-Site Tests Miss Distributed Stores**
-(`research/papers/pointwise-instruments-miss-distributed-circuits/paper.md`). In FLUX.2 Klein
+([Single-Site Tests Miss Distributed Stores](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/pointwise-instruments-miss-distributed-circuits/paper.md)). In FLUX.2 Klein
 4B, ablating any one of four route components at any one denoising step leaves at least **22%**
 of an identity transition intact, while ablating all four at every step leaves **0.13%** and
 inserting them carries **91%**. In language models, single-layer K/V replacement removes at most
@@ -370,7 +370,7 @@ standard readouts against the model's own output gave the wrong verdict in **4 o
 cases (on cases chosen because failures were expected).
 
 **Score Multi-Turn Interventions Against the Pass-Indexed Native**
-(`research/papers/pass-indexed-baseline/paper.md`). Uses native continuation from the same
+([Score Multi-Turn Interventions Against the Pass-Indexed Native, Not a Fixed Parent](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/pass-indexed-baseline/paper.md)). Uses native continuation from the same
 earlier turns as the correct baseline for a mid-context intervention. On Qwen2.5-1.5B (base),
 the later-turn native answer log-probability moves a median of **2.54 nats** versus the
 single-turn parent; scoring a late K/V install against the single-turn parent rather than the
@@ -380,7 +380,7 @@ regime and **attenuates to zero** in the chat-template regime (0.002 nats, 0/12)
 the base experiment's own control predicts.
 
 **One Grokked Circuit Is Not a Certificate**
-(`research/papers/instrument-audit-interpbench/paper.md`). Scores three in-house instruments
+([One Grokked Circuit Is Not a Certificate: Auditing Three Interpretability Instruments Against 86 Known Circuits](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/instrument-audit-interpbench/paper.md)). Scores three in-house instruments
 plus standard baselines against the ground-truth circuits of all **86** InterpBench models (84
 Tracr-compiled aggregated, two IOI reported separately), with the benchmark's own data generators,
 seven preregistered predictions and a hash-frozen scorer. Measured no-embedding node-level mean
@@ -391,7 +391,7 @@ division; direct-logit write-site 0.462 baseline-relative and 0.809 as a raw RMS
 unchanged between the synthetic and real generators (Spearman 0.98).
 
 **circuit-tracer native-edge arbitration** (`saturn-lab/experiments/circuit_tracer/summary.json`,
-identical to `research/papers/pointwise-instruments-miss-distributed-circuits/experiments/2026-10-05-attribution-graphs/flagship-summary.json`;
+identical to [flagship-summary.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/pointwise-instruments-miss-distributed-circuits/experiments/2026-10-05-attribution-graphs/flagship-summary.json);
 interop module `saturn_pub.interop.circuit_tracer`, guide `saturn-pub/docs/circuit-tracer.md`).
 Takes an attribution graph's edges and lets the unchanged native Gemma-2-2B consumer arbitrate
 each, through saturn-pub's decoder adapter and the `saturn_pub.trial` seam. Over a
@@ -520,7 +520,7 @@ debugger.
   saturn-pub's architecture guide states the same boundary (`saturn-pub/docs/architecture.md`,
   "Memory hierarchy").
 - **A sibling harness once emitted confident invalid results, and verification caught it.** The
-  defect is on record (MEASURED, `research/papers/time-circuit-scaffold/paper.md`, Limitations, and
+  defect is on record (MEASURED, [Dynamic Circuits Loop Through a Stable Time Scaffold](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/time-circuit-scaffold/paper.md), Limitations, and
   `saturn/experiments/2026-10-01-qwen-routing-mediation/FINDINGS.md`): an earlier
   feedback-and-selector instrument installed a custom attention function without its matching
   causal mask, so a multi-token query chunk could attend to future tokens, and the result passed
@@ -667,9 +667,9 @@ numerical lanes cannot be exchanged without conversion. These qualify `mdb-lanes
 - Task vectors — 2310.15916; Function vectors — 2310.15213.
 - Prompt-to-Prompt — 2208.01626.
 - DifFRACT — 2606.15796.
-- First users: `research/papers/time-formed-circuits/paper.md`;
-  `research/papers/pointwise-instruments-miss-distributed-circuits/paper.md`;
-  `research/papers/pass-indexed-baseline/paper.md`;
-  `research/papers/instrument-audit-interpbench/paper.md`;
+- First users: [Time-Formed Circuits: Formation, Commitment, and Causal Use](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/time-formed-circuits/paper.md);
+  [Single-Site Tests Miss Distributed Stores](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/pointwise-instruments-miss-distributed-circuits/paper.md);
+  [Score Multi-Turn Interventions Against the Pass-Indexed Native, Not a Fixed Parent](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/pass-indexed-baseline/paper.md);
+  [One Grokked Circuit Is Not a Certificate: Auditing Three Interpretability Instruments Against 86 Known Circuits](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/instrument-audit-interpbench/paper.md);
   circuit-tracer arbitration `saturn-lab/experiments/circuit_tracer/summary.json` and
   `saturn-pub/docs/circuit-tracer.md`.

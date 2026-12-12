@@ -400,16 +400,16 @@ The operator, its fluctuations, and its controlled read have a continuum ultravi
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
-- <a id="notebook-source-1"></a>Source 1 · `research/papers/mathematics-of-hidden-information/quantum-information-and-geometry.md#the-golden-ratio-transform-in-a-quantum-readout`
-- <a id="notebook-source-2"></a>Source 2 · `research/papers/mathematics-of-hidden-information/ln109-and-logarithmic-geometry.md`
-- <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/code/standing_wave_volume_gradiometer.py`
-- <a id="notebook-source-4"></a>Source 4 · `research/papers/mathematics-of-hidden-information/electrovac-detector-and-finite-source-variance.md#a-free-fall-gradiometer-on-an-exact-einsteinmaxwell-solution`
-- <a id="notebook-source-5"></a>Source 5 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/standing-wave-volume-gradiometer.json`
-- <a id="notebook-source-6"></a>Source 6 · `research/papers/mathematics-of-hidden-information/code/geometry-109/continuum_golden.py`
-- <a id="notebook-source-7"></a>Source 7 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/continuum-golden.json`
-- <a id="notebook-source-8"></a>Source 8 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/continuum-golden-fractional.json`
-- <a id="notebook-source-9"></a>Source 9 · `research/papers/mathematics-of-hidden-information/code/geometry-109/quantum_maxwell_focus.py`
-- <a id="notebook-source-10"></a>Source 10 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/quantum-maxwell-focus.json`
-- <a id="notebook-source-11"></a>Source 11 · `research/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md`
+- <a id="notebook-source-1"></a>Source 1 · [Hidden Information in Quantum Transmission and Geometry · The golden-ratio transform in a quantum readout](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/quantum-information-and-geometry.md#the-golden-ratio-transform-in-a-quantum-readout)
+- <a id="notebook-source-2"></a>Source 2 · [ln 109 and Logarithmic Geometry](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/ln109-and-logarithmic-geometry.md)
+- <a id="notebook-source-3"></a>Source 3 · [Archive record for standing_wave_volume_gradiometer.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-84)
+- <a id="notebook-source-4"></a>Source 4 · [Einstein–Maxwell detector calibration and finite-source quantum stress · A free-fall gradiometer on an exact Einstein–Maxwell solution](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/electrovac-detector-and-finite-source-variance.md#a-free-fall-gradiometer-on-an-exact-einsteinmaxwell-solution)
+- <a id="notebook-source-5"></a>Source 5 · [Archive record for standing-wave-volume-gradiometer.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-48)
+- <a id="notebook-source-6"></a>Source 6 · [Archive record for continuum_golden.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-24)
+- <a id="notebook-source-7"></a>Source 7 · [Archive record for continuum-golden.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-41)
+- <a id="notebook-source-8"></a>Source 8 · [Archive record for continuum-golden-fractional.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-40)
+- <a id="notebook-source-9"></a>Source 9 · [Archive record for quantum_maxwell_focus.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-34)
+- <a id="notebook-source-10"></a>Source 10 · [Archive record for quantum-maxwell-focus.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-47)
+- <a id="notebook-source-11"></a>Source 11 · [A Chronological Maxwell Gradiometer and Its Vacuum Clock](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md)

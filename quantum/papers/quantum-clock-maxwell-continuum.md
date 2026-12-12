@@ -289,10 +289,10 @@ The radiative follow-up quantizes the propagating linearized metric and identifi
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
-- <a id="notebook-source-1"></a>Source 1 · `research/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md#3-the-vacuum-logarithm-and-its-subtraction`
-- <a id="notebook-source-2"></a>Source 2 · `research/papers/mathematics-of-hidden-information/code/geometry-109/quantum_clock_continuum.py`
-- <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/code/geometry-109/quantum_clock_geometry.py`
-- <a id="notebook-source-4"></a>Source 4 · `research/papers/mathematics-of-hidden-information/code/geometry-109/canonical_clock_predictions.py`
-- <a id="notebook-source-5"></a>Source 5 · `research/papers/mathematics-of-hidden-information/clock-radiative-gravitons.md`
+- <a id="notebook-source-1"></a>Source 1 · [A Chronological Maxwell Gradiometer and Its Vacuum Clock · 3. The vacuum logarithm and its subtraction](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/chronological-maxwell-gradiometer.md#3-the-vacuum-logarithm-and-its-subtraction)
+- <a id="notebook-source-2"></a>Source 2 · [Archive record for quantum_clock_continuum.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-32)
+- <a id="notebook-source-3"></a>Source 3 · [Archive record for quantum_clock_geometry.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-33)
+- <a id="notebook-source-4"></a>Source 4 · [Archive record for canonical_clock_predictions.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-23)
+- <a id="notebook-source-5"></a>Source 5 · [Radiative Gravitons in the Calibrated Quantum Clock](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/clock-radiative-gravitons.md)

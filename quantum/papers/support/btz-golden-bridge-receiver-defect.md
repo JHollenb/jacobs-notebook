@@ -234,26 +234,26 @@ The independent $2048$-step replay matches the original receipt and Bell overlap
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
 - <a id="notebook-source-1"></a>Source 1 · `prime-spf-exploration/2027-03-18/btz-finite-energy-receipt/affine_detector.py`
-- <a id="notebook-source-2"></a>Source 2 · `research/papers/mathematics-of-hidden-information/code/btz_golden_receiver_defect.py`
-- <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/btz-golden-receiver-defect-2026-12-04.json`
-- <a id="notebook-source-4"></a>Source 4 · `research/papers/mathematics-of-hidden-information/jt-signed-continuum-action.md#reduce-the-odd-sign-to-one-incident-adjoint`
-- <a id="notebook-source-5"></a>Source 5 · `research/papers/mathematics-of-hidden-information/rst-strong-limit-retarded-locality.md`
-- <a id="notebook-source-6"></a>Source 6 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-stability-1090.json`
-- <a id="notebook-source-7"></a>Source 7 · `research/papers/mathematics-of-hidden-information/code/btz_port30_stability.py`
-- <a id="notebook-source-8"></a>Source 8 · `research/papers/mathematics-of-hidden-information/code/btz_row_defect_certificate.py`
-- <a id="notebook-source-9"></a>Source 9 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/r6-ax.json`
-- <a id="notebook-source-10"></a>Source 10 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-far-tail-109.json`
-- <a id="notebook-source-11"></a>Source 11 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-far-tail-218.json`
-- <a id="notebook-source-12"></a>Source 12 · `research/papers/mathematics-of-hidden-information/code/btz_port30_far_tail.py`
-- <a id="notebook-source-13"></a>Source 13 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-far-tail-218-halo.json`
-- <a id="notebook-source-14"></a>Source 14 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-collector-from-32000.json`
-- <a id="notebook-source-15"></a>Source 15 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-far-tail-218-midpoint.json`
-- <a id="notebook-source-16"></a>Source 16 · `research/papers/mathematics-of-hidden-information/code/btz_port30_continuous_defect.py`
-- <a id="notebook-source-17"></a>Source 17 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-arithmetic.json`
-- <a id="notebook-source-18"></a>Source 18 · `research/papers/mathematics-of-hidden-information/code/btz_port30_arithmetic_check.py`
-- <a id="notebook-source-19"></a>Source 19 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-continuous.json`
-- <a id="notebook-source-20"></a>Source 20 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/port30-finite-witness.json`
-- <a id="notebook-source-21"></a>Source 21 · `research/papers/mathematics-of-hidden-information/code/btz_port30_witness_budget.py`
+- <a id="notebook-source-2"></a>Source 2 · [Archive record for btz_golden_receiver_defect.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-10)
+- <a id="notebook-source-3"></a>Source 3 · [Archive record for btz-golden-receiver-defect-2026-12-04.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-35)
+- <a id="notebook-source-4"></a>Source 4 · [Signed opening residual for the physical JT receiver · Reduce the odd sign to one incident adjoint](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/jt-signed-continuum-action.md#reduce-the-odd-sign-to-one-incident-adjoint)
+- <a id="notebook-source-5"></a>Source 5 · [Strong-limit locality for a retarded RST boundary Hamiltonian](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/rst-strong-limit-retarded-locality.md)
+- <a id="notebook-source-6"></a>Source 6 · [Archive record for port30-stability-1090.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-74)
+- <a id="notebook-source-7"></a>Source 7 · [Archive record for btz_port30_stability.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-18)
+- <a id="notebook-source-8"></a>Source 8 · [Archive record for btz_row_defect_certificate.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-21)
+- <a id="notebook-source-9"></a>Source 9 · [Archive record for r6-ax.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-76)
+- <a id="notebook-source-10"></a>Source 10 · [Archive record for port30-far-tail-109.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-69)
+- <a id="notebook-source-11"></a>Source 11 · [Archive record for port30-far-tail-218.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-72)
+- <a id="notebook-source-12"></a>Source 12 · [Archive record for btz_port30_far_tail.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-17)
+- <a id="notebook-source-13"></a>Source 13 · [Archive record for port30-far-tail-218-halo.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-70)
+- <a id="notebook-source-14"></a>Source 14 · [Archive record for port30-collector-from-32000.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-67)
+- <a id="notebook-source-15"></a>Source 15 · [Archive record for port30-far-tail-218-midpoint.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-71)
+- <a id="notebook-source-16"></a>Source 16 · [Archive record for btz_port30_continuous_defect.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-16)
+- <a id="notebook-source-17"></a>Source 17 · [Archive record for port30-arithmetic.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-66)
+- <a id="notebook-source-18"></a>Source 18 · [Archive record for btz_port30_arithmetic_check.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-15)
+- <a id="notebook-source-19"></a>Source 19 · [Archive record for port30-continuous.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-68)
+- <a id="notebook-source-20"></a>Source 20 · [Archive record for port30-finite-witness.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-73)
+- <a id="notebook-source-21"></a>Source 21 · [Archive record for btz_port30_witness_budget.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-19)

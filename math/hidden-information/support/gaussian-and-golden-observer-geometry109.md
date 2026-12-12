@@ -719,25 +719,25 @@ The abstract observer theorem already applies to these continuous examples. The 
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
-- <a id="notebook-source-1"></a>Source 1 · `research/papers/finite-region-quantum-observables/clock-numerical-appendix.md`
-- <a id="notebook-source-2"></a>Source 2 · `research/papers/finite-region-quantum-observables/README.md`
-- <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/109-dimensions-and-quadratic-recovery.md`
-- <a id="notebook-source-4"></a>Source 4 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/light-shells.json`
-- <a id="notebook-source-5"></a>Source 5 · `research/papers/mathematics-of-hidden-information/109-light-shells-and-dark-reads.md`
+- <a id="notebook-source-1"></a>Source 1 · [Clock numerical appendix](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/finite-region-quantum-observables/clock-numerical-appendix.md)
+- <a id="notebook-source-2"></a>Source 2 · [Finite-Region Quantum Observables](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/finite-region-quantum-observables/README.md)
+- <a id="notebook-source-3"></a>Source 3 · [109 Dimensions and Quadratic Recovery](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/109-dimensions-and-quadratic-recovery.md)
+- <a id="notebook-source-4"></a>Source 4 · [Archive record for light-shells.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-43)
+- <a id="notebook-source-5"></a>Source 5 · [109 Light Shells and Dark Reads](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/109-light-shells-and-dark-reads.md)
 - <a id="notebook-source-6"></a>Source 6 · `obsidian/timestamps/2026/11/27/214244-what-zero-means-in-the-109-tower.md`
-- <a id="notebook-source-7"></a>Source 7 · `research/papers/mathematics-of-hidden-information/golden-clock-fidelity-and-sl2-generation.md`
-- <a id="notebook-source-8"></a>Source 8 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/negative-geometry.json`
-- <a id="notebook-source-9"></a>Source 9 · `research/papers/mathematics-of-hidden-information/109-negative-symmetries-and-quantum-predictions.md`
-- <a id="notebook-source-10"></a>Source 10 · `research/papers/mathematics-of-hidden-information/code/geometry-109/golden_return_clock.py`
-- <a id="notebook-source-11"></a>Source 11 · `research/papers/mathematics-of-hidden-information/jt-causal-receiver-convergence.md#resolve-the-first-support-pair-in-base-109`
-- <a id="notebook-source-12"></a>Source 12 · `research/papers/mathematics-of-hidden-information/einstein-tree-and-two-cap-matching.md#the-quadratic-radius-fold-and-the-chebyshev-critical-point`
-- <a id="notebook-source-13"></a>Source 13 · `research/papers/mathematics-of-hidden-information/einstein-tree-and-two-cap-matching.md`
-- <a id="notebook-source-14"></a>Source 14 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/dimensions-and-quadratic-fold.json`
-- <a id="notebook-source-15"></a>Source 15 · `research/papers/mathematics-of-hidden-information/code/geometry-109/receipts/logarithmic-geometry.json`
-- <a id="notebook-source-16"></a>Source 16 · `research/papers/mathematics-of-hidden-information/code/geometry-109/README.md`
-- <a id="notebook-source-17"></a>Source 17 · `research/papers/mathematics-of-hidden-information/code/geometry-109/negative_geometry.py`
-- <a id="notebook-source-18"></a>Source 18 · `research/papers/mathematics-of-hidden-information/code/geometry-109/light_shells.py`
-- <a id="notebook-source-19"></a>Source 19 · `research/papers/mathematics-of-hidden-information/code/geometry-109/golden_bridge_solver.py`
-- <a id="notebook-source-20"></a>Source 20 · `research/papers/mathematics-of-hidden-information/code/golden_observer_transfer_check.py`
+- <a id="notebook-source-7"></a>Source 7 · [Golden-clock fidelity and SL_2 generation at 109](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/golden-clock-fidelity-and-sl2-generation.md)
+- <a id="notebook-source-8"></a>Source 8 · [Archive record for negative-geometry.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-46)
+- <a id="notebook-source-9"></a>Source 9 · [Negative Symmetries and Quantum Predictions at 109](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/109-negative-symmetries-and-quantum-predictions.md)
+- <a id="notebook-source-10"></a>Source 10 · [Archive record for golden_return_clock.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-27)
+- <a id="notebook-source-11"></a>Source 11 · [Causality and Entanglement in the Complete JT Receiver · Resolve the first support pair in base 109](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/jt-causal-receiver-convergence.md#resolve-the-first-support-pair-in-base-109)
+- <a id="notebook-source-12"></a>Source 12 · [Einstein tree amplitude and nonlinear two-cap matching · The quadratic radius fold and the Chebyshev critical point](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/einstein-tree-and-two-cap-matching.md#the-quadratic-radius-fold-and-the-chebyshev-critical-point)
+- <a id="notebook-source-13"></a>Source 13 · [Einstein tree amplitude and nonlinear two-cap matching](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/einstein-tree-and-two-cap-matching.md)
+- <a id="notebook-source-14"></a>Source 14 · [Archive record for dimensions-and-quadratic-fold.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-42)
+- <a id="notebook-source-15"></a>Source 15 · [Archive record for logarithmic-geometry.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-44)
+- <a id="notebook-source-16"></a>Source 16 · [Reproducing 109 and the Geometry of Hidden Information](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/code/geometry-109/README.md)
+- <a id="notebook-source-17"></a>Source 17 · [Archive record for negative_geometry.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-30)
+- <a id="notebook-source-18"></a>Source 18 · [Archive record for light_shells.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-28)
+- <a id="notebook-source-19"></a>Source 19 · [Archive record for golden_bridge_solver.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-26)
+- <a id="notebook-source-20"></a>Source 20 · [Archive record for golden_observer_transfer_check.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-50)

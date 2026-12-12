@@ -68,7 +68,7 @@ $$
 H_{\mathbf1}(z)=\frac{1+z^{30}}{(1-z^{12})(1-z^{20})}.
 $$
 
-In particular $a_0=1$, $a_2=\cdots=a_{11}=0$, and $a_{12}=1$. For the cyclic control $a_2=1$ because the weight-zero line of $V_2$ is fixed. Thus the first positive curl eigenvalue is $12/R$ with multiplicity 11 on the Poincaré sphere and $2/R$ with multiplicity one on the cyclic quotient. The shared $-2/R$ eigenspace has dimension three on both. [Icosahedral invariant ring](https://math.ucr.edu/home/baez/icosahedron.pdf) · [Golden quaternion construction](golden-reductions-of-the-binary-icosahedral-group-generate-sl2.md#setup-and-notation)
+In particular $a_0=1$, $a_2=\cdots=a_{11}=0$, and $a_{12}=1$. For the cyclic control $a_2=1$ because the weight-zero line of $V_2$ is fixed. Thus the first positive curl eigenvalue is $12/R$ with multiplicity 11 on the Poincaré sphere and $2/R$ with multiplicity one on the cyclic quotient. The shared $-2/R$ eigenspace has dimension three on both. [Icosahedral invariant ring](https://math.ucr.edu/home/baez/icosahedron.pdf) · [Golden quaternion construction](golden-reductions-of-the-binary-icosahedral-group-generate-sl2.md#setup-and-notation) · [Icosahedral quotient and the two golden branches](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/hidden-information-109/icosahedral-and-poincare.md#how-the-two-branches-change-the-quantum-map)
 
 ### Spectral asymmetry and the two golden representations
 

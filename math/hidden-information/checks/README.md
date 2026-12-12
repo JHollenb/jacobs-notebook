@@ -8,4 +8,4 @@ python3 chebyshev_mirror_check.py
 python3 signed_exponent_check.py
 ```
 
-The full monograph suite lives in the original research checkout at `research/papers/hidden-information-109/code/`.
+The [archive catalog](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-3) records the original location of the full monograph suite.

@@ -620,41 +620,41 @@ The interval replay gives **$w>0.36687$** for the original compact receiver with
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
-- <a id="notebook-source-1"></a>Source 1 · `research/papers/mathematics-of-hidden-information/btz-autonomous-clock-and-local-receiver.md`
+- <a id="notebook-source-1"></a>Source 1 · [The BTZ receiver's clock and its local stress](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/btz-autonomous-clock-and-local-receiver.md)
 - <a id="notebook-source-2"></a>Source 2 · `prime-spf-exploration/2027-03-18/btz-finite-energy-receipt/btz_outgoing_field_recovery.py`
-- <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/code/results/btz-outgoing-field-recovery.json`
-- <a id="notebook-source-4"></a>Source 4 · `research/papers/mathematics-of-hidden-information/btz-loaded-material-and-joint-receipt-replay.md`
-- <a id="notebook-source-5"></a>Source 5 · `research/papers/mathematics-of-hidden-information/jt-signed-continuum-action.md#signed-residual-transfer`
-- <a id="notebook-source-6"></a>Source 6 · `research/papers/mathematics-of-hidden-information/code/btz_limiting_choi_budget.py`
+- <a id="notebook-source-3"></a>Source 3 · [Archive record for btz-outgoing-field-recovery.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-78)
+- <a id="notebook-source-4"></a>Source 4 · [Loaded material calibration and the joint BTZ focusing and receipt read](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/btz-loaded-material-and-joint-receipt-replay.md)
+- <a id="notebook-source-5"></a>Source 5 · [Signed opening residual for the physical JT receiver · Signed residual transfer](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/jt-signed-continuum-action.md#signed-residual-transfer)
+- <a id="notebook-source-6"></a>Source 6 · [Archive record for btz_limiting_choi_budget.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-11)
 - <a id="notebook-source-7"></a>Source 7 · `obsidian/artifacts/btz-limiting-choi-budget-2026-11-30.json`
-- <a id="notebook-source-8"></a>Source 8 · `research/papers/mathematics-of-hidden-information/btz-two-sided-portal-geometry-and-receipt.md#recover-the-joint-channel-for-a-common-clock-order`
-- <a id="notebook-source-9"></a>Source 9 · `research/papers/mathematics-of-hidden-information/code/btz_bell_rate_radius.py`
+- <a id="notebook-source-8"></a>Source 8 · [The two-sided BTZ portal as a joint geometry and receipt experiment · Recover the joint channel for a common clock order](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/btz-two-sided-portal-geometry-and-receipt.md#recover-the-joint-channel-for-a-common-clock-order)
+- <a id="notebook-source-9"></a>Source 9 · [Archive record for btz_bell_rate_radius.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-6)
 - <a id="notebook-source-10"></a>Source 10 · `obsidian/artifacts/btz-bell-rate-radius-2026-11-30.json`
-- <a id="notebook-source-11"></a>Source 11 · `research/papers/mathematics-of-hidden-information/code/golden_observer_transfer_check.py`
+- <a id="notebook-source-11"></a>Source 11 · [Archive record for golden_observer_transfer_check.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-50)
 - <a id="notebook-source-12"></a>Source 12 · `obsidian/artifacts/golden-observer-transfers-2026-12-01.json`
-- <a id="notebook-source-13"></a>Source 13 · `research/papers/mathematics-of-hidden-information/code/btz_optical_mesh_bound.py`
-- <a id="notebook-source-14"></a>Source 14 · `research/papers/mathematics-of-hidden-information/code/results/btz-quantum-absorbing-ring.json`
-- <a id="notebook-source-15"></a>Source 15 · `research/papers/mathematics-of-hidden-information/code/results/btz-optical-mesh-bound.json`
-- <a id="notebook-source-16"></a>Source 16 · `research/papers/mathematics-of-hidden-information/code/results/btz-frozen-rate-refinement.json`
-- <a id="notebook-source-17"></a>Source 17 · `research/papers/mathematics-of-hidden-information/code/btz_frozen_rate_refinement.py`
-- <a id="notebook-source-18"></a>Source 18 · `research/papers/mathematics-of-hidden-information/rst-modular-mirror-recovery.md#what-the-finite-mirror-bank-can-recover`
-- <a id="notebook-source-19"></a>Source 19 · `research/papers/mathematics-of-hidden-information/code/results/btz-affine-oscillator-design/job-5def8201dd70/report.json`
-- <a id="notebook-source-20"></a>Source 20 · `research/papers/mathematics-of-hidden-information/code/btz_row_defect_certificate.py`
-- <a id="notebook-source-21"></a>Source 21 · `research/papers/mathematics-of-hidden-information/code/results/btz-row-defect-certificate`
-- <a id="notebook-source-22"></a>Source 22 · `research/papers/mathematics-of-hidden-information/code/results/btz-row-defect-certificate/golden-prereg-btz.md`
-- <a id="notebook-source-23"></a>Source 23 · `research/papers/mathematics-of-hidden-information/code/results/btz-row-defect-certificate/knot2048.json`
-- <a id="notebook-source-24"></a>Source 24 · `research/papers/mathematics-of-hidden-information/code/results/btz-row-defect-certificate/cert2048.json`
-- <a id="notebook-source-25"></a>Source 25 · `research/papers/mathematics-of-hidden-information/code/btz_bracket_tail_certificate.py`
-- <a id="notebook-source-26"></a>Source 26 · `research/papers/mathematics-of-hidden-information/code/results/btz-row-defect-certificate/bracket-tail.json`
-- <a id="notebook-source-27"></a>Source 27 · `research/papers/mathematics-of-hidden-information/code/btz_mellin_tail_bound.py`
-- <a id="notebook-source-28"></a>Source 28 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail`
-- <a id="notebook-source-29"></a>Source 29 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/positivity_witness.py`
-- <a id="notebook-source-30"></a>Source 30 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/frozen_generator_check.py`
-- <a id="notebook-source-31"></a>Source 31 · `research/papers/mathematics-of-hidden-information/code/results/btz-mellin-tail/merge_round3.py`
-- <a id="notebook-source-32"></a>Source 32 · `research/papers/mathematics-of-hidden-information/code/btz_row_defect_certificate_hist.py`
-- <a id="notebook-source-33"></a>Source 33 · `research/papers/mathematics-of-hidden-information/code/btz_e0_contour.py`
-- <a id="notebook-source-34"></a>Source 34 · `research/papers/mathematics-of-hidden-information/code/btz_ax_rigorous.py`
-- <a id="notebook-source-35"></a>Source 35 · `research/papers/mathematics-of-hidden-information/code/btz_memory_kernel.py`
-- <a id="notebook-source-36"></a>Source 36 · `research/papers/mathematics-of-hidden-information/code/btz_rail_coherence_check.py`
+- <a id="notebook-source-13"></a>Source 13 · [Archive record for btz_optical_mesh_bound.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-14)
+- <a id="notebook-source-14"></a>Source 14 · [Archive record for btz-quantum-absorbing-ring.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-79)
+- <a id="notebook-source-15"></a>Source 15 · [Archive record for btz-optical-mesh-bound.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-77)
+- <a id="notebook-source-16"></a>Source 16 · [Archive record for btz-frozen-rate-refinement.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-62)
+- <a id="notebook-source-17"></a>Source 17 · [Archive record for btz_frozen_rate_refinement.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-9)
+- <a id="notebook-source-18"></a>Source 18 · [Gaussian Partner Modes and Mirror Recovery at the RST Cut · What the finite mirror bank can recover](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/rst-modular-mirror-recovery.md#what-the-finite-mirror-bank-can-recover)
+- <a id="notebook-source-19"></a>Source 19 · [Archive record for report.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-61)
+- <a id="notebook-source-20"></a>Source 20 · [Archive record for btz_row_defect_certificate.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-21)
+- <a id="notebook-source-21"></a>Source 21 · [Archive record for btz-row-defect-certificate](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-80)
+- <a id="notebook-source-22"></a>Source 22 · [Pre-registered predictions: BTZ row-defect certificate](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/mathematics-of-hidden-information/code/results/btz-row-defect-certificate/golden-prereg-btz.md)
+- <a id="notebook-source-23"></a>Source 23 · [Archive record for knot2048.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-83)
+- <a id="notebook-source-24"></a>Source 24 · [Archive record for cert2048.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-82)
+- <a id="notebook-source-25"></a>Source 25 · [Archive record for btz_bracket_tail_certificate.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-7)
+- <a id="notebook-source-26"></a>Source 26 · [Archive record for bracket-tail.json](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-81)
+- <a id="notebook-source-27"></a>Source 27 · [Archive record for btz_mellin_tail_bound.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-12)
+- <a id="notebook-source-28"></a>Source 28 · [Archive record for btz-mellin-tail](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-63)
+- <a id="notebook-source-29"></a>Source 29 · [Archive record for positivity_witness.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-75)
+- <a id="notebook-source-30"></a>Source 30 · [Archive record for frozen_generator_check.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-64)
+- <a id="notebook-source-31"></a>Source 31 · [Archive record for merge_round3.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-65)
+- <a id="notebook-source-32"></a>Source 32 · [Archive record for btz_row_defect_certificate_hist.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-22)
+- <a id="notebook-source-33"></a>Source 33 · [Archive record for btz_e0_contour.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-8)
+- <a id="notebook-source-34"></a>Source 34 · [Archive record for btz_ax_rigorous.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-5)
+- <a id="notebook-source-35"></a>Source 35 · [Archive record for btz_memory_kernel.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-13)
+- <a id="notebook-source-36"></a>Source 36 · [Archive record for btz_rail_coherence_check.py](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-20)

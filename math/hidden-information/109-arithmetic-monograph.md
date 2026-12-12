@@ -1659,7 +1659,7 @@ predicted orbit rule, not a proof dependency.
 
 ### 7.3 Reproduction
 
-From the original research checkout, enter `research/papers/hidden-information-109`
+From the original research checkout, enter [Archive record for hidden-information-109](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md#archive-2)
 relative to the workspace root. For the scripts included with this notebook,
 see [Arithmetic checks](checks/README.md).
 
@@ -3662,6 +3662,6 @@ fields. *Journal of Pure and Applied Algebra* 215(4):485--495, 2011.
 
 ## Source references
 
-These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+The research links open public papers or catalog entries for archived code and numerical results. Other paths record the original workspace locations.
 
 - <a id="notebook-source-1"></a>Source 1 · `obsidian/blog/2026-12-12-055419-when-a-signed-exponent-exists.md`

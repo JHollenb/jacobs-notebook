@@ -226,7 +226,7 @@ All runs: Qwen2.5, greedy, one seed, stock attention with native causal masks, o
 
 **Single-item VM trace (Figure 2).** Qwen2.5-1.5B bf16, item 6×7−5 (scratchpad "= 42", answer 37), `job-e034c77db8d6`; per-layer necessity peak at layer 20 (0.274), band 20-22, state-only donor swap flips the answer with the visible text fixed, no-op canary 0.0. Source: `saturn/experiments/2026-10-02-vm-trace-visualizer/`.
 
-**Supporting prior experiments.** Token-visible battery (Section 3, Appendix E): `saturn/experiments/2026-08-21-ird-fruit-battery/README.md`. Prior ablation-repair precedent (E10): `research/papers/time-formed-circuits/paper.md`; `saturn/experiments/2026-10-01-e10-completed-answer-rerun/FINDINGS.md`. Self-generated-state corroboration: `saturn/experiments/2026-10-01-qwen-alias-binding-feedback/FINDINGS.md`.
+**Supporting prior experiments.** Token-visible battery (Section 3, Appendix E): `saturn/experiments/2026-08-21-ird-fruit-battery/README.md`. Prior ablation-repair precedent (E10): [Time-Formed Circuits: Formation, Commitment, and Causal Use](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/time-formed-circuits/paper.md); `saturn/experiments/2026-10-01-e10-completed-answer-rerun/FINDINGS.md`. Self-generated-state corroboration: `saturn/experiments/2026-10-01-qwen-alias-binding-feedback/FINDINGS.md`.
 
 ## Appendix B. Methods details
 

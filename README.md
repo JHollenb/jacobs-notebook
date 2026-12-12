@@ -1,6 +1,6 @@
 # Jacob's notebook
 
-Mathematical and physics write-ups. The notebook includes standalone proofs, experiments, and full research drafts. Research drafts preserve their stated scope and can point to supporting work in the research archive.
+Mathematical and physics write-ups. The notebook includes standalone proofs, experiments, and full research drafts. Research drafts preserve their stated scope. [Public research notes and archive catalog](https://github.com/JHollenb/research/blob/830bb86f85198ba4dbaa2208689af06efa8cb6a3/papers/notebook-references.md)
 
 ## Sections
 
