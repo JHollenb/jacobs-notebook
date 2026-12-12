@@ -7,24 +7,26 @@
   <title>Atomic orbitals and closed light</title>
   <link rel="stylesheet" href="src/style.css">
   <script type="module" src="src/viewer.mjs"></script>
+  <script type="module" src="src/preprint-viewer.mjs"></script>
 </head>
 <body>
   <main>
     <nav class="model-nav" aria-label="Models">
       <span aria-current="page">Atomic orbitals and closed light</span>
-      <a href="preprint.html">Preprint reconstruction</a>
+      <a id="preprint-only" href="preprint.html">Preprint view only</a>
     </nav>
     <header>
       <h1>Atomic orbitals and closed light</h1>
-      <p>Explore all 118 elements and compare what density and energy flux reveal about their underlying fields.</p>
+      <p>Compare electron density, the preprint’s Number field, and Maxwell flow for the same element.</p>
     </header>
-    <div class="views">
+    <div class="shared-controls">
+      <label>Element <select id="element"></select></label>
+      <a href="#address-heading">Zeta–Maxwell address</a>
+    </div>
+    <div class="views comparison-views">
       <section aria-labelledby="atom-heading">
         <h2 id="atom-heading">Electron density</h2>
         <div class="controls atomic-controls">
-          <label>Element
-            <select id="element"></select>
-          </label>
           <label>Model
             <select id="basis">
               <option value="ion">One-electron Coulomb</option>
@@ -48,8 +50,12 @@
         <p id="atom-read" class="readout" aria-live="polite"></p>
         <p id="configuration" class="readout" aria-live="polite"></p>
       </section>
+      <section id="preprint-field" aria-labelledby="field-heading"></section>
+    </div>
+    <div class="views flow-views">
+      <section id="preprint-address" aria-labelledby="address-heading"></section>
       <section aria-labelledby="cell-heading">
-        <h2 id="cell-heading">Maxwell flow on the Poincaré sphere</h2>
+        <h2 id="cell-heading" tabindex="-1">Maxwell flow on the Poincaré sphere</h2>
         <div class="controls">
           <label><span>Polarization phase <output id="phase-value">0°</output></span>
             <input id="phase" type="range" min="0" max="360" step="any" value="0">
@@ -76,6 +82,7 @@
       <p>The atomic scale bar uses the Bohr radius a₀. The chart of the Poincaré sphere uses a prescribed round metric. The Fock count applies to the one-electron momentum-space harmonics.</p>
       <p><a href="https://zenodo.org/records/24616012">Closed Maxwell model</a> · <a href="https://doi.org/10.1007/BF01336904">Fock’s hydrogen construction</a> · <a href="https://doi.org/10.1103/PhysRev.36.57">Slater screening</a></p>
     </details>
+    <details id="preprint-scope" class="preprint-scope"></details>
     <noscript>This viewer requires JavaScript to draw the atom and spherical quotient.</noscript>
   </main>
 </body>

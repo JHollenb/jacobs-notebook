@@ -79,9 +79,16 @@ details p { max-width: 55rem; margin-top: .6rem; }
 
 .model-nav { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin-bottom: 1rem; font-size: .875rem; }
 .model-nav [aria-current] { font-weight: 650; }
+.shared-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem 1.2rem; margin: 0 0 1.1rem; }
+.shared-controls label { display: grid; gap: .3rem; width: min(100%, 19rem); color: var(--secondary); font-size: .88rem; }
+.flow-views { margin-top: 1rem; }
+.comparison-views .controls { min-height: 7rem; }
+.comparison-views #portrait { aspect-ratio: 1.27; }
+.flow-views .controls { min-height: 0; }
+#cell-heading { scroll-margin-top: 1rem; }
 .preprint-views { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1rem; }
 .preprint-views > section { min-width: 0; padding: clamp(.85rem, 2vw, 1.3rem); border: 1px solid var(--border); border-radius: .85rem; background: var(--panel); }
-.portrait-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); min-height: 0; }
+.portrait-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 0; }
 .address-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 0; }
 #portrait { aspect-ratio: 1.53; }
 .address-data { margin: 1.3rem 0; }
@@ -96,5 +103,5 @@ details p { max-width: 55rem; margin-top: .6rem; }
   .views { grid-template-columns: minmax(0, 1fr); }
   .controls { min-height: 0; padding-bottom: .5rem; }
   .preprint-views { grid-template-columns: minmax(0, 1fr); }
-  .portrait-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .comparison-views .controls { min-height: 0; }
 }
