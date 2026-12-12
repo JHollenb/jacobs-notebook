@@ -1,12 +1,12 @@
 import { connectRotation, polygon, scene, segment } from './scene.mjs';
 import { buildAtom, fockMultiplicity, ionOrbitals, neutralOrbitals } from './atom.mjs';
 import { elements } from './elements.mjs';
+import { element, parameters } from './element-select.mjs';
 import {
   add, cellRadius, chart, dot, faces, flow, k, multiply, normals, seeds, times, unit,
 } from './poincare.mjs';
 
 const find = name => document.getElementById(name);
-const element = find('element');
 const basis = find('basis');
 const orbital = find('orbital');
 const average = find('average');
@@ -195,10 +195,6 @@ function refreshAtom() {
   scheduleDraw();
 }
 
-const parameters = new URLSearchParams(window.location.search);
-element.replaceChildren(...elements.map(({ z, name, symbol }) => new Option(z + ' · ' + symbol + ' · ' + name, z)));
-const linkedElement = Number(parameters.get('element'));
-if (Number.isInteger(linkedElement) && linkedElement >= 1 && linkedElement <= elements.length) element.value = linkedElement;
 updateOrbitalOptions();
 refreshAtom();
 for (const control of [element, basis]) {

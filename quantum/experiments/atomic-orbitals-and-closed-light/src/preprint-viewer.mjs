@@ -1,14 +1,20 @@
 import { elements } from './elements.mjs';
+import { element } from './element-select.mjs';
 import { maxwellAddress, numberField, sampledSupremum, thermalProjection, zeroHeights } from './preprint-model.mjs';
+import { mountPreprintPanels } from './preprint-panels.mjs';
 import { connectRotation, polygon, scene, segment } from './scene.mjs';
 
+mountPreprintPanels();
 const find = id => document.getElementById(id);
-const element = find('element');
 const height = find('height');
 const color = find('color');
 const zero = find('zero');
 const sign = find('sign');
 const portrait = find('portrait');
+const inspect = find('inspect');
+const maxwellPhase = find('phase');
+const standaloneLink = find('preprint-only');
+const combinedLink = find('combined-view');
 const camera = { yaw: 31, pitch: 46 };
 const gridSteps = 104;
 const wavelengthStops = [
@@ -16,7 +22,6 @@ const wavelengthStops = [
   [570, 213, 203, 54], [635, 238, 111, 46], [700, 217, 63, 62],
 ];
 
-element.replaceChildren(...elements.map(({ z, symbol, name }) => new Option(z + ' · ' + symbol + ' · ' + name, z)));
 zero.replaceChildren(...zeroHeights.map((gamma, index) => new Option(
   'γ' + (index + 1) + ' ≈ ' + gamma.toFixed(4), index + 1)));
 
@@ -74,13 +79,15 @@ function sample() {
 function updateAddress() {
   const number = Number(element.value);
   const address = maxwellAddress(number, Number(zero.value), Number(sign.value));
-  find('phase').textContent = address.phase.toFixed(6) + ' rad';
+  find('address-phase').textContent = address.phase.toFixed(6) + ' rad';
   find('energy').textContent = address.energyMeV.toFixed(6) + ' MeV';
   find('amplitude').textContent = address.electricField.toExponential(4) + ' V/m';
   find('radius').textContent = (address.radius * 1e15).toFixed(8) + ' fm';
-  find('inspect').href = 'index.html?' + new URLSearchParams({
+  inspect.href = 'index.html?' + new URLSearchParams({
     element: number, phase: address.phaseDegrees,
   }) + '#cell-heading';
+  if (standaloneLink) standaloneLink.href = 'preprint.html?element=' + number;
+  if (combinedLink) combinedLink.href = 'index.html?element=' + number;
 }
 
 function draw() {
@@ -146,6 +153,18 @@ function scheduleDraw() {
 element.addEventListener('change', sample);
 zero.addEventListener('change', updateAddress);
 sign.addEventListener('change', updateAddress);
+if (maxwellPhase) {
+  inspect.textContent = 'Apply phase to Maxwell flow';
+  inspect.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    maxwellPhase.value = new URL(inspect.href).searchParams.get('phase');
+    maxwellPhase.dispatchEvent(new Event('input'));
+    const heading = find('cell-heading');
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ block: 'start' });
+  });
+}
 height.addEventListener('change', scheduleDraw);
 color.addEventListener('change', () => {
   find('thermal-key').hidden = color.value !== 'thermal';
