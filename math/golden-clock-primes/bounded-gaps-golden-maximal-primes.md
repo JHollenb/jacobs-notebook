@@ -133,7 +133,7 @@ which is Pollack's (3.14) with \(q\) replaced by \(\ell\). From here his main-te
 
 **Consecutive version (Pollack, Theorem 4.1).** Add to \(\nu\) the conditions \(\nu\equiv-h\pmod{p^{(h)}}\) for distinct primes \(p^{(h)}\in[D_0/2,D_0)\), one for each \(h\in[h_1,h_k]\setminus\mathcal H\) of the parity of \(\mathcal H\). This is consistent with Lemma 3.8. We need \(\nu+h_i\not\equiv0,\varepsilon_\tau\), that is \(h_i-h\not\equiv0\) and \(h_i-h\not\equiv\varepsilon_\tau\pmod{p^{(h)}}\), and both hold because \(0<|h_i-h|<p^{(h)}\), \(|h_i-h-\varepsilon_\tau|<p^{(h)}\), and \(h_i-h\) is even while \(\varepsilon_\tau\) is odd. Every \(n+h\) with \(h\notin\mathcal H\) is then composite. With \(X\) the number of prime forms and \(Y\) the number of prime forms that are not maximal, \(\Pr(X\ge m)\ge(\mathbb E X-(m-1))/k\gg1\) and \(\Pr(Y>0)\le\mathbb E Y=o(1)\). So some \(n\) has at least \(m\) primes in \([n+h_1,n+h_k]\), all of them golden-maximal. ∎
 
-**Which GRH.** Ranges 1 and 2 use GRH for \(\zeta_L\) with \(L=\mathbb Q(\zeta_{f\ell},\varphi^{1/\ell})\) and \(L=M_\ell=\mathbb Q(\zeta_\ell,\varphi^{1/\ell})\). Nothing else is conditional. Bombieri–Vinogradov is unconditional.
+**Which GRH.** Ranges 1 and 2 use GRH for \(\zeta_L\) with \(L=\mathbb Q(\zeta_{f\ell},\varphi^{1/\ell})\) and \(L=M_\ell=\mathbb Q(\zeta_\ell,\varphi^{1/\ell})\). Nothing else is conditional. Bombieri–Vinogradov is unconditional. The verification of Alpöge's November release covers Dirichlet $L$-functions. T1 retains the stated Dedekind-zeta hypotheses. [Scope of the formal verification](https://math.mit.edu/~drew/grh/) · [Finite zeta estimates in the Riemann mirror note](../riemann-mirror.md)
 
 ## 6. The twin shape (T2): what the method gives, and why not more
 
@@ -258,14 +258,14 @@ Data: `/Users/jakeholl/domains/prime-spf-exploration/2026-12-01/prime-atlas/prim
 
 ## References
 
-- P. Pollack, *Bounded gaps between primes with a given primitive root*, Algebra & Number Theory 8 (2014); arXiv:1404.4007. Used: Thm 2.3, Lemma 2.4, Prop. 3.1, Lemma 3.3, Prop. 3.4, Lemma 3.5, §3.3 (four ranges), Thm 4.1.
+- P. Pollack, *Bounded gaps between primes with a given primitive root*, Algebra & Number Theory 8 (2014), 1769–1786. The proof of T1 uses Theorem 2.3, Lemma 2.4, Proposition 3.1, Lemma 3.3, Proposition 3.4, Lemma 3.5, §3.3, and Theorem 4.1. [arXiv:1404.4007v3](https://arxiv.org/abs/1404.4007v3)
 - R. C. Baker, P. Pollack, *Bounded gaps between primes with a given primitive root, II*, arXiv:1407.7186 (read for context: sets of bases and elliptic analogues; not used).
 - J. Maynard, *Small gaps between primes*, Ann. of Math. 181 (2015); arXiv:1311.4600. Prop. 4.1 via Pollack.
 - D. H. J. Polymath, *Variants of the Selberg sieve, and bounded intervals containing many primes*, Res. Math. Sci. 1 (2014); arXiv:1407.4897. Lemma 3.4, Thms 3.8, 3.9(vii),(ix),(xi), 3.12, 3.13(i), Thm 3.3 (\(H(50)=246\), \(H(54)=270\)), §8 (parity).
 - J. Thorner, *Bounded gaps between primes in Chebotarev sets*, Res. Math. Sci. 1 (2014); arXiv:1401.6677. Thm 1.1.
 - W. D. Banks, T. Freiberg, J. Maynard, *On limit points of the sequence of normalized prime gaps*, Proc. LMS (2016); arXiv:1404.5094. Thm 4.3.
-- W. D. Banks, T. Freiberg, C. L. Turnage-Butterbaugh, *Consecutive primes in tuples*, arXiv:1311.7003. Cor. 3.
-- C. F. Lau, *Residue class patterns of consecutive primes*, arXiv:2409.12819. Introduction and the modified Maynard–Tao proposition of §5. Proves that some non-constant patterns occur; a prescribed one is beyond existing methods.
+- W. D. Banks, T. Freiberg, C. L. Turnage-Butterbaugh, *Consecutive primes in tuples*, Acta Arithmetica 167 (2015), 261–266, Corollary 3. [arXiv:1311.7003v3](https://arxiv.org/abs/1311.7003v3)
+- C. F. Lau, *Residue class patterns of consecutive primes*, Theorem 1.5 and §5. Finds residue patterns among subsequences of the supplied residue sequence. [arXiv:2409.12819v2](https://arxiv.org/abs/2409.12819v2)
 - AIM workshop "Bounded gaps between primes" (Nov 2014), open-problem list (Pollack, Maynard, Freiberg); read via a Wayback snapshot of 2024-11-22.
 - P. Moree, *Artin's primitive root conjecture – a survey*, arXiv:math/0412262. Sections "Variants for quadratic fields" and item 24 (Fibonacci primitive roots; Lenstra 1977 Thm 8.1; Sander 1990).
 - C. Hooley, *On Artin's conjecture*, J. reine angew. Math. 225 (1967) (via Pollack).

@@ -871,10 +871,10 @@ enrichment, probability law, or normed category. The sharp question is not
 whether a kernel is zero, but how recovery conditioning and noise amplification
 compose. This should be developed without replacing exact hidden objects by a
 single thresholded score. The companion [benchmark
-specification](benchmark-spec.md) gives one exact product law for independently
+specification](../mathematics-of-hidden-information.md#notebook-source-3) gives one exact product law for independently
 leaked additive shares, but not a general metric theory. Its first controlled
 implementation is now measured in the companion [benchmark
-report](benchmark-results.md): exact population blindness below interaction
+report](../mathematics-of-hidden-information.md#notebook-source-2): exact population blindness below interaction
 depth four, $0.999866$ cross-fitted CE-gain bits at depth four, and independent
 binary-leak bias following the predicted $2^{-k}$ curve through $k=8$. This is
 a successful bounded prediction, not yet a general noisy-observer theory. The
@@ -1075,7 +1075,7 @@ Non-Interference*](https://doi.org/10.1109/TIFS.2020.2971153). IEEE
 Transactions on Information Forensics and Security 15, 2542–2555, 2020.
 
 [16] J. Hollenbeck. [*Controlled Recovery and the Observer Rank
-Ladder*](../../../saturn-pub/packages/mdb-experiments/experiments/observer-visibility/STRONG-FINDINGS.md).
+Ladder*](../mathematics-of-hidden-information.md#notebook-source-5).
 Experiment report and sealed prediction ledger, 2026.
 
 [17] E. B. Davies and J. T. Lewis. [*An Operational Approach to Quantum

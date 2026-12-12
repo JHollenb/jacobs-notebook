@@ -157,7 +157,7 @@ It checks: the order law of Theorem 1 by brute force for $C$ at $p=3,5,7,11,13$ 
 
 ## References
 
-- [Ch26] A. Chandra, *Arithmetic landscape functions of a discrete cat map*, arXiv:2607.24857 (2026).
+- [Ch26] A. Chandra, *Arithmetic landscape functions of a discrete cat map*, 2026. [arXiv:2607.24857v2](https://arxiv.org/abs/2607.24857v2)
 - [DDMS99] J. D. Dixon, M. P. F. du Sautoy, A. Mann, D. Segal, *Analytic Pro-$p$ Groups*, 2nd ed., Cambridge University Press, 1999.
 - [DF92] F. J. Dyson, H. Falk, *Period of a discrete cat mapping*, Amer. Math. Monthly 99 (1992) 603–614.
 - [Do71] L. Dornhoff, *Group Representation Theory, Part A*, Marcel Dekker, 1971, Theorem 38.1.

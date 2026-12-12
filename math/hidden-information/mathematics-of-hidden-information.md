@@ -859,7 +859,7 @@ Non-Interference*](https://doi.org/10.1109/TIFS.2020.2971153). IEEE
 Transactions on Information Forensics and Security 15, 2542–2555, 2020.
 
 [16] J. Hollenbeck. [*Controlled Recovery and the Observer Rank
-Ladder*](../../../saturn-pub/packages/mdb-experiments/experiments/observer-visibility/STRONG-FINDINGS.md).
+Ladder*](#notebook-source-5).
 Experiment report and sealed prediction ledger, 2026.
 
 [17] E. B. Davies and J. T. Lewis. [*An Operational Approach to Quantum
@@ -889,8 +889,8 @@ These paths are relative to the research workspace used for this manuscript. The
 - <a id="notebook-source-1"></a>Source 1 · `research/papers/finite-region-quantum-observables/README.md`
 - <a id="notebook-source-2"></a>Source 2 · `research/papers/mathematics-of-hidden-information/benchmark-results.md`
 - <a id="notebook-source-3"></a>Source 3 · `research/papers/mathematics-of-hidden-information/benchmark-spec.md`
-- <a id="notebook-source-4"></a>Source 4 · `saturn-pub/packages/mdb-experiments/experiments/observer-visibility/STRONG-PROTOCOL.md`
-- <a id="notebook-source-5"></a>Source 5 · `saturn-pub/packages/mdb-experiments/experiments/observer-visibility/STRONG-FINDINGS.md`
-- <a id="notebook-source-6"></a>Source 6 · `saturn-pub/packages/mdb-experiments/results/observer-visibility/job-05be42f17fef/published-rows.jsonl`
+- <a id="notebook-source-4"></a>Source 4 · Observer experiment protocol in the research archive. `saturn-lab/experiments/observer-visibility/STRONG-PROTOCOL.md`
+- <a id="notebook-source-5"></a>Source 5 · Observer experiment findings in the research archive. `saturn-lab/experiments/observer-visibility/STRONG-FINDINGS.md`
+- <a id="notebook-source-6"></a>Source 6 · Archived rows for the sealed observer run. `saturn-lab/results/observer-visibility/job-05be42f17fef/published-rows.jsonl`
 - <a id="notebook-source-7"></a>Source 7 · `research/papers/finite-region-quantum-observables/low-dimensional-gravity-receivers.md#bilinear-error-budget-for-the-physical-test`
 - <a id="notebook-source-8"></a>Source 8 · `research/papers/finite-region-quantum-observables/low-dimensional-gravity-receivers.md#three-mode-vacuum-enclosure`

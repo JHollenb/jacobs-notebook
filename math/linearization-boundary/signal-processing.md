@@ -18,7 +18,7 @@ $$
 
 The state update is $(x,y)\mapsto(\gamma x-y,x)$, with determinant one and inverse $(x,y)\mapsto(y,\gamma y-x)$. It gives $W_t^2-W_{t-1}W_{t+1}=1$ exactly over the integers and modulo any modulus. Over a fixed modulus the steps introduce no rounding error when the arithmetic implements that ring. For a real Goertzel recurrence the coefficient is $2\cos\omega$. At $\gamma=109$ the causal real response instead grows because a pole lies outside the unit circle. The determinant identity does not bound fixed-point coefficient error, rounding, or overflow. [Goertzel's two-pole recurrence](https://doi.org/10.2307/2310304)
 
-On coefficients in the $W_t$ basis, multiplication by the *value* $\gamma$ adds the two neighboring coefficients before normalization. This is a centered two-tap FIR with interior response $z+z^{-1}$. The shift needs only $\gamma W_t=W_{t-1}+W_{t+1}$ and $W_{-1}=0$. The hidden-information companion *The Chebyshev-Mirror Basis and Its Residue Reads* gives the positional carry rule and its division-free residue read.
+On coefficients in the $W_t$ basis, multiplication by the *value* $\gamma$ adds the two neighboring coefficients before normalization. This is a centered two-tap FIR with interior response $z+z^{-1}$. The shift needs only $\gamma W_t=W_{t-1}+W_{t+1}$ and $W_{-1}=0$. The hidden-information companion gives the positional carry rule and its division-free residue read. [The Chebyshev-mirror basis](../hidden-information/chebyshev-mirror-basis.md)
 
 ## Time-varying coefficients and period reads
 

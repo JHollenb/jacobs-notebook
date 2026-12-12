@@ -188,8 +188,9 @@ contains no new 3-primary selector.
 The distinction between proof and computation is maintained throughout.
 Theorems are proved symbolically. Bounded enumerations test implementations,
 map nearby examples, and preserve negative instrument results. Section 7
-reports those panels and their exact scope. All programs are bundled in
-[`code/`](checks/README.md).
+reports those panels and their exact scope. The notebook contains the
+[arithmetic checks](checks/README.md), and the original research checkout
+contains the full verification suite.
 
 ### 1.1 Claim vocabulary
 
@@ -1658,7 +1659,9 @@ predicted orbit rule, not a proof dependency.
 
 ### 7.3 Reproduction
 
-From this paper directory:
+From the original research checkout, enter `research/papers/hidden-information-109`
+relative to the workspace root. For the scripts included with this notebook,
+see [Arithmetic checks](checks/README.md).
 
 ```bash
 cd code

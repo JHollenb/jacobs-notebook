@@ -13,7 +13,7 @@ Each document is standalone. It states the problem, the result and its scope, an
 
 ## Black holes and gravity
 
-- [Semiclassical information loss in the evaporating RST black hole](semiclassical-information-loss-in-evaporating-rst.md)
+- Replacement of the diary state on pre-endpoint outgoing currents under the specified RST assumptions. [Semiclassical information loss in the evaporating RST black hole](semiclassical-information-loss-in-evaporating-rst.md)
 - [Absolute after-pulse metric response in a BTZ annulus](absolute-after-pulse-metric-response-in-btz.md)
 - [An aligned-spin ringdown selection rule for the $J^4$ extension of Einstein gravity](aligned-spin-ringdown-selection-rule-for-the-j4-einstein-extension.md)
 - [Rich vacuum families for Problem 5 of Panagiotopoulos–Sparling–Christodoulou](rich-vacuum-families-for-psc-problem-5.md)
@@ -25,5 +25,5 @@ Each document is standalone. It states the problem, the result and its scope, an
 
 ## Gauge theory
 
-- [Strong-coupling transfer-matrix bounds for four-dimensional SU(2) lattice Yang–Mills: the range β < 2/9 and a strong directional isotropy bound](strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md)
-- [A spin-two edge in the stress tensor forces a mass gap](a-spin-two-edge-forces-a-mass-gap.md)
+- Transfer-matrix gap at fixed lattice coupling $\beta<2/9$, with a certified directional refinement of the single-link bound. [Strong-coupling bounds for four-dimensional SU(2) lattice Yang–Mills](strong-coupling-transfer-bound-for-4d-su2-lattice-yang-mills.md)
+- A conditional Hamiltonian gap from a positive spin-two spectral threshold and the stated stress-tensor Ward identity. [A spin-two edge in the stress tensor forces a mass gap](a-spin-two-edge-forces-a-mass-gap.md)

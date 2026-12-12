@@ -146,7 +146,7 @@ $(245/1188,8575/164736,49/13824)$, with residue $(57,55,72)$.
 Angular and spectral refinement of this conformal family recover its
 aggregate weight. Separating the three supermultiplet weights
 requires a supermultiplet-sensitive record. [Semishort transfer lemma
-and physical contour](abjm-semishort-spin4.md#semishort-spin-four-transfer-lemma)
+and physical contour](#abjm-spin-four-source)
 
 At the same conformal dimension, the semishort spin-two coupling
 also has a shared two-stress kernel. Its total-rank coefficient row is
@@ -155,7 +155,7 @@ bottom OPE weights. The other spin-two candidates and the semishort
 scalar give exact nulls. On a fixed determinant-one shear path the
 change of cubic mean from the source variables is separately
 determined by lower-point stress amplitudes. [Spin-two transfer and
-the normalized source-path calculation](abjm-matched-metric-path.md)
+the normalized source-path calculation](#abjm-matched-metric-source)
 
 **Spin-six input on the centered loaded rest cut.** At zero middle
 spatial momentum and real Euclidean delay, the dimension-eight
@@ -607,6 +607,9 @@ enter the physical interval in their respective units.
 ## Source references
 
 These paths are relative to the research workspace used for this manuscript. They identify the original working notes, scripts, and larger evidence archives.
+
+- <a id="abjm-spin-four-source"></a>Spin-four transfer lemma and physical contour. `research/papers/mathematics-of-hidden-information/abjm-semishort-spin4.md#semishort-spin-four-transfer-lemma`
+- <a id="abjm-matched-metric-source"></a>Spin-two transfer and source path. `research/papers/mathematics-of-hidden-information/abjm-matched-metric-path.md`
 
 - <a id="notebook-source-1"></a>Source 1 · `research/papers/mathematics-of-hidden-information/abjm-finite-rank-cubic-theorem.md`
 - <a id="notebook-source-2"></a>Source 2 · `research/papers/mathematics-of-hidden-information/abjm-radar-probe-dictionary.md`

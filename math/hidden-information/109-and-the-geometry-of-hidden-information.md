@@ -100,7 +100,7 @@ $$
 The symmetry is visible at the first digit. Since $33^2\equiv-1$, evaluating $i$ at $33$ sends $(J,\bar J)$ to $(6,0)$. At $-33$ the branches exchange. Lift the first embedding to $\mathbb Z_{109}$ and call the unit root $\alpha$. The first three residues are $6$, $1968$ and $869281$. We recovered them independently from the ratios of higher Hasse coefficients $B_e/B_{e-1}$, where
 
 $$
-B_e=[x^{109^e-1}](x^3-9x)^{(109^e-1)/2}=(-9)^k\binom{2k}{k},\qquad k=\frac{109^e-1}{4}.
+B_e=[x^{109^e-1}]\,(x^3-9x)^{(109^e-1)/2}=(-9)^k\binom{2k}{k},\qquad k=\frac{109^e-1}{4}.
 $$
 
 At one digit this reduces to the original $-\binom{54}{27}$. Since 6 is primitive and $\alpha^{108}\equiv1+56\cdot109\pmod{109^2}$, the order of $\alpha$ is $108\cdot109^{e-1}$ at depth $e$. The point count over the quadratic **field** is a different forecast. Frobenius gives $109^2+1-(6^2-2\cdot109)=12064$, confirmed by direct counting. [Hasse–Witt unit-root methods](https://arxiv.org/abs/1801.01189) · [Six-digit Frobenius replay](receipts/schwarzschild.json)
@@ -378,7 +378,7 @@ In the Schwarzschild single-photon calculation, the wave equation supplies the f
 
 ## 6. The same inverse tells a radio receiver when to sample
 
-A coherent radio receiver represents a tone by $A e^{2\pi i f t}$. Across a normalized interval with $p$ equally spaced readings, two integer frequencies $k$ and $k+p$ give the same samples. The frequencies $27$ and $136$ are the base-109 addresses $[27]$ and $[1,27]$. After demodulation, the instrument keeps their common low digit and adds their complex amplitudes. This is the ambiguity that the bandlimit rules out in Shannon's sampling theorem. [Shannon's sampling paper](https://www.math.unl.edu/~bdeng1/Teaching/math943/Topics/Genetics/Shannon1949.pdf)
+A coherent radio receiver represents a tone by $A e^{2\pi i f t}$. Across a normalized interval with $p$ equally spaced readings, two integer frequencies $k$ and $k+p$ give the same samples. The frequencies $27$ and $136$ are the base-109 addresses $[27]$ and $[1,27]$. After demodulation, the instrument keeps their common low digit and adds their complex amplitudes. This is the ambiguity that the bandlimit rules out in Shannon's sampling theorem. [Shannon's sampling paper](https://doi.org/10.1109/JRPROC.1949.232969)
 
 Geometric sampling gives the same collision in logarithmic scale. The comb $x_n=x_0\varphi^{2gn}$ merges Mellin angular frequencies differing by $\pi/(g\ln\varphi)$. A shift of the comb in $\log x$ changes the relative phase within that class, just as an offset frame does for the two radio tones. [Mellin alias and shifted-comb inverse](support/gaussian-and-golden-observer-geometry109.md#a1-logarithmic-sampling-and-mellin-inversion)
 

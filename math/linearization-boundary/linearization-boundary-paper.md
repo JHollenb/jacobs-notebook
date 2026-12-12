@@ -795,7 +795,7 @@ The [signal-processing checks](verification/signal_processing_check.py) and [pha
 - W. J. Bates, "A wavefront shearing interferometer", *Proc. Phys. Soc.* 59 (1947) 940–950.
 - F. Bonechi, S. De Bièvre, "Exponential mixing and $|\ln\hbar|$ time scales in quantized hyperbolic maps on the torus", *Comm. Math. Phys.* 211 (2000) 659–686, arXiv:chao-dyn/9910014.
 - A. Bouzouina, D. Robert, "Uniform semiclassical estimates for the propagation of quantum observables", *Duke Math. J.* 111 (2002) 223–252.
-- A. Chandra, "Arithmetic landscape functions of a discrete cat map", arXiv:2607.24857 (2026), Lemma 4.3 and Remark 4.7.
+- A. Chandra, "Arithmetic landscape functions of a discrete cat map", 2026, Lemma 4.3 and Remark 4.7. [arXiv:2607.24857v2](https://arxiv.org/abs/2607.24857v2)
 - G. Cliff, D. McNeilly, F. Szechtman, "Weil representations of symplectic groups over rings", *J. London Math. Soc.* (2) 62 (2000) 423–436.
 - S. A. Collins, "Lens-system diffraction integral written in terms of matrix optics", *J. Opt. Soc. Am.* 60 (1970) 1168–1177.
 - T. Decker, P. Høyer, G. Ivanyos, M. Santha, "Polynomial time quantum algorithms for certain bivariate hidden polynomial problems", *Quantum Inf. Comput.* 14 (2014) 790–806, arXiv:1305.1543.
