@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Atomic orbitals and closed light</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script type="module" src="src/viewer.mjs"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Atomic orbitals and closed light</h1>
+      <p>Explore all 118 elements and compare what density and energy flux reveal about their underlying fields.</p>
+    </header>
+    <div class="views">
+      <section aria-labelledby="atom-heading">
+        <h2 id="atom-heading">Electron density</h2>
+        <div class="controls atomic-controls">
+          <label>Element
+            <select id="element"></select>
+          </label>
+          <label>Model
+            <select id="basis">
+              <option value="ion">One-electron Coulomb</option>
+              <option value="neutral">Screened neutral atom</option>
+            </select>
+          </label>
+          <label><span id="orbital-label">Orbital</span>
+            <select id="orbital"></select>
+          </label>
+          <label class="check" id="average-control" hidden>
+            <input id="average" type="checkbox" checked> Average over directions
+          </label>
+        </div>
+        <canvas id="atom" role="img" aria-label="Rotatable electron density in three-dimensional position space"></canvas>
+        <label class="rotate">Rotate atom <input id="atom-angle" type="range" min="-180" max="180" value="22"></label>
+        <div class="legend">
+          <span><i class="dot density"></i><span id="density-label">Probability density</span></span>
+          <span id="core-legend" hidden><i class="dot core"></i>Lower principal shells</span>
+          <span id="current-legend"><i class="stroke electric"></i>Current direction</span>
+        </div>
+        <p id="atom-read" class="readout" aria-live="polite"></p>
+        <p id="configuration" class="readout" aria-live="polite"></p>
+      </section>
+      <section aria-labelledby="cell-heading">
+        <h2 id="cell-heading">Maxwell flow on the Poincaré sphere</h2>
+        <div class="controls">
+          <label><span>Polarization phase <output id="phase-value">0°</output></span>
+            <input id="phase" type="range" min="0" max="360" value="0">
+          </label>
+        </div>
+        <canvas id="cell" role="img" aria-label="Rotatable dodecahedral chart of closed Maxwell energy flow with local electric and magnetic arrows"></canvas>
+        <label class="rotate">Rotate cell <input id="cell-angle" type="range" min="-180" max="180" value="24"></label>
+        <div class="legend">
+          <span><i class="stroke density"></i>Energy flow</span>
+          <span><i class="stroke electric"></i>E</span>
+          <span><i class="stroke magnetic"></i>cB</span>
+          <span><i class="stroke seam"></i>One pair of faces</span>
+        </div>
+        <p class="readout">Opposite faces glue with a 36° twist. Energy flux and stress stay fixed as E and B rotate.</p>
+      </section>
+    </div>
+    <section class="fock" aria-labelledby="fock-heading">
+      <h2 id="fock-heading">What the quotient keeps</h2>
+      <p id="mode-read" class="readout" aria-live="polite"></p>
+    </section>
+    <details>
+      <summary>Models and units</summary>
+      <p>The one-electron model uses the nonrelativistic point-Coulomb equation. For Z &gt; 1 it describes an ion of charge +(Z − 1). Relativistic effects grow at high Z. The neutral view uses occupied subshells with Slater screening and a spherical average. A single subshell can display its representative m = 0 orbital. Configurations for Z ≥ 104 are modeled inputs.</p>
+      <p>The atomic scale bar uses the Bohr radius a₀. The chart of the Poincaré sphere uses a prescribed round metric. The Fock count applies to the one-electron momentum-space harmonics.</p>
+      <p><a href="https://zenodo.org/records/24616012">Closed Maxwell model</a> · <a href="https://doi.org/10.1007/BF01336904">Fock’s hydrogen construction</a> · <a href="https://doi.org/10.1103/PhysRev.36.57">Slater screening</a></p>
+    </details>
+    <noscript>This viewer requires JavaScript to draw the atom and spherical quotient.</noscript>
+  </main>
+</body>
+</html>

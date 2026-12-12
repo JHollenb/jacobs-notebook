@@ -18,6 +18,7 @@ Numerical and data experiments, one folder per experiment. Each folder has a sho
 - [Two layered media with identical diffraction and 100% versus 3.05% transmission](homometric-109-layer-stacks/README.md)
 - [A false P⁴ excess from known QED in a crossed-pulse estimator](crossed-pulse-p4-excess-search/README.md)
 - [A finite proper-volume gradiometer for an Einstein–Maxwell standing wave](einstein-maxwell-volume-gradiometer/README.md)
+- [Atomic orbitals and closed light](atomic-orbitals-and-closed-light/README.md) is a rotatable comparison of electron density across all 118 elements and Maxwell energy flow on the Poincaré sphere.
 
 ## Dark matter
 
