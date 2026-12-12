@@ -6,7 +6,7 @@ Standalone proofs and collected manuscripts in mathematics and mathematical phys
 
 - [Real quadratic fields $\mathbb Q(\sqrt p)$ whose tame kernel has order $p-1$](tame-kernels-of-order-p-minus-one.md)
 - [The prime 109 and a family of Pierpont primes with Fibonacci primitive roots](109-and-a-family-of-pierpont-primes.md)
-- The finite Stieltjes positivity bound and its limits under heat flow. [The folded Riemann function and finite positivity](riemann-mirror.md) · [Finite-height check](checks/riemann-mirror/check.py)
+- An integer doubling criterion for RH, finite Stieltjes bounds, and a uniform Weil window certificate including the prime 2. [The folded Riemann function and finite positivity](riemann-mirror.md) · [Integer and window interval checks](checks/riemann-mirror/prime-reads.py) · [Finite-height check](checks/riemann-mirror/check.py)
 - Unconditional same-type prime gaps and a stronger result for maximal clocks under GRH for the specified Kummer fields. [Bounded gaps between primes with a maximal golden clock](golden-clock-primes/bounded-gaps-golden-maximal-primes.md) · [Tuple certificates and archived measurements](golden-clock-primes/checks/README.md)
 
 ## Hidden information
@@ -18,7 +18,7 @@ Standalone proofs and collected manuscripts in mathematics and mathematical phys
 
 ## Algebraic geometry
 
-- [A fixed fiber at 109 and growing stable discriminants](genus-two-discriminants.md) · [Genus-two arithmetic check](checks/genus-two-discriminants/check.py)
+- A genus-two node records the intersection length at 109. The marked ring and its twisted tower determine two individual Smith depths. [A fixed fiber at 109 and growing stable discriminants](genus-two-discriminants.md) · [Genus-two arithmetic check](checks/genus-two-discriminants/check.py)
 
 ## Groups and the Weil representation
 

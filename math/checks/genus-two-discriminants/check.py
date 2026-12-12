@@ -4,7 +4,8 @@
 import json
 from fractions import Fraction
 
-from sympy import Poly, discriminant, expand, prod, sqrt, symbols
+from sympy import Matrix, Poly, ZZ, discriminant, expand, prod, sqrt, symbols
+from sympy.matrices.normalforms import smith_normal_form
 from sympy.ntheory.modular import crt
 
 
@@ -44,6 +45,8 @@ def check_depths_and_lifts():
         return golden(n) * cyclotomic(n) * ((n - 10)**2 - prime)
 
     first_inputs = {3: 10}
+    marked_sections = [(3, 10)]
+    marked_roots = []
     for polynomial, second_digit in ((golden, 83), (cyclotomic, 78)):
         root = 10 + second_digit * prime
         for precision in range(2, 8):
@@ -56,7 +59,13 @@ def check_depths_and_lifts():
             assert parameter(input_value) % prime**depth == 0
             assert parameter(input_value) % prime**(depth + 1) != 0
             first_inputs[depth] = input_value
+            marked_sections.append((depth, input_value))
             root = lift
+        marked_roots.append(root)
+
+    alpha, tau = marked_roots
+    assert pow(1 + alpha, 108, prime**2) == 1 + 55 * prime
+    check_marked_depths(prime, alpha, tau, marked_sections)
 
     for depth, input_value in first_inputs.items():
         modulus_at_prime = prime**(depth + 1)
@@ -73,11 +82,26 @@ def check_depths_and_lifts():
     return sorted(first_inputs)
 
 
+def check_marked_depths(prime, alpha, tau, sections):
+    for depth, n in sections:
+        center = n - 10
+        multiplication = Matrix([
+            [n - tau, 0, 0, 0],
+            [(tau - alpha) // prime, n - alpha, 0, 0],
+            [(tau - 10) // prime, 0, center, -1],
+            [-1, 0, -prime, center],
+        ])
+        smith = smith_normal_form(multiplication, domain=ZZ)
+        for value, exponent in zip(smith.diagonal(), (0, 0, 1, depth - 1)):
+            assert value % prime**exponent == 0 and value % prime**(exponent + 1) != 0
+
+
 if __name__ == "__main__":
     check_curve_polynomials()
     depths = check_depths_and_lifts()
     print(json.dumps({
         "mechanics_status": "pass",
         "checked_depths": depths,
+        "marked_smith_depths": [[depth - 1, 1] for depth in depths],
         "dyadic_thickness": "5/12",
     }, indent=2))

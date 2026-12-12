@@ -28,6 +28,66 @@ D(A)=\operatorname{disc}_x((x^2-A)r(x))
 =57600\,A(A-1)^2(A-4)^2(A-9)^2(A-36)^2 .
 $$
 
+## The marked quotient and its two Smith depths
+
+Let $\alpha,\tau\in\mathbb Z_p$ be the roots above $10$ of $f,G$,
+respectively, and let $\pi^2=p$. Use the completed marked ring
+
+$$
+B_0=\mathbb Z_p\times\mathbb Z_p[\pi]\times\mathbb Z_p,\qquad
+R_0=B_0\times_{\mathbb F_p^3}\mathbb F_p,\qquad T=(\alpha,10+\pi,\tau).
+$$
+
+For an integer $n\equiv10\bmod p$, set $z=n-T$ and $m=v_p(P(n))$. Then
+
+$$
+R_0/zR_0\cong
+(\mathbb Z/p^{m-1}\mathbb Z)[\epsilon]/(p\epsilon,\epsilon^2).
+$$
+
+The determinant of multiplication by $z$ on either $R_0$ or $B_0$ is
+$(n-\alpha)((n-10)^2-p)(n-\tau)$. It is nonzero and has valuation $m$.
+Thus the quotient has length $m$. Write $M=m-2$, the larger of the
+unramified depths. We have $p^{M+1}/z\in R_0$ since every branch residue
+vanishes. The tuple $p^M/z$ has a nonzero unramified residue and zero
+ramified residue, so it lies in $B_0$ and outside $R_0$. The scalar subring
+therefore has characteristic $p^{M+1}$. Choose a depth-one unramified
+branch $i$ and take $\epsilon=p e_i$, where $e_i$ is its idempotent in
+$B_0$. Both $p\epsilon$ and $\epsilon^2$ vanish modulo $zR_0$. In $B_0/R_0$,
+the residues of $\epsilon/z$ and $p^M/z$ are independent, because the latter
+has a nonzero residue on the other unramified branch. This shows that
+$\epsilon$ generates an independent length-one summand. The subring it
+generates with the scalars has length $M+2=m$, as required.
+
+The two positive Smith depths are $(m-1,1)$. In contrast, evaluating the
+polynomial presentation gives $\mathbb Z_p[X]/(P(X),X-n)\cong
+\mathbb Z_p/(P(n))$, with a single depth $m$. The two reads agree on length.
+The marked ring also retains the conductor direction.
+[Two branch lifts of the same curve parameter](linearization-boundary/linearization-boundary-paper.md#44-arithmetic-precision-and-a-hidden-branch-label)
+
+### The same quotient from a twisted tower
+
+Let $M_T$ denote multiplication by $T$ on $R_0$. For the golden root
+$\varphi=1+\alpha$, put $u=\varphi^{108}$ and
+$U=\exp(-(\log u)M_T)$. Here $u\equiv1+55p\bmod p^2$, so
+$v_p(\log u)=1$. For $a\ge0$ set $X=p^a(\log u)(nI-M_T)$. Commutativity
+with scalar multiplication gives
+
+$$
+(u^nU)^{p^a}-I=p^a(\log u)(nI-M_T)
+\left(I+\frac{X}{2!}+\frac{X^2}{3!}+\cdots\right).
+$$
+
+The series in parentheses is congruent to $I\bmod p$ and invertible over
+$\mathbb Z_p$, by the factorial valuation bound for odd $p$. After division
+by $p^a\log u$ over $\mathbb Z_p$, the image is $(n-T)R_0$ at all finite
+precisions and in the limit. The unnormalized twist has cokernel length
+$m+4(a+1)$ because $R_0$ has rank four. For $n\ge0$ this gives an explicit
+value of the twisted cokernel length defined in Alpöge's Lean development.
+The ramified and unramified coordinates explain the two Smith depths
+of the normalized cokernel.
+[Twisted cokernel definition in Lean](https://github.com/leanprover-community/riemann-hypothesis/blob/40e56bab026552e089d7afcfeff08d2defb9c005/src/Development/AutomorphicArithmetic/AutomorphicVarieties/AdditiveValuationNorms/CokLenLeOfRangeLe.lean#L19-L26) · [Exact Smith replay](checks/genus-two-discriminants/check.py)
+
 ## Congruent lifts with controlled support
 
 **Theorem.** Fix $m\ge3$ and an original input $n_m$ with $v_p(P(n_m))=m$. Among integers
