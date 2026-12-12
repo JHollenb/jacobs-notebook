@@ -55,8 +55,8 @@ group-structure question exactly:
 $K_2(\mathcal O_{\mathbb Q(\sqrt{109})})\cong C_2\times C_{54}$, whereas
 $\mathbb F_{109}^{\times}\cong C_{108}$. Thus the equally sized groups are not
 even abstractly isomorphic. We also prove an acquisition barrier for the
-factoring panels: every successful witness is a polynomial-time factor
-certificate, so a generic efficient procedure that acquires such witnesses
+factoring panels: every successful decoder input is a polynomial-time factor
+certificate, so a generic efficient procedure that produces such inputs
 from $N$ alone would itself be a generic factoring algorithm. We do instantiate
 one support consumer without factor input: powering the golden matrix by a
 smooth exponent. It gives complementary finite-range coverage to Pollard
@@ -153,10 +153,9 @@ this to repeated-root folds.
 **Third, a semiprime theory.** Section 4 treats $\mathbb Z/N\mathbb Z$ as the
 product of its local factors. Support, signed factor parameters, root axes, and
 valuation depth become four observer types. Each yields an exact factor
-certificate when the supplied witness differs locally. This unifies several
-mechanisms without claiming that the witness is cheaply discoverable for a
-generic semiprime. A fixed golden-matrix support search is then run from $N$
-alone and identified with the classical Williams $p+1$ method.
+certificate when the supplied data differ locally. This unifies several
+mechanisms. The cost of finding the required input for a generic semiprime
+is a separate question. A fixed golden-matrix support search runs from $N$ alone and identified with the classical Williams $p+1$ method.
 
 **Fourth, a global explanation.** Sections 5 and 6 construct an explicit
 Steinberg symbol, its tame boundary, a balanced localization fiber, and the
@@ -531,7 +530,7 @@ R_N=\mathbb Z/N\mathbb Z
 \cong\mathbb F_p\times\mathbb F_q.
 $$
 
-For an integer or operator-entry witness $w$, define its local depth profile
+For an integer or operator entry $w$, define its local depth profile
 
 $$
 \delta_N(w)=(v_p(w),v_q(w)).
@@ -565,7 +564,7 @@ S=\begin{pmatrix}1&1\\1&2\end{pmatrix}
 $$
 
 and let $h_p,h_q$ be its exact orders modulo $p,q$. Since
-$\operatorname{Tr}(S^k)=L_{2k}$, the witness
+$\operatorname{Tr}(S^k)=L_{2k}$, the GCD
 
 $$
 G_N(k)=\gcd(N,L_{2k}-2)
@@ -700,27 +699,26 @@ The propositions differ in what the local product records:
 | support | whether a return vanishes | unequal clock divisibility |
 | parameter | signed local factor contribution | a lift of $T$ modulo $h^2$ or its parity refinement |
 | axis | a coordinate in $C_\ell^2$ | a projective root direction |
-| depth | valuation of a vanishing witness | unequal lift multiplicity |
+| depth | valuation of an entry that vanishes modulo a prime | unequal lift multiplicity |
 
 The general principle is:
 
-> A factor becomes observable when an accessible witness has unequal local
+> A factor becomes observable when the available data have unequal local
 > support, unequal factor parameters, an independent axis direction, or unequal
 > lift depth.
 
-This is a theory of observability given witnesses. It is not a generic fast
-factoring algorithm. Its plausible algorithmic use is diagnostic: moduli built
-from recurrence-friendly, smooth, root-rich, or deliberately resonant factors
-may expose several correlated witness surfaces.
+The results specify what each decoder can recover from its input. For factors with smooth orders or correlated roots, several decoder conditions can hold on the same modulus.
 
-### Proposition 4.5 (witness-acquisition barrier)
+<a id="proposition-45-witness-acquisition-barrier"></a>
 
-For each of Propositions 4.1--4.4, call a witness *successful* when the stated
+### Proposition 4.5 (cost of obtaining a factor certificate)
+
+For each of Propositions 4.1--4.4, call a decoder input *successful* when the stated
 decoder returns a divisor $d$ with $1<d<N$. Let $\mathcal A$ be an algorithm
 that, from a squarefree semiprime $N$ alone, produces a successful clock,
-factor-parameter, root-axis, or lift-depth witness with probability at least
-$\varepsilon(N)$. If $\mathcal A$ runs in expected time $T(N)$ and emits a
-witness of polynomial bit length, then $N$ can be factored in expected time
+factor-parameter, root-axis, or lift-depth input with probability at least
+$\varepsilon(N)$. If $\mathcal A$ runs in expected time $T(N)$ and returns an
+input of polynomial bit length, then $N$ can be factored in expected time
 
 $$
 O\!\left(\frac{T(N)+\operatorname{poly}(\log N)}{\varepsilon(N)}\right).
@@ -728,9 +726,9 @@ $$
 
 **Proof.** Run $\mathcal A$, apply the corresponding decoder, and verify that
 the returned integer is a proper divisor. Matrix powering, modular arithmetic,
-integer square roots, and Euclidean GCDs are polynomial in the input and witness
-bit lengths. Repeat after an unsuccessful output. The expected number of trials
-is at most $1/\varepsilon(N)$. ∎
+integer square roots, and Euclidean GCDs take time polynomial in the bit lengths
+of the modulus and the decoder input. Repeat after an unsuccessful output.
+The expected number of trials is at most $1/\varepsilon(N)$. ∎
 
 This proposition does not prove that fast acquisition is impossible. It locates
 the entire unresolved complexity in one place: any generic polynomial-time
@@ -824,7 +822,7 @@ disagreement.
 Thus the search closes an implementation gap but not the generic-speedup
 boundary. It proves that the observability framework contains a working
 classical factorer and explains its complementarity. A new generic result
-would still require a witness distribution or acquisition strategy beyond the
+would still require a distribution of decoder inputs or a strategy for finding them beyond the
 known smooth-order regime.
 
 ### 4.3 Separate return clocks from the norm-109 lattice
@@ -872,10 +870,10 @@ $\ell M_B$ for a second-stage prime $\ell$, reading the quadratic
 directions separately. Its optional sequential scan advances the golden map
 and the four lattice clocks in tick order, stopping at the first divisor
 it encounters. For a proper coefficient GCD from a smooth exponent, it removes
-known prime factors of the witness tick while preserving that GCD.
+known prime factors of the successful exponent while preserving that GCD.
 At $N=5{,}184{,}099{,}931$, both golden seeds miss with $B=251$ and
 second-stage bound $20{,}000$. The Gaussian direction returns
-$51{,}599$ at stage one and reduces the witness to $t=25{,}800$.
+$51{,}599$ at stage one and reduces the exponent to $t=25{,}800$.
 At that tick $b_t=2{,}565{,}347{,}483\pmod N$ and the cofactor is
 $100{,}469$. The norm-109 ratios require $109$ to be a unit in
 the modulus. Our original golden clock supplies the return and lift at
@@ -918,8 +916,8 @@ product of the enabled coefficients in each short block. This GCD
 is one exactly when every coefficient in the block is a unit.
 A nonunit product can include returns in several directions, so the
 implementation replays that block in tick order, including sign reads.
-The summary trace reports the last tick and the number of tested
-coefficients, while keeping the nonunit scan rows and explicit probes.
+The summary reports the last tick and the number of tested coefficients.
+The detailed output records the nonunit scan rows and the individual evaluations.
 
 ### 4.5 Adaptive prime blocks
 
@@ -933,7 +931,7 @@ in the same block.
 For a norm-one clock, every local scalar period divides $M_y$ exactly
 when the associated component returns at $M_y$. A unit coefficient
 GCD therefore excludes every divisor tick of $M_y$ for that clock. A
-proper GCD is a witness. A global scalar with uniform signs can conceal
+proper GCD gives a factor. A global scalar with uniform signs can conceal
 different periods below it. In that case the search tries removing the
 product of a group of known prime factors. If the smaller exponent
 still returns globally, the group can stay removed. Otherwise a proper
@@ -949,7 +947,7 @@ $893{,}149$ at the first expanded frontier, $317$. The reduced tick is
 $223{,}287=3\cdot263\cdot283$. Neither extra prime alone suffices from
 $M_{251}$. The Gaussian clock gives the same factor at
 $74{,}429=263\cdot283$. These are examples of coverage gained by
-combining primes. The adaptive search stops on a witness, after
+combining primes. The adaptive search stops upon finding a proper divisor, after
 resolving common returns on all enabled clocks, or at the requested
 CPU budget.
 
@@ -1590,7 +1588,7 @@ The main bounded observations were:
 - Exact reduced-form enumeration gave
   $h(\mathbb Q(\sqrt{-327}))=12$; the 2- and 3-primary structure theorems then
   gave $K_2(\mathcal O_{\mathbb Q(\sqrt{109})})\cong C_2\times C_{54}$.
-- The semiprime result now records that its local witnesses were constructed
+- The semiprime result now records that its local decoder inputs were constructed
   from supplied factors; it is a decoder census, not an acquisition benchmark.
 - The $N$-only golden-clock implementation matched its CRT support prediction
   on all 11,977 directly checked pair-bound cases. At $B=71$, its union with
@@ -1637,7 +1635,7 @@ relative to the returned BNF. PARI documents that `bnfcertify(B,1)` proves the
 true class group is a quotient of the provisional one; it does not supply an
 independent lower bound on the class number [6].
 
-Two bounded probes ended after five and fifteen minutes. A later reviewed run
+Two time-limited runs ended after five and fifteen minutes. A later reviewed run
 separated certification from the orbit census and enabled progress diagnostics.
 PARI exposed a prime-search bound of
 
@@ -1716,7 +1714,7 @@ class through a filtration.
 The CRT framework suggests a portfolio for deliberately structured moduli:
 test return support, signed parameters, root directions, and lift depths rather
 than treating every failed first-order GCD as a null. The theory licenses the
-decoders. Whether the relevant witnesses can be acquired efficiently is an
+decoders. Whether successful decoder inputs can be found efficiently is an
 independent algorithmic question.
 
 ### 8.5 Local transparency with global memory
@@ -1774,10 +1772,10 @@ The joined account has several strict limits.
    observability, CRT, tame symbols, class groups, and localization are
    established mathematical subjects.
 
-These boundaries are also falsifiers. A claimed extension must provide
-commuting maps, not just equal periods; a visibility claim must identify a
-recovery quotient; a semiprime claim must include witness-acquisition cost; and
-a global join must name its actual maps and fields.
+An extension across settings requires a commuting diagram. A visibility claim
+must identify the recovery quotient. A semiprime algorithm must account for
+the cost of finding a factor certificate, and a global comparison must specify
+its maps and fields.
 
 ## 10. Classification of the direct-fold resonance family
 
@@ -1895,9 +1893,9 @@ Fix a local unit $u_p$ of order $a_p>2$ at each of $m$ distinct odd primes. Call
 
 For known orders, a set separating all pairs exists exactly when $\gcd(a_p,a_q)\mid2$ for every distinct pair. In that case the lower bound is attained. More generally, draw an edge between primes with $\gcd(a_p,a_q)>2$. Admissible sign assignments are exactly the assignments constant on each connected component. If the graph has $c$ components, $\lceil\log_2c\rceil$ exponents suffice and are necessary to separate every pair in different components. Each exponent can be chosen in $[1,L]$ for $L=\operatorname{lcm}_{p}a_p$, giving a per-exponent upper bound of $O(\sum_p\log p)$ bits.
 
-**Proof.** Locally $u_p^E=u_p^{\epsilon_p}$ is equivalent to the stated congruence on the order. The two choices are distinct because $a_p>2$. On $pq$, opposite choices give a proper factor via $\gcd(u^E-u,pq)$ for any simultaneous lift $u$ of the local inputs. A shared sign gives the global identity or inverse. Thus splitting is exactly separation of bit strings, so a triangle cannot be separated by one bit and at most $2^k$ classes can be separated by $k$ bits. The generalized Chinese remainder theorem requires the signs to agree modulo each $\gcd(a_p,a_q)$. For opposite signs their difference is $2$ up to sign, giving exactly the graph condition. Assign distinct binary labels to the components and lift each bit column by the Chinese remainder theorem. Finally $L\le\prod_p a_p<\prod_p p$. The construction uses the orders and the prescribed sign data. Proposition 4.5 applies to obtaining a successful witness from the modulus alone. ∎
+**Proof.** Locally $u_p^E=u_p^{\epsilon_p}$ is equivalent to the stated congruence on the order. The two choices are distinct because $a_p>2$. On $pq$, opposite choices give a proper factor via $\gcd(u^E-u,pq)$ for any simultaneous lift $u$ of the local inputs. A shared sign gives the global identity or inverse. Thus splitting is exactly separation of bit strings, so a triangle cannot be separated by one bit and at most $2^k$ classes can be separated by $k$ bits. The generalized Chinese remainder theorem requires the signs to agree modulo each $\gcd(a_p,a_q)$. For opposite signs their difference is $2$ up to sign, giving exactly the graph condition. Assign distinct binary labels to the components and lift each bit column by the Chinese remainder theorem. Finally $L\le\prod_p a_p<\prod_p p$. The construction uses the orders and the prescribed sign data. Proposition 4.5 applies to finding a separating exponent from the modulus alone. ∎
 
-[Exact checks](checks/signed_exponent_check.py) include a compatible pool and a case where two directly compatible orders are connected by a third order and therefore cannot be separated by a pool-wide admissible exponent. The signed CRT construction and the cost of acquiring its witness ([source 1](#notebook-source-1))
+[Exact checks](checks/signed_exponent_check.py) include a compatible pool and a case where two directly compatible orders are connected by a third order and therefore cannot be separated by a pool-wide admissible exponent. The signed CRT construction and the cost of finding a separating exponent ([source 1](#notebook-source-1))
 
 **Existence and acquisition.** Fix the base $u$ and order the factors of $N=pq$ by $p<q$. On the promise $a_p,a_q>2$ and $\gcd(a_p,a_q)\mid2$, the congruences $E\equiv1\pmod{a_p}$ and $E\equiv-1\pmod{a_q}$ determine a unique $E_*(N)$ in $[1,\operatorname{lcm}(a_p,a_q)]$. Its bit length is $O(\log N)$ because $\operatorname{lcm}(a_p,a_q)\le(p-1)(q-1)<N$. A polynomial-time procedure computing $E_*(N)$ from $N$ alone would factor every modulus on this promise by Proposition 4.5, since $\gcd(u^{E_*}-u,N)=p$. For a compatible pool with largest prime $p_{\max}$, the CRT construction above has a per-exponent bound of $O(m\log p_{\max})$ bits and takes the local orders as input.
 
@@ -2179,7 +2177,7 @@ $$
 
 Local carries topple $\gamma$ tokens at one lane to its two neighbors with a sink at $-1$. This abelian stabilization gives provisional digits. Canonical normalization also uses a block carry to remove forbidden blocks.
 
-Every lane $t\equiv2\pmod3$ vanishes modulo $\gamma^2-1$, and every odd lane vanishes modulo $\gamma$. The three reads modulo $\gamma-1,\gamma,\gamma+1$ combine at their least common multiple. Their product is twice that modulus for odd $\gamma$. At $\gamma=109$, a periodic coefficient table reads $N\bmod647{,}460$ from packed lanes using additions and conditional subtractions. This is a wheel for the primes $2,3,5,11,109$. Conversion into the basis and acquisition of a trace witness are separate operations.
+Every lane $t\equiv2\pmod3$ vanishes modulo $\gamma^2-1$, and every odd lane vanishes modulo $\gamma$. The three reads modulo $\gamma-1,\gamma,\gamma+1$ combine at their least common multiple. Their product is twice that modulus for odd $\gamma$. At $\gamma=109$, a periodic coefficient table reads $N\bmod647{,}460$ from packed lanes using additions and conditional subtractions. This is a wheel for the primes $2,3,5,11,109$. Conversion into the basis and finding a mixed equal-trace return are separate operations.
 
 The product and quadratic norm identities are
 
@@ -3531,7 +3529,7 @@ The factoring panels supply polynomial-time decoders. Proposition 4.6 realizes
 one of them as a classical $N$-only Williams $p+1$ search, Theorem 11.1 gives
 the exact acquisition distribution of any finite portfolio, and Proposition
 4.5 places every possible generic improvement in the cost and distribution of
-acquired witnesses. The reciprocity fiber joins all three global arms while
+successful decoder inputs. The reciprocity fiber joins all three global arms while
 the ramification obstruction explains why direct restriction of the golden
 symbol into the ordinary common field loses the primitive phase. Over
 $\mathbb Q_{109}$, the norm-residue class, Kato boundary, and Teichmüller phase

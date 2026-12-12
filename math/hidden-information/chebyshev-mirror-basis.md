@@ -52,7 +52,7 @@ $$
 
 To read $N\bmod L$ from packed digits, cycle through this fixed table and skip zero entries. Multiply each digit by the listed residue with modular doubling and addition. Each such addition uses at most one conditional subtraction because both inputs are below $L$. This path uses no runtime division, including at the final reduction. A separate projection onto each neighboring modulus skips one third of the lanes, while the combined table skips one sixth. The division-free claim starts with the packed digits. The greedy encoder uses quotient operations.
 
-For $837{,}289=70W_2+52W_1+21W_0$, the three reads are $73\bmod108$, $60\bmod109$, and $79\bmod110$, with combined residue $189{,}829$. The wheel tests divisibility by $2,3,5,11,109$, the primes dividing $L$. It supplies no test for a factor outside that wheel and no method for acquiring an equal-trace witness. The acquisition boundary ([source 2](#notebook-source-2))
+For $837{,}289=70W_2+52W_1+21W_0$, the three reads are $73\bmod108$, $60\bmod109$, and $79\bmod110$, with combined residue $189{,}829$. The wheel tests divisibility by $2,3,5,11,109$, the primes dividing $L$. It supplies no test for a factor outside that wheel and no method for finding a mixed equal-trace return. The acquisition boundary ([source 2](#notebook-source-2))
 
 ## Product, determinant, and quadratic norm
 

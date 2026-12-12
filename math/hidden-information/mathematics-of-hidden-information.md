@@ -634,7 +634,7 @@ of the read. Its norm is the sum of the two support functions above,
 and the resulting estimator is $w^*y$. This is the finite-dimensional
 symmetric optimal-recovery argument. [Deterministic observation errors in optimal recovery](https://arxiv.org/abs/2004.00192)
 
-In particular, a worst-case indistinguishable pair is a lower-bound witness. A matching estimator shows that the proposed error allowance is attained under the same signal and noise sets. Either quantity can change when the observer, admissible perturbations, or target changes.
+In particular, a worst-case indistinguishable pair gives the lower bound. A matching estimator shows that the proposed error allowance is attained under the same signal and noise sets. Either quantity can change when the observer, admissible perturbations, or target changes.
 
 ### 8.2 Signed contrasts with nuisance responses
 
@@ -652,7 +652,7 @@ The quotient by $\operatorname{ran}N$ identifies the dual with its annihilator. 
 
 A finite minimax guarantee depends on the declared signal and error sets. A stochastic observer instead requires an input distribution and a scoring rule. For the controlled masking task, population conditional distributions below interaction depth four agree exactly while a cross-fitted read of the order-four feature gives $0.999866$ bits of conditional cross-entropy gain. Independent binary leakage follows the $2^{-k}$ bias law through eight shares. Native outputs and bounded observer distributions can be checked separately on all inputs.
 
-For the nonlinear masked AND, all 561 declared views of order at most two have zero conditional total variation across secrets. The order-two budget declares 33 sites, and the views are the 33 single sites together with all $\binom{33}{2}=528$ site pairs ($33+528=561$; no empty view is counted) (report) ([source 2](#notebook-source-2)). Composing two gates with fresh randomness preserves the declared privacy. Reuse can keep the truth table correct and raise the maximum conditional variation to $0.25$. In two four-gate DAGs, exact enumeration permits some shared-randomness patterns. The chain pattern ABAB combines two individually safe identifications and leaks at $1/16$ maximum total variation. These are finite classifications of the specified observers. Strong non-interference and probe-isolating non-interference supply broader sufficient guarantees in the established masking literature [14, 15]. Benchmark design ([source 3](#notebook-source-3)) · Measured and exact controls ([source 2](#notebook-source-2))
+For the nonlinear masked AND, all 561 declared views of order at most two have zero conditional total variation across secrets. The order-two budget declares 33 sites, and the views are the 33 single sites together with all $\binom{33}{2}=528$ site pairs ($33+528=561$; no empty view is counted) (report) ([source 2](#notebook-source-2)). Composing two gates with fresh randomness preserves the declared privacy. Reuse can keep the truth table correct and raise the maximum conditional variation to $0.25$. In two four-gate DAGs, exact enumeration permits some shared-randomness patterns. The chain pattern ABAB combines two individually safe identifications and leaks at $1/16$ maximum total variation. These are finite classifications of the specified observers. The masking literature gives broader sufficient conditions for such views, including strong non-interference [14, 15]. Benchmark design ([source 3](#notebook-source-3)) · Measured and exact controls ([source 2](#notebook-source-2))
 
 ### 8.4 Independent predictive specimens
 
@@ -711,7 +711,7 @@ The bundled standard-library program checks:
 - split versus nonsplit $C_2$ extensions;
 - independent middle- and terminal-defect examples for recovery; and
 - the three-state Kalman observability filtration;
-- mod-$p$ retraction probes on split and nonsplit extensions;
+- enumeration of retractions modulo $p$ for split and nonsplit extensions;
 - CE blindness below the full interaction order; and
 - the independent-leak character-product law; and
 - every randomness-equality partition of two four-gate order-one circuit DAGs.
@@ -731,7 +731,7 @@ python3 randomness_graphs.py --out-dir results/randomness-graphs-v1
 ```
 
 The checks are finite verifications of the examples, classical propositions, and
-benchmark mechanics. The second command adds cross-fitted probes, intervention
+benchmark mechanics. The second command adds cross-fitted affine predictors, intervention
 arms, a nonlinear masked-AND gate, native-consumer checks and the noisy sample
 curve. It also checks two-gate stochastic composition with fresh and reused
 randomness. The third command is standard-library exact enumeration of larger
@@ -766,7 +766,7 @@ The [verification supplement](support/observer-methods-supplement.md) retains th
 
 <a id="continuous-spectrum-of-the-exchange-odd-abjm-block"></a>[Continuous spectrum of the exchange-odd ABJM block](support/abjm-recovery-proofs.md#continuous-spectrum-of-the-exchange-odd-abjm-block)
 
-<a id="crossed-ward-recovery-theorem-for-abjm-radar-probes"></a>[Crossed Ward recovery theorem for ABJM radar probes](support/abjm-recovery-proofs.md#crossed-ward-recovery-theorem-for-abjm-radar-probes)
+<a id="crossed-ward-recovery-theorem-for-abjm-radar-probes"></a>[Crossed Ward recovery theorem for ABJM radar measurements](support/abjm-recovery-proofs.md#crossed-ward-recovery-theorem-for-abjm-radar-probes)
 
 <a id="exchange-odd-delay-recovery-theorem"></a>[Exchange-odd delay recovery theorem](support/abjm-recovery-proofs.md#exchange-odd-delay-recovery-theorem)
 
