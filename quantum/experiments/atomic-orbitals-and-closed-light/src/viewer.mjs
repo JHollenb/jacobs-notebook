@@ -1,3 +1,4 @@
+import { connectRotation, polygon, scene, segment } from './scene.mjs';
 import { buildAtom, fockMultiplicity, ionOrbitals, neutralOrbitals } from './atom.mjs';
 import { elements } from './elements.mjs';
 import {
@@ -32,37 +33,6 @@ function palette() {
     colorProbe.style.color = 'var(--' + name + ')';
     return [name, getComputedStyle(colorProbe).color];
   }));
-}
-
-function scene(canvas, camera, radius) {
-  const ctx = canvas.getContext('2d');
-  const { width, height } = canvas.getBoundingClientRect();
-  const ratio = Math.min(devicePixelRatio || 1, 2);
-  const w = Math.round(width * ratio);
-  const h = Math.round(height * ratio);
-  if (!w || !h) return null;
-  if (canvas.width !== w) canvas.width = w;
-  if (canvas.height !== h) canvas.height = h;
-  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  ctx.clearRect(0, 0, width, height);
-  const scale = Math.min(width, height) * .42 / radius;
-  const cy = Math.cos(camera.yaw * radians);
-  const sy = Math.sin(camera.yaw * radians);
-  const cp = Math.cos(camera.pitch * radians);
-  const sp = Math.sin(camera.pitch * radians);
-  function project([x, y, z]) {
-    const rx = cy * x - sy * y;
-    const ry = sy * x + cy * y;
-    return [width / 2 + scale * rx, height / 2 - scale * (cp * z - sp * ry), cp * ry + sp * z];
-  }
-  return { ctx, project, height, scale, depthAxis: [sy * cp, cy * cp, sp] };
-}
-
-function segment(ctx, a, b) {
-  ctx.beginPath();
-  ctx.moveTo(a[0], a[1]);
-  ctx.lineTo(b[0], b[1]);
-  ctx.stroke();
 }
 
 function arrow(ctx, a, b, size) {
@@ -121,12 +91,6 @@ function drawAtom(colors) {
   ctx.fillText(distanceLabel(length) + ' a₀', 13, height - 19);
 }
 
-function polygon(ctx, points) {
-  ctx.beginPath();
-  points.forEach((p, n) => n ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]));
-  ctx.closePath();
-}
-
 function drawCell(colors) {
   const view = scene(cell, cellCamera, cellRadius * 1.05);
   if (!view) return;
@@ -183,27 +147,6 @@ function scheduleDraw() {
   });
 }
 
-function connectRotation(canvas, slider, camera) {
-  slider.addEventListener('input', () => {
-    camera.yaw = Number(slider.value);
-    scheduleDraw();
-  });
-  let last;
-  canvas.addEventListener('pointerdown', event => {
-    last = [event.clientX, event.clientY];
-    canvas.setPointerCapture(event.pointerId);
-  });
-  canvas.addEventListener('pointermove', event => {
-    if (!last) return;
-    camera.yaw = ((camera.yaw + (event.clientX - last[0]) * .64 + 540) % 360) - 180;
-    camera.pitch = cap(camera.pitch + (event.clientY - last[1]) * .5, -80, 80);
-    last = [event.clientX, event.clientY];
-    slider.value = Math.round(camera.yaw);
-    scheduleDraw();
-  });
-  canvas.addEventListener('lostpointercapture', () => { last = null; });
-}
-
 const superscript = value => String(value).replace(/[0-9]/g, digit => '⁰¹²³⁴⁵⁶⁷⁸⁹'[digit]);
 const selectedElement = () => elements[Number(element.value) - 1];
 const isIon = () => basis.value === 'ion';
@@ -252,7 +195,10 @@ function refreshAtom() {
   scheduleDraw();
 }
 
+const parameters = new URLSearchParams(window.location.search);
 element.replaceChildren(...elements.map(({ z, name, symbol }) => new Option(z + ' · ' + symbol + ' · ' + name, z)));
+const linkedElement = Number(parameters.get('element'));
+if (Number.isInteger(linkedElement) && linkedElement >= 1 && linkedElement <= elements.length) element.value = linkedElement;
 updateOrbitalOptions();
 refreshAtom();
 for (const control of [element, basis]) {
@@ -262,12 +208,18 @@ for (const control of [element, basis]) {
   });
 }
 for (const control of [orbital, average]) control.addEventListener('change', refreshAtom);
-phase.addEventListener('input', () => {
-  find('phase-value').value = phase.value + '°';
+function updatePhase() {
+  find('phase-value').value = Number(Number(phase.value).toFixed(2)) + '°';
   scheduleDraw();
-});
-connectRotation(atom, find('atom-angle'), atomCamera);
-connectRotation(cell, find('cell-angle'), cellCamera);
+}
+const linkedPhase = parameters.get('phase');
+if (linkedPhase !== null && Number.isFinite(Number(linkedPhase))) {
+  phase.value = cap(Number(linkedPhase), 0, 360);
+  updatePhase();
+}
+phase.addEventListener('input', updatePhase);
+connectRotation(atom, find('atom-angle'), atomCamera, scheduleDraw);
+connectRotation(cell, find('cell-angle'), cellCamera, scheduleDraw);
 const resize = new ResizeObserver(scheduleDraw);
 resize.observe(atom);
 resize.observe(cell);

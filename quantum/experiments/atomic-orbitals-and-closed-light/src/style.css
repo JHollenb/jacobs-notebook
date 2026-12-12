@@ -77,8 +77,24 @@ details { color: var(--secondary); font-size: .875rem; }
 summary { color: var(--ink); cursor: pointer; }
 details p { max-width: 55rem; margin-top: .6rem; }
 
+.model-nav { display: flex; flex-wrap: wrap; gap: .35rem 1.1rem; margin-bottom: 1rem; font-size: .875rem; }
+.model-nav [aria-current] { font-weight: 650; }
+.preprint-views { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1rem; }
+.preprint-views > section { min-width: 0; padding: clamp(.85rem, 2vw, 1.3rem); border: 1px solid var(--border); border-radius: .85rem; background: var(--panel); }
+.portrait-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); min-height: 0; }
+.address-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 0; }
+#portrait { aspect-ratio: 1.53; }
+.address-data { margin: 1.3rem 0; }
+.address-data div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .15rem .6rem; padding: .55rem 0; border-bottom: 1px solid var(--border); }
+.address-data dt { color: var(--secondary); }
+.address-data dd { margin: 0; font-variant-numeric: tabular-nums; }
+.address-note, .preprint-scope { margin-top: .8rem; }
+.wavelength-key { align-self: center; width: 4.6rem; height: .32rem; border-radius: 1rem; background: linear-gradient(90deg,#7748fb,#3765eb,#31ad92,#d5cb36,#e75041); }
+
 @media (max-width: 680px) {
   main { width: min(100% - 1rem, 74rem); padding-top: 1rem; }
   .views { grid-template-columns: minmax(0, 1fr); }
   .controls { min-height: 0; padding-bottom: .5rem; }
+  .preprint-views { grid-template-columns: minmax(0, 1fr); }
+  .portrait-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

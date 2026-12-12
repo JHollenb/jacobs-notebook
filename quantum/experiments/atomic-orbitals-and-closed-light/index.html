@@ -10,6 +10,10 @@
 </head>
 <body>
   <main>
+    <nav class="model-nav" aria-label="Models">
+      <span aria-current="page">Atomic orbitals and closed light</span>
+      <a href="preprint.html">Preprint reconstruction</a>
+    </nav>
     <header>
       <h1>Atomic orbitals and closed light</h1>
       <p>Explore all 118 elements and compare what density and energy flux reveal about their underlying fields.</p>
@@ -48,7 +52,7 @@
         <h2 id="cell-heading">Maxwell flow on the Poincaré sphere</h2>
         <div class="controls">
           <label><span>Polarization phase <output id="phase-value">0°</output></span>
-            <input id="phase" type="range" min="0" max="360" value="0">
+            <input id="phase" type="range" min="0" max="360" step="any" value="0">
           </label>
         </div>
         <canvas id="cell" role="img" aria-label="Rotatable dodecahedral chart of closed Maxwell energy flow with local electric and magnetic arrows"></canvas>

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { buildAtom, fockMultiplicity, ionOrbitals, neutralOrbitals, radialTable } from './atom.mjs';
 import { elements } from './elements.mjs';
 import { dot, faces, flow, group, normals } from './poincare.mjs';
+import { maxwellAddress, numberField, sampledSupremum, thermalProjection, zeroHeights } from './preprint-model.mjs';
 
 let maxRadialMassError = 0;
 assert.equal(elements.length, 118);
@@ -50,7 +51,38 @@ assert.ok(flow.length > 1000 && flow.every(({ a, b }) =>
 assert.deepEqual(Array.from({ length: 13 }, (_, index) => fockMultiplicity(index + 1)),
   [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 13]);
 
+const hydrogenField = numberField(1);
+const heliumField = numberField(2);
+assert.deepEqual(hydrogenField.phases, [1, 2]);
+assert.deepEqual(hydrogenField.factors, []);
+assert.deepEqual(heliumField.phases, [3]);
+assert.ok(Number.isNaN(hydrogenField.field(0, 0)));
+const hydrogenAt10 = 2 * Math.exp(-1.25) + Math.sin(1) + Math.sin(2)
+  + (Math.cos(1) + Math.cos(2)) * Math.exp(-1);
+assert.ok(Math.abs(hydrogenField.field(1, 0) - hydrogenAt10) < 1e-12);
+const heliumAt01 = Math.exp(-1) + 1 + .5 * Math.cos(Math.PI - 3) * Math.exp(-.25)
+  + .5 * Math.exp(-1) * Math.cos(2 * Math.PI + 2) + Math.exp(-1) * Math.cos(Math.log(2) + 3);
+assert.ok(Math.abs(heliumField.field(0, 1) - heliumAt01) < 1e-12);
+assert.deepEqual(numberField(118).factors, [{ prime: 2, power: 1 }, { prime: 59, power: 1 }]);
+for (const { z } of elements) {
+  const model = numberField(z);
+  assert.equal(model.phases.length, [1, 3, 7, 15, 31, 63].includes(z) ? 2 : 1);
+  assert.ok(model.factors.reduce((value, { prime, power }) => value * prime ** power, 1) === z);
+  assert.ok(Number.isFinite(model.field(.3, -.4)));
+}
+assert.ok(sampledSupremum(hydrogenField) >= Math.abs(hydrogenAt10));
+assert.ok(Math.abs(thermalProjection(1).wavelengthNm - 380) < 1e-10);
+assert.ok(Math.abs(thermalProjection(.5427682002).wavelengthNm - 700) < 1e-5);
+const upper = maxwellAddress(1, 1, 1);
+const lower = maxwellAddress(1, 1, -1);
+assert.ok(Math.abs(upper.energyMeV - 2 * 851.404967499694) < 1e-8);
+assert.ok(Math.abs(upper.radius * 1e15 - .46353260) < 1e-8);
+assert.equal(upper.phase, zeroHeights[0]);
+assert.equal(upper.phase, -lower.phase);
+assert.equal(upper.energyDensity, lower.energyDensity);
+
 console.log(JSON.stringify({
   elements: elements.length, maxRadialMassError, oppositeCurrentMatchedCloud: true,
   groupOrder: group.length, cellFaces: faces.length, firstExcitedInvariantShell: 13,
+  preprintPortrait: { hydrogenAt10, heliumAt01, hydrogenEnergyMeV: upper.energyMeV },
 }, null, 2));

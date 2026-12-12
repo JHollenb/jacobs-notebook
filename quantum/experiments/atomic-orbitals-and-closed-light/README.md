@@ -12,6 +12,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 [Open the local viewer](http://127.0.0.1:8000/)
 
+- **Preprint reconstruction.** Open the linked second page to explore Anonymous’s arithmetic field and zeta–Maxwell addresses for the same 118 atomic numbers.
 - **One electron.** Switch between the two $2p$ states with $m=\pm1$. Their position probability densities coincide. Their orbital probability currents have opposite directions. The arrows show direction at representative positions. The scale bar and the 90% radius allow comparison after the camera fits each element.
 - **Neutral atom.** Select the whole electron cloud or an occupied subshell. The full cloud averages over direction and distinguishes the highest occupied principal shell from the inner shells. A selected subshell can display a representative $m=0$ orbital.
 - **Closed light.** Drag either view to rotate it. In the dodecahedral chart the arrows follow the exact Maxwell flow on the round quotient. Changing the polarization phase rotates $E$ and $B$ while preserving the energy flux and stress. One pair of opposite faces is marked.
@@ -30,6 +31,12 @@ The companion analysis derives the signed curl spectrum of the round quotient an
 
 **Fock comparison.** In the one-electron momentum-space construction, the $n$th bound shell corresponds to degree $n-1$ harmonics on $S^3$. Restricting the left action to $2I$ and averaging gives multiplicity $n a_{n-1}$, where $\sum_d a_d t^d=(1+t^{30})/((1-t^{12})(1-t^{20}))$. The full $n=2$ shell has four spatial modes and the average retains zero. At $n=13$ the average retains 13 of 169 modes, the first excited invariant shell. This is a comparison between the full and invariant spaces of Fock harmonics. [Fock](https://doi.org/10.1007/BF01336904) · [Klein invariants](https://math.ucr.edu/home/baez/icosahedron.pdf) · [Dodecahedral modes](https://arxiv.org/abs/0801.4232)
 
+## Preprint reconstruction
+
+The second page evaluates the preprint’s $F_n(u,v)$ on the punctured square using $n=Z$. It adds the parity, prime-harmonic, radial, and phase terms over the published fiber states. Hydrogen has two phase labels and an empty prime factorization. The numerical normalization estimates the supremum with polar samples, including directional limits at the puncture. The color map uses the preprint’s $|F_n|/\|F_n\|_\infty$ temperature and wavelength rule. The three-dimensional height, grid, and screen colors are display choices for this implementation. The posted hydrogen montage supplies camera angle labels, and the preprint specifies a two-dimensional scalar field. [Preprint, printed pp. 16–20](https://zenodo.org/records/24616012) · [Hydrogen montage](https://x.com/WhatMathMeans/status/2131797854528188898)
+
+The companion readout uses the preprint’s $E_{N+1}=E_*(1+1/N)$ and Maxwell phase $\sigma\gamma_r/N$ with $N=Z$. It displays the assigned energy and electric amplitude on the prescribed round quotient, and the link carries the chosen phase to the Maxwell panel. The five selectable zero heights are numerical values from the tabulated Riemann zeros. [Preprint, printed pp. 1 and 25](https://zenodo.org/records/24616012) · [Odlyzko’s zero tables](https://www-users.cse.umn.edu/~odlyzko/zeta_tables/)
+
 ## Check and regenerate
 
 ```sh
@@ -38,4 +45,4 @@ curl -fsSLo /tmp/pubchem-periodic-table.csv https://pubchem.ncbi.nlm.nih.gov/res
 python3 src/build-elements.py /tmp/pubchem-periodic-table.csv src/elements.mjs
 ```
 
-The check covers all electron counts, radial normalization for every occupied subshell, the one-electron modes at every atomic number, matched $m=\pm1$ clouds, the quaternion-group size, and the first invariant Fock shells. The browser uses deterministic samples for display. The 90% radius is computed from the integrated radial density.
+The check covers all electron counts, radial normalization for every occupied subshell, the one-electron modes at every atomic number, matched $m=\pm1$ clouds, the quaternion-group size, and the first invariant Fock shells. It also checks hand-expanded Number-field values, the visible-band boundaries, and the published Maxwell energy scale. The browser uses deterministic samples for display. The 90% radius is computed from the integrated radial density.
