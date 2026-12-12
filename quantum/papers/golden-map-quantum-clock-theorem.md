@@ -119,6 +119,8 @@ For the minimal isotropic clock, the nonlinear Ricci insertion reduces to the ca
 
 The same absorption and visibility identity has been evaluated for a covariant, scalar-fed material transition with exact recoil. At order $G^2$ below the spin-two mediator threshold, the selected radiative spectrum is the sum of a hard two-graviton channel and a Maxwell two-photon channel. Its matched local model admits both readouts on the full frequency half-line after calibrating the real local response. The $O(\Lambda^{-2})$ inertia bound there uses seven subtractions at a nonzero imaginary reference after static force calibration. The hard amplitude and finite virtual interference of the original trace-free source remain open. Covariant material transition ([source 34](#notebook-source-34)) · Continuum readout and bounds ([source 35](#notebook-source-35))
 
+An exact return also occurs for free Maxwell fields on a prescribed round bounce. Their integer curl frequencies and the conformal duration give the identity evolution between the two endpoints in conformal variables. [The full Maxwell return on the bounce](../../math/maxwell-return-on-the-poincare-sphere.md#1-the-full-maxwell-return-on-the-bounce)
+
 ## 4. Reproduce the checks
 
 | Result | Solver receipt |

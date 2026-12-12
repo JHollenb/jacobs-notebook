@@ -102,6 +102,8 @@ It verifies: $s^2=t^3=(st)^5=-1$ and $|\langle s,t\rangle|=120$ over $\mathbb Q(
 
 ## Scope and remarks
 
+The same two quaternion representations define flat connections on the round Poincaré sphere. Their adjoint curl spectra give different lowest frequencies for the linearized Yang–Mills fields. [The two golden representations in the signed curl spectrum](maxwell-return-on-the-poincare-sphere.md#spectral-asymmetry-and-the-two-golden-representations)
+
 **What is special to 109.** The conclusion is not: Corollary 4 gives it at five other primes, by computation at level one. What is special is the explicit unipotent word $\mathcal W$ that makes the level-one proof a hand computation (Proposition 3). We did not attempt a uniform proof of $G^{(1)}=\mathrm{SL}_2(\mathbb F_p)$ for all $p\equiv1,9\pmod{20}$; by Dickson's classification of subgroups of $\mathrm{SL}_2(\mathbb F_p)$ such a proof would amount to showing that $p$ divides $|G^{(1)}|$, and we have not done this.
 
 **What depends on computation.** At $p=109$: the four matrices modulo 109 and the membership $g_3\in\rho_{11}(2I)$ (both small exact computations, reproducible by hand), and the fact $|\langle s,t\rangle|=120$, which is classical. At the other five primes, the level-one generation is a breadth-first enumeration.

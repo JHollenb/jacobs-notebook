@@ -137,6 +137,8 @@ In the Maxwell example, the scalar $E_z(\mathbf x_*,0)$ gives the missing coeffi
 
 ![Left, the Gaussian wavevectors and their frequency bins under evaluation at the original points. Right, a field vanishing at all 109 points, with the additional evaluation point marked at a maximum of the absolute value.](figures/109-gaussian-shell-probes.png)
 
+A related Maxwell calculation on the round Poincaré sphere uses the full signed curl spectrum to distinguish two equal-volume quotients and two calibrated reference phases to recover the field phase from energy-density differences. [Maxwell spectra and phase recovery on the Poincaré sphere](../maxwell-return-on-the-poincare-sphere.md)
+
 ### A gravity calculation predicts an optical phase
 
 Prepare two normalized coherent arms with the masks $u(a)=\chi_4(a)/\sqrt{p-1}$ and $v(a)=\overline{\chi_4(1-a)}/\sqrt{p-1}$. A balanced combiner reads

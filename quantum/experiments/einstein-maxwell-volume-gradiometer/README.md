@@ -4,6 +4,8 @@
 
 Two electromagnetic standing waves of opposite sign, $\pm f$, have the same stress tensor, so in Einstein–Maxwell theory they source the same metric. A common reference wave added to each breaks this degeneracy and creates a cross term in the energy density. We derived the first-order metric of such a preparation and read it with an ideal cloud of free-falling test masses whose proper volume is sampled at three times. The contrast between the two preparations has the closed form $-2\cos(2\Omega\tau)\,\mathrm{sinc}(2kA)\,\mathrm{sinc}^2(\Omega\delta)$ in units of $8\pi Gu_0/c^2$. At aperture $A=\ell/8$ and lag $\delta=P/8$ the two attenuation factors multiply to $16/\pi^3=51.60\%$, giving the contrast $-32/\pi^3=-1.032049$. A replay that builds the volume records directly from the metric reproduces this value with the expected $O(n^{-2})$ midpoint-quadrature error, $n^2\times\text{error}\approx-0.42442$ at every grid size tested, including $n=107,109,113$. The linearized field equations are checked **exactly** (symbolic). The volume replay is **simulation** (floating-point quadrature).
 
+The same interference principle gives an exact energy-density contrast for a circulating null field on the round Poincaré sphere. [Reference-field contrast on the Poincaré sphere](../../../math/maxwell-return-on-the-poincare-sphere.md#3-what-the-stress-tensor-recovers)
+
 ## Question
 
 Can a finite, physically realizable gravitational read (a cloud of test masses with a clock, not a point curvature probe) see the cross term between two electromagnetic preparations that are indistinguishable through their own stress? What is its value for a definite aperture and clock lag, and which settings null it?

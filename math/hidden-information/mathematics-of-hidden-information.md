@@ -134,6 +134,8 @@ $c_D|_{K(D)}$. $\square$
 The formula distinguishes what $q$ loses, what $c$ recovers from that loss,
 and what remains invisible to both.
 
+For the circulating Maxwell mode on the Poincaré sphere, all phase offsets give the same stress tensor. The energy-density difference between two reference-field preparations is linear in the phase quadratures. [Maxwell phase recovery](../maxwell-return-on-the-poincare-sphere.md#3-what-the-stress-tensor-recovers)
+
 ### Proposition 3.3 (parallel observer law)
 
 For observers $q_i:X\to Y_i$, let

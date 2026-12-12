@@ -279,6 +279,8 @@ The canonical replay ([source 4](#notebook-source-4)) also evaluates the theorem
 
 The tangent predicts $\mathsf g_{qq}=1.8568212195\times10^{-6}$. The overlap with a symmetric step of $0.05$ gives $1.8568213116\times10^{-6}$. Integration of the imaginary-frequency inertia gives the same metric as the tangent to numerical precision. The zero-frequency inertia is $1.3459672312\times10^{-6}$. Doubling all Hamiltonian energies leaves the vacuum family and metric fixed, and halves the inertia. These controls distinguish what can be predicted from geometric maps alone and what comes from the physical spectrum. The reported numbers are at the stated finite cutoff, while (5) applies to the continuum family established in Sections 3 and 4. [Canonical prediction receipt](../../math/hidden-information/receipts/canonical-clock-predictions.json)
 
+A classical calculation on the round Poincaré quotient gives an exact reference-field contrast for a phase invisible to the original stress tensor. [What the stress tensor recovers](../../math/maxwell-return-on-the-poincare-sphere.md#3-what-the-stress-tensor-recovers)
+
 ## 8. Scope of the limit
 
 This is a joint quantum continuum theory for the fixed-volume Maxwell field and a finite-travel quantum clock with the stated weak-gravity interaction and static calibration. It resolves the cutoff at finite coupling within that model. The conserved metric relation is the linearized clock-dependent sector. Extending the same construction to nonlinear dynamical gravity would require specifying the interacting metric degrees of freedom, constraints, and their own renormalization.

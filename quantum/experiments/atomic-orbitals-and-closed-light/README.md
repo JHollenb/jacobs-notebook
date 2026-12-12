@@ -18,6 +18,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## Models
 
+The companion analysis derives the signed curl spectrum of the round quotient and the exact Maxwell return on the preprint’s prescribed bounce. [Maxwell spectra and exact return on the Poincaré sphere](../../../math/maxwell-return-on-the-poincare-sphere.md)
+
 **One-electron atom.** The spinless nonrelativistic point-Coulomb model uses a fixed nucleus. Energies scale as $Z^2/n^2$ and lengths as $1/Z$. Relativistic corrections become important at high $Z$. [Fock’s Coulomb study](https://doi.org/10.1007/BF01336904)
 
 **Neutral atom.** The input is an occupied-subshell configuration. Slater screening supplies a constant effective charge for each occupied subshell, used here with the hydrogenic Laguerre radial functions. The radial samples have density $r^2|R_{n\ell}(r)|^2$. The full spherical cloud mixes these densities with weights proportional to the subshell occupations. The representative $m=0$ cloud uses the angular factor $P_\ell(\cos\theta)^2$. The result is a screened independent-orbital approximation. [Slater’s screening rules](https://doi.org/10.1103/PhysRev.36.57)
