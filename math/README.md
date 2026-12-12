@@ -24,6 +24,10 @@ Standalone proofs and collected manuscripts in mathematics and mathematical phys
 - [A return-fidelity law for $\mathrm{SL}_2(\mathbb Z)$ in the Weil representation modulo $p^e$](return-fidelity-for-sl2-clocks-modulo-prime-powers.md)
 - [Two Galois-conjugate reductions of the binary icosahedral group generate $\mathrm{SL}_2(\mathbb Z/109^e)$](golden-reductions-of-the-binary-icosahedral-group-generate-sl2.md)
 
+## Mathematical physics
+
+- The full Maxwell return on a prescribed bounce, the signed curl spectra of two equal-volume quotients, and recovery of phase through a reference field. [Maxwell spectra and exact return on the Poincaré sphere](maxwell-return-on-the-poincare-sphere.md)
+
 ## The Linearization Boundary
 
 - [Congruence Filtrations, Ultrametric Return Fidelity, and the Quadratic Linearization Trichotomy](linearization-boundary/linearization-boundary-paper.md)
