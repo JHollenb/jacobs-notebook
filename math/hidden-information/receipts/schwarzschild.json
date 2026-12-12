@@ -1,0 +1,3558 @@
+{
+  "schema": "schwarzschild-109-clock-replay-v1",
+  "survey": {
+    "7": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 8,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 2,
+          "nonsplit": 1,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 1,
+          "split": 2,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 2,
+          "split": 1,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 2,
+          "split": 2
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 1,
+      "kerr_half_spin_projective_points": 7
+    },
+    "11": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 12,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 3,
+          "nonsplit": 4,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 3,
+          "nonsplit": 4,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 4,
+          "nonsplit": 3,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 4,
+          "split": 4
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -4,
+      "kerr_half_spin_projective_points": 16
+    },
+    "13": {
+      "schwarzschild_trace": 6,
+      "schwarzschild_projective_points": 8,
+      "quartic_jacobi_sum": [
+        3,
+        -2
+      ],
+      "frobenius_residue_order": 12,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 2,
+          "nonsplit": 7,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 5,
+          "split": 4,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 5,
+          "unipotent": 1,
+          "split": 4
+        },
+        "newtonian": {
+          "split": 5,
+          "nonsplit": 5
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -5,
+      "kerr_half_spin_projective_points": 19
+    },
+    "17": {
+      "schwarzschild_trace": -2,
+      "schwarzschild_projective_points": 20,
+      "quartic_jacobi_sum": [
+        -1,
+        4
+      ],
+      "frobenius_residue_order": 8,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 6,
+          "split": 7,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 6,
+          "split": 7,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 8,
+          "split": 5,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 7,
+          "nonsplit": 7
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 6,
+      "kerr_half_spin_projective_points": 12
+    },
+    "19": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 20,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 7,
+          "nonsplit": 8,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 7,
+          "nonsplit": 8,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 8,
+          "nonsplit": 7,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 9,
+          "split": 7
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 7,
+      "kerr_half_spin_projective_points": 13
+    },
+    "23": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 24,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 10,
+          "nonsplit": 9,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 11,
+          "split": 8,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 10,
+          "split": 9,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 9,
+          "split": 11
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -6,
+      "kerr_half_spin_projective_points": 30
+    },
+    "29": {
+      "schwarzschild_trace": 10,
+      "schwarzschild_projective_points": 20,
+      "quartic_jacobi_sum": [
+        -5,
+        -2
+      ],
+      "frobenius_residue_order": 28,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 17,
+          "unipotent": 1,
+          "split": 8
+        },
+        "killing": {
+          "split": 12,
+          "nonsplit": 13,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 12,
+          "nonsplit": 13,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 14,
+          "nonsplit": 12
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -4,
+      "kerr_half_spin_projective_points": 34
+    },
+    "31": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 32,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 13,
+          "split": 14,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 14,
+          "unipotent": 1,
+          "nonsplit": 13
+        },
+        "azimuth": {
+          "split": 13,
+          "unipotent": 1,
+          "nonsplit": 14
+        },
+        "newtonian": {
+          "nonsplit": 14,
+          "split": 14
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -1,
+      "kerr_half_spin_projective_points": 33
+    },
+    "37": {
+      "schwarzschild_trace": -2,
+      "schwarzschild_projective_points": 40,
+      "quartic_jacobi_sum": [
+        -1,
+        6
+      ],
+      "frobenius_residue_order": 36,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 18,
+          "nonsplit": 15,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 17,
+          "split": 16,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 17,
+          "unipotent": 1,
+          "split": 16
+        },
+        "newtonian": {
+          "split": 17,
+          "nonsplit": 17
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -11,
+      "kerr_half_spin_projective_points": 49
+    },
+    "41": {
+      "schwarzschild_trace": -10,
+      "schwarzschild_projective_points": 52,
+      "quartic_jacobi_sum": [
+        -5,
+        4
+      ],
+      "frobenius_residue_order": 10,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 23,
+          "unipotent": 1,
+          "nonsplit": 14
+        },
+        "killing": {
+          "split": 19,
+          "unipotent": 1,
+          "nonsplit": 18
+        },
+        "azimuth": {
+          "split": 17,
+          "unipotent": 1,
+          "nonsplit": 20
+        },
+        "newtonian": {
+          "split": 19,
+          "nonsplit": 19
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -10,
+      "kerr_half_spin_projective_points": 52
+    },
+    "43": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 44,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 20,
+          "split": 19,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 20,
+          "split": 19,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 19,
+          "unipotent": 1,
+          "split": 20
+        },
+        "newtonian": {
+          "nonsplit": 21,
+          "split": 19
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 11,
+      "kerr_half_spin_projective_points": 33
+    },
+    "47": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 48,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 22,
+          "nonsplit": 21,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 23,
+          "split": 20,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 22,
+          "split": 21,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 21,
+          "split": 23
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 4,
+      "kerr_half_spin_projective_points": 44
+    },
+    "53": {
+      "schwarzschild_trace": -14,
+      "schwarzschild_projective_points": 68,
+      "quartic_jacobi_sum": [
+        7,
+        -2
+      ],
+      "frobenius_residue_order": 52,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 32,
+          "nonsplit": 17,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 25,
+          "split": 24,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 25,
+          "unipotent": 1,
+          "split": 24
+        },
+        "newtonian": {
+          "split": 26,
+          "nonsplit": 24
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 4,
+      "kerr_half_spin_projective_points": 50
+    },
+    "59": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 60,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 27,
+          "nonsplit": 28,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 27,
+          "nonsplit": 28,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 28,
+          "nonsplit": 27,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 28,
+          "split": 28
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 10,
+      "kerr_half_spin_projective_points": 50
+    },
+    "61": {
+      "schwarzschild_trace": -10,
+      "schwarzschild_projective_points": 72,
+      "quartic_jacobi_sum": [
+        -5,
+        6
+      ],
+      "frobenius_residue_order": 60,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 23,
+          "unipotent": 1,
+          "split": 34
+        },
+        "killing": {
+          "split": 28,
+          "nonsplit": 29,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 28,
+          "nonsplit": 29,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 29,
+          "nonsplit": 29
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 6,
+      "kerr_half_spin_projective_points": 56
+    },
+    "67": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 68,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 32,
+          "split": 31,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 32,
+          "split": 31,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 31,
+          "unipotent": 1,
+          "split": 32
+        },
+        "newtonian": {
+          "nonsplit": 33,
+          "split": 31
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -4,
+      "kerr_half_spin_projective_points": 72
+    },
+    "71": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 72,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 33,
+          "split": 34,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 32,
+          "unipotent": 1,
+          "nonsplit": 35
+        },
+        "azimuth": {
+          "split": 33,
+          "unipotent": 1,
+          "nonsplit": 34
+        },
+        "newtonian": {
+          "nonsplit": 33,
+          "split": 35
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -8,
+      "kerr_half_spin_projective_points": 80
+    },
+    "73": {
+      "schwarzschild_trace": -6,
+      "schwarzschild_projective_points": 80,
+      "quartic_jacobi_sum": [
+        3,
+        8
+      ],
+      "frobenius_residue_order": 36,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 32,
+          "split": 37,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 36,
+          "split": 33,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 36,
+          "split": 33,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 34,
+          "nonsplit": 36
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -6,
+      "kerr_half_spin_projective_points": 80
+    },
+    "79": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 80,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 37,
+          "split": 38,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 38,
+          "unipotent": 1,
+          "nonsplit": 37
+        },
+        "azimuth": {
+          "split": 37,
+          "unipotent": 1,
+          "nonsplit": 38
+        },
+        "newtonian": {
+          "nonsplit": 38,
+          "split": 38
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -7,
+      "kerr_half_spin_projective_points": 87
+    },
+    "83": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 84,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 40,
+          "split": 39,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 40,
+          "split": 39,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 39,
+          "unipotent": 1,
+          "split": 40
+        },
+        "newtonian": {
+          "nonsplit": 40,
+          "split": 40
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -6,
+      "kerr_half_spin_projective_points": 90
+    },
+    "89": {
+      "schwarzschild_trace": -10,
+      "schwarzschild_projective_points": 100,
+      "quartic_jacobi_sum": [
+        -5,
+        8
+      ],
+      "frobenius_residue_order": 44,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 47,
+          "unipotent": 1,
+          "nonsplit": 38
+        },
+        "killing": {
+          "split": 43,
+          "unipotent": 1,
+          "nonsplit": 42
+        },
+        "azimuth": {
+          "split": 41,
+          "unipotent": 1,
+          "nonsplit": 44
+        },
+        "newtonian": {
+          "split": 43,
+          "nonsplit": 43
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -2,
+      "kerr_half_spin_projective_points": 92
+    },
+    "97": {
+      "schwarzschild_trace": 18,
+      "schwarzschild_projective_points": 80,
+      "quartic_jacobi_sum": [
+        -9,
+        -4
+      ],
+      "frobenius_residue_order": 16,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 56,
+          "split": 37,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 48,
+          "split": 45,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 48,
+          "split": 45,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 46,
+          "nonsplit": 48
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 1,
+      "kerr_half_spin_projective_points": 97
+    },
+    "101": {
+      "schwarzschild_trace": 2,
+      "schwarzschild_projective_points": 100,
+      "quartic_jacobi_sum": [
+        -1,
+        -10
+      ],
+      "frobenius_residue_order": 100,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 49,
+          "unipotent": 1,
+          "split": 48
+        },
+        "killing": {
+          "split": 48,
+          "nonsplit": 49,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 48,
+          "nonsplit": 49,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 50,
+          "nonsplit": 48
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 6,
+      "kerr_half_spin_projective_points": 96
+    },
+    "103": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 104,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 50,
+          "nonsplit": 49,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 49,
+          "split": 50,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 50,
+          "split": 49,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 50,
+          "split": 50
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 0,
+      "kerr_half_spin_projective_points": 104
+    },
+    "107": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 108,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 52,
+          "split": 51,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 52,
+          "split": 51,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 51,
+          "unipotent": 1,
+          "split": 52
+        },
+        "newtonian": {
+          "nonsplit": 52,
+          "split": 52
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -8,
+      "kerr_half_spin_projective_points": 116
+    },
+    "109": {
+      "schwarzschild_trace": 6,
+      "schwarzschild_projective_points": 104,
+      "quartic_jacobi_sum": [
+        3,
+        10
+      ],
+      "frobenius_residue_order": 108,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 55,
+          "unipotent": 1,
+          "split": 50
+        },
+        "killing": {
+          "split": 52,
+          "nonsplit": 53,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 52,
+          "nonsplit": 53,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 53,
+          "nonsplit": 53
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -1,
+      "kerr_half_spin_projective_points": 111,
+      "radius_rows": {
+        "1": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "4": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "5": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "6": {
+          "proper": "unipotent",
+          "killing": "unipotent",
+          "azimuth": "unipotent",
+          "newtonian": "nonsplit"
+        },
+        "7": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "8": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "9": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "10": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "11": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "12": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "13": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "14": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "15": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "16": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "17": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "18": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "19": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "20": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "21": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "22": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "23": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "24": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "25": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "26": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "27": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "28": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "29": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "30": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "31": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "32": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "33": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "34": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "35": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "36": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "37": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "38": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "39": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "40": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "41": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "42": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "43": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "44": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "45": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "46": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "47": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "48": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "49": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "50": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "51": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "52": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "53": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "54": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "55": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "56": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "57": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "58": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "59": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "60": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "61": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "62": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "63": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "64": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "65": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "66": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "67": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "68": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "69": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "70": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "71": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "72": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "73": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "74": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "75": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "76": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "77": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "78": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "79": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "80": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "81": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "82": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "83": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "84": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "85": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "86": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "87": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "88": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "89": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "90": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "91": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "92": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "93": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "94": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "95": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "96": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "97": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "98": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "99": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "100": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "101": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "102": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "103": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "nonsplit",
+          "newtonian": "nonsplit"
+        },
+        "104": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "105": {
+          "proper": "nonsplit",
+          "killing": "nonsplit",
+          "azimuth": "nonsplit",
+          "newtonian": "split"
+        },
+        "106": {
+          "proper": "nonsplit",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        },
+        "107": {
+          "proper": "split",
+          "killing": "nonsplit",
+          "azimuth": "split",
+          "newtonian": "nonsplit"
+        },
+        "108": {
+          "proper": "split",
+          "killing": "split",
+          "azimuth": "split",
+          "newtonian": "split"
+        }
+      },
+      "proper_square_class_polynomial": [
+        0,
+        99,
+        101,
+        0,
+        8,
+        10,
+        0,
+        81,
+        29,
+        56,
+        47,
+        105,
+        6,
+        71,
+        76,
+        15,
+        100,
+        107,
+        30,
+        81,
+        36,
+        107,
+        70,
+        28,
+        84,
+        14,
+        30,
+        17,
+        78,
+        98,
+        71,
+        100,
+        70,
+        84,
+        27,
+        2,
+        3,
+        24,
+        59,
+        102,
+        38,
+        79,
+        1,
+        16,
+        9,
+        83,
+        14,
+        14,
+        77,
+        88,
+        41,
+        39,
+        76,
+        37,
+        25,
+        34,
+        58,
+        91,
+        18,
+        51,
+        75,
+        84,
+        72,
+        33,
+        70,
+        68,
+        21,
+        32,
+        95,
+        95,
+        26,
+        100,
+        93,
+        108,
+        30,
+        71,
+        7,
+        50,
+        85,
+        106,
+        107,
+        82,
+        25,
+        39,
+        9,
+        38,
+        11,
+        31,
+        92,
+        79,
+        95,
+        25,
+        81,
+        39,
+        2,
+        73,
+        28,
+        79,
+        2,
+        9,
+        94,
+        33,
+        38,
+        103,
+        4,
+        62,
+        53,
+        80,
+        28
+      ],
+      "kerr_quartic_character_rows": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        0,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "113": {
+      "schwarzschild_trace": 14,
+      "schwarzschild_projective_points": 100,
+      "quartic_jacobi_sum": [
+        7,
+        8
+      ],
+      "frobenius_residue_order": 28,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 62,
+          "split": 47,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 54,
+          "split": 55,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 56,
+          "split": 53,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 55,
+          "nonsplit": 55
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -16,
+      "kerr_half_spin_projective_points": 130
+    },
+    "127": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 128,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 62,
+          "nonsplit": 61,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 61,
+          "split": 62,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 62,
+          "split": 61,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 62,
+          "split": 62
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -1,
+      "kerr_half_spin_projective_points": 129
+    },
+    "131": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 132,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 63,
+          "nonsplit": 64,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 63,
+          "nonsplit": 64,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 64,
+          "nonsplit": 63,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 64,
+          "split": 64
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -10,
+      "kerr_half_spin_projective_points": 142
+    },
+    "137": {
+      "schwarzschild_trace": 22,
+      "schwarzschild_projective_points": 116,
+      "quartic_jacobi_sum": [
+        11,
+        4
+      ],
+      "frobenius_residue_order": 34,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 78,
+          "split": 55,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 66,
+          "split": 67,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 68,
+          "split": 65,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 67,
+          "nonsplit": 67
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 0,
+      "kerr_half_spin_projective_points": 138
+    },
+    "139": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 140,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 67,
+          "nonsplit": 68,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 67,
+          "nonsplit": 68,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 68,
+          "nonsplit": 67,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 69,
+          "split": 67
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 11,
+      "kerr_half_spin_projective_points": 129
+    },
+    "149": {
+      "schwarzschild_trace": -14,
+      "schwarzschild_projective_points": 164,
+      "quartic_jacobi_sum": [
+        7,
+        -10
+      ],
+      "frobenius_residue_order": 148,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 65,
+          "unipotent": 1,
+          "split": 80
+        },
+        "killing": {
+          "split": 72,
+          "nonsplit": 73,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 72,
+          "nonsplit": 73,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 74,
+          "nonsplit": 72
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -24,
+      "kerr_half_spin_projective_points": 174
+    },
+    "151": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 152,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 73,
+          "split": 74,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 74,
+          "unipotent": 1,
+          "nonsplit": 73
+        },
+        "azimuth": {
+          "split": 73,
+          "unipotent": 1,
+          "nonsplit": 74
+        },
+        "newtonian": {
+          "nonsplit": 74,
+          "split": 74
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 0,
+      "kerr_half_spin_projective_points": 152
+    },
+    "157": {
+      "schwarzschild_trace": 22,
+      "schwarzschild_projective_points": 136,
+      "quartic_jacobi_sum": [
+        11,
+        6
+      ],
+      "frobenius_residue_order": 12,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 66,
+          "nonsplit": 87,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 77,
+          "split": 76,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 77,
+          "unipotent": 1,
+          "split": 76
+        },
+        "newtonian": {
+          "split": 77,
+          "nonsplit": 77
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -7,
+      "kerr_half_spin_projective_points": 165
+    },
+    "163": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 164,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 80,
+          "split": 79,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 80,
+          "split": 79,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 79,
+          "unipotent": 1,
+          "split": 80
+        },
+        "newtonian": {
+          "nonsplit": 81,
+          "split": 79
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 19,
+      "kerr_half_spin_projective_points": 145
+    },
+    "167": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 168,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 82,
+          "nonsplit": 81,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 83,
+          "split": 80,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 82,
+          "split": 81,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 81,
+          "split": 83
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -14,
+      "kerr_half_spin_projective_points": 182
+    },
+    "173": {
+      "schwarzschild_trace": 26,
+      "schwarzschild_projective_points": 148,
+      "quartic_jacobi_sum": [
+        -13,
+        -2
+      ],
+      "frobenius_residue_order": 172,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 72,
+          "nonsplit": 97,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 85,
+          "split": 84,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 85,
+          "unipotent": 1,
+          "split": 84
+        },
+        "newtonian": {
+          "split": 86,
+          "nonsplit": 84
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -12,
+      "kerr_half_spin_projective_points": 186
+    },
+    "179": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 180,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 87,
+          "nonsplit": 88,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 87,
+          "nonsplit": 88,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 88,
+          "nonsplit": 87,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 88,
+          "split": 88
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -6,
+      "kerr_half_spin_projective_points": 186
+    },
+    "181": {
+      "schwarzschild_trace": -18,
+      "schwarzschild_projective_points": 200,
+      "quartic_jacobi_sum": [
+        -9,
+        -10
+      ],
+      "frobenius_residue_order": 180,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 79,
+          "unipotent": 1,
+          "split": 98
+        },
+        "killing": {
+          "split": 88,
+          "nonsplit": 89,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 88,
+          "nonsplit": 89,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 89,
+          "nonsplit": 89
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 11,
+      "kerr_half_spin_projective_points": 171
+    },
+    "191": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 192,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 93,
+          "split": 94,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 92,
+          "unipotent": 1,
+          "nonsplit": 95
+        },
+        "azimuth": {
+          "split": 93,
+          "unipotent": 1,
+          "nonsplit": 94
+        },
+        "newtonian": {
+          "nonsplit": 93,
+          "split": 95
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 18,
+      "kerr_half_spin_projective_points": 174
+    },
+    "193": {
+      "schwarzschild_trace": -14,
+      "schwarzschild_projective_points": 208,
+      "quartic_jacobi_sum": [
+        7,
+        12
+      ],
+      "frobenius_residue_order": 32,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 88,
+          "split": 101,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 96,
+          "split": 93,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 96,
+          "split": 93,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 94,
+          "nonsplit": 96
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -18,
+      "kerr_half_spin_projective_points": 212
+    },
+    "197": {
+      "schwarzschild_trace": 2,
+      "schwarzschild_projective_points": 196,
+      "quartic_jacobi_sum": [
+        -1,
+        14
+      ],
+      "frobenius_residue_order": 196,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 96,
+          "nonsplit": 97,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 97,
+          "split": 96,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 97,
+          "unipotent": 1,
+          "split": 96
+        },
+        "newtonian": {
+          "split": 98,
+          "nonsplit": 96
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 26,
+      "kerr_half_spin_projective_points": 172
+    },
+    "199": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 200,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 97,
+          "split": 98,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 98,
+          "unipotent": 1,
+          "nonsplit": 97
+        },
+        "azimuth": {
+          "split": 97,
+          "unipotent": 1,
+          "nonsplit": 98
+        },
+        "newtonian": {
+          "nonsplit": 98,
+          "split": 98
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -25,
+      "kerr_half_spin_projective_points": 225
+    },
+    "211": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 212,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 103,
+          "nonsplit": 104,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 103,
+          "nonsplit": 104,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 104,
+          "nonsplit": 103,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 105,
+          "split": 103
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 25,
+      "kerr_half_spin_projective_points": 187
+    },
+    "223": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 224,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 110,
+          "nonsplit": 109,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 109,
+          "split": 110,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 110,
+          "split": 109,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 110,
+          "split": 110
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 19,
+      "kerr_half_spin_projective_points": 205
+    },
+    "227": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 228,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 112,
+          "split": 111,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 112,
+          "split": 111,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 111,
+          "unipotent": 1,
+          "split": 112
+        },
+        "newtonian": {
+          "nonsplit": 112,
+          "split": 112
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -18,
+      "kerr_half_spin_projective_points": 246
+    },
+    "229": {
+      "schwarzschild_trace": 30,
+      "schwarzschild_projective_points": 200,
+      "quartic_jacobi_sum": [
+        15,
+        -2
+      ],
+      "frobenius_residue_order": 76,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 127,
+          "unipotent": 1,
+          "split": 98
+        },
+        "killing": {
+          "split": 112,
+          "nonsplit": 113,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 112,
+          "nonsplit": 113,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 113,
+          "nonsplit": 113
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -1,
+      "kerr_half_spin_projective_points": 231
+    },
+    "233": {
+      "schwarzschild_trace": -26,
+      "schwarzschild_projective_points": 260,
+      "quartic_jacobi_sum": [
+        -13,
+        -8
+      ],
+      "frobenius_residue_order": 116,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 102,
+          "split": 127,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 114,
+          "split": 115,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 116,
+          "split": 113,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 115,
+          "nonsplit": 115
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 18,
+      "kerr_half_spin_projective_points": 216
+    },
+    "239": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 240,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 117,
+          "split": 118,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 116,
+          "unipotent": 1,
+          "nonsplit": 119
+        },
+        "azimuth": {
+          "split": 117,
+          "unipotent": 1,
+          "nonsplit": 118
+        },
+        "newtonian": {
+          "nonsplit": 117,
+          "split": 119
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -12,
+      "kerr_half_spin_projective_points": 252
+    },
+    "241": {
+      "schwarzschild_trace": -30,
+      "schwarzschild_projective_points": 272,
+      "quartic_jacobi_sum": [
+        15,
+        4
+      ],
+      "frobenius_residue_order": 8,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "split": 133,
+          "unipotent": 1,
+          "nonsplit": 104
+        },
+        "killing": {
+          "split": 117,
+          "unipotent": 1,
+          "nonsplit": 120
+        },
+        "azimuth": {
+          "split": 117,
+          "unipotent": 1,
+          "nonsplit": 120
+        },
+        "newtonian": {
+          "split": 118,
+          "nonsplit": 120
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -23,
+      "kerr_half_spin_projective_points": 265
+    },
+    "251": {
+      "schwarzschild_trace": 0,
+      "schwarzschild_projective_points": 252,
+      "quartic_jacobi_sum": null,
+      "frobenius_residue_order": null,
+      "frobenius_order_grows_at_second_digit": null,
+      "clock_counts": {
+        "proper": {
+          "split": 123,
+          "nonsplit": 124,
+          "unipotent": 1
+        },
+        "killing": {
+          "split": 123,
+          "nonsplit": 124,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 124,
+          "nonsplit": 123,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "nonsplit": 124,
+          "split": 124
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -24,
+      "kerr_half_spin_projective_points": 276
+    },
+    "257": {
+      "schwarzschild_trace": -2,
+      "schwarzschild_projective_points": 260,
+      "quartic_jacobi_sum": [
+        -1,
+        16
+      ],
+      "frobenius_residue_order": 16,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 126,
+          "split": 127,
+          "unipotent": 1
+        },
+        "killing": {
+          "nonsplit": 126,
+          "split": 127,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "nonsplit": 128,
+          "split": 125,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 127,
+          "nonsplit": 127
+        }
+      },
+      "kerr_half_spin_azimuth_trace": 8,
+      "kerr_half_spin_projective_points": 250
+    },
+    "7741": {
+      "schwarzschild_trace": 150,
+      "schwarzschild_projective_points": 7592,
+      "quartic_jacobi_sum": [
+        75,
+        -46
+      ],
+      "frobenius_residue_order": 7740,
+      "frobenius_order_grows_at_second_digit": true,
+      "clock_counts": {
+        "proper": {
+          "nonsplit": 3943,
+          "unipotent": 1,
+          "split": 3794
+        },
+        "killing": {
+          "split": 3868,
+          "nonsplit": 3869,
+          "unipotent": 1
+        },
+        "azimuth": {
+          "split": 3868,
+          "nonsplit": 3869,
+          "unipotent": 1
+        },
+        "newtonian": {
+          "split": 3869,
+          "nonsplit": 3869
+        }
+      },
+      "kerr_half_spin_azimuth_trace": -25,
+      "kerr_half_spin_projective_points": 7767
+    }
+  },
+  "frobenius_tower": {
+    "levels": [
+      {
+        "digits": 1,
+        "i": 33,
+        "unit_root": 6,
+        "other_root": 0,
+        "unit_root_order": 108,
+        "hasse_coefficients": [
+          6,
+          1
+        ],
+        "hasse_ratio": 6
+      },
+      {
+        "digits": 2,
+        "i": 6137,
+        "unit_root": 1968,
+        "other_root": 9919,
+        "unit_root_order": 11772,
+        "hasse_coefficients": [
+          8647,
+          9380
+        ],
+        "hasse_ratio": 1968
+      },
+      {
+        "digits": 3,
+        "i": 1122951,
+        "unit_root": 869281,
+        "other_root": 425754,
+        "unit_root_order": 1283148,
+        "hasse_coefficients": [
+          27466,
+          174981
+        ],
+        "hasse_ratio": 869281
+      },
+      {
+        "digits": 4,
+        "i": 100840184,
+        "unit_root": 20294716,
+        "other_root": 120863451,
+        "unit_root_order": 139863132
+      },
+      {
+        "digits": 5,
+        "i": 12805074674,
+        "unit_root": 4960830351,
+        "other_root": 10425409204,
+        "unit_root_order": 15245081388
+      },
+      {
+        "digits": 6,
+        "i": 1505270310927,
+        "unit_root": 1635902222545,
+        "other_root": 41197888302,
+        "unit_root_order": 1661713871292
+      }
+    ],
+    "quadratic_field_points": 12064,
+    "first_principal_unit_digit": 56
+  },
+  "transfer_algorithms": {
+    "midpoint_step": "2",
+    "midpoint_entries_diagonal_upper_lower": [
+      "3/2",
+      "5/2",
+      "1/2"
+    ],
+    "verlet_trace": "14/5",
+    "prime_controls": {
+      "101": {
+        "golden_period": 25,
+        "cayley": "split",
+        "verlet": "split"
+      },
+      "107": {
+        "golden_period": 36,
+        "cayley": "nonsplit",
+        "verlet": "nonsplit"
+      },
+      "109": {
+        "golden_period": 54,
+        "cayley": "split",
+        "verlet": "nonsplit"
+      },
+      "113": {
+        "golden_period": 38,
+        "cayley": "nonsplit",
+        "verlet": "nonsplit"
+      },
+      "149": {
+        "golden_period": 74,
+        "cayley": "split",
+        "verlet": "split"
+      },
+      "7741": {
+        "golden_period": 3870,
+        "cayley": "split",
+        "verlet": "nonsplit"
+      }
+    },
+    "three_clocks_at_step_one": {
+      "nonsplit": {
+        "radius": 4,
+        "azimuth_slope": "1/2",
+        "step": 1,
+        "first_period": 110,
+        "first_period_power_mod_p2": [
+          1,
+          327
+        ],
+        "sixth_period": 1692486350390
+      },
+      "unipotent": {
+        "radius": 6,
+        "azimuth_slope": "0",
+        "step": 1,
+        "first_period": 109,
+        "first_period_power_mod_p2": [
+          1,
+          109
+        ],
+        "sixth_period": 1677100110841
+      },
+      "split": {
+        "radius": 8,
+        "azimuth_slope": "-1/4",
+        "step": 1,
+        "first_period": 108,
+        "first_period_power_mod_p2": [
+          1,
+          8175
+        ],
+        "sixth_period": 1661713871292
+      }
+    },
+    "continuous_calibrated_step": 2.15204470482002,
+    "native_reads": [
+      {
+        "dose_per_azimuth": 0.0001,
+        "per_step": {
+          "1": {
+            "measured": 2.5000000037067593,
+            "forecast": 2.5,
+            "error": 3.7067593439132906e-09,
+            "first_integral_residual": 1.1102230246251565e-16
+          },
+          "2": {
+            "measured": 7.500000013376251,
+            "forecast": 7.5,
+            "error": 1.337625121777819e-08,
+            "first_integral_residual": 3.3306690738754696e-16
+          }
+        }
+      },
+      {
+        "dose_per_azimuth": 1e-05,
+        "per_step": {
+          "1": {
+            "measured": 2.49999999808459,
+            "forecast": 2.5,
+            "error": -1.915410052788502e-09,
+            "first_integral_residual": 3.3306690738754696e-16
+          },
+          "2": {
+            "measured": 7.499999989946104,
+            "forecast": 7.5,
+            "error": -1.0053896382089533e-08,
+            "first_integral_residual": 2.220446049250313e-16
+          }
+        }
+      },
+      {
+        "dose_per_azimuth": 1e-06,
+        "per_step": {
+          "1": {
+            "measured": 2.4999999976849097,
+            "forecast": 2.5,
+            "error": -2.3150903416535584e-09,
+            "first_integral_residual": 1.1102230246251565e-16
+          },
+          "2": {
+            "measured": 7.499999884696962,
+            "forecast": 7.5,
+            "error": -1.1530303822837595e-07,
+            "first_integral_residual": 2.220446049250313e-16
+          }
+        }
+      }
+    ]
+  },
+  "golden_orbit_reads": {
+    "initial_radial_state": [
+      17,
+      29
+    ],
+    "levels": [
+      {
+        "digits": 1,
+        "gap": 1,
+        "multiplier": 12,
+        "cycle": 54,
+        "radius_reads": [
+          17,
+          98
+        ],
+        "velocity_pivot": 57,
+        "velocity_representative": 29,
+        "velocity_step": 109,
+        "velocity_count": 1,
+        "golden_split_solver_count": 1,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 59
+      },
+      {
+        "digits": 1,
+        "gap": 27,
+        "multiplier": 108,
+        "cycle": 54,
+        "radius_reads": [
+          17,
+          92
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 11
+      },
+      {
+        "digits": 1,
+        "gap": 54,
+        "multiplier": 1,
+        "cycle": 54,
+        "radius_reads": [
+          17,
+          17
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 98
+      },
+      {
+        "digits": 1,
+        "gap": 2943,
+        "multiplier": 108,
+        "cycle": 54,
+        "radius_reads": [
+          17,
+          92
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 11
+      },
+      {
+        "digits": 2,
+        "gap": 1,
+        "multiplier": 9059,
+        "cycle": 5886,
+        "radius_reads": [
+          17,
+          98
+        ],
+        "velocity_pivot": 5943,
+        "velocity_representative": 29,
+        "velocity_step": 11881,
+        "velocity_count": 1,
+        "golden_split_solver_count": 1,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 277
+      },
+      {
+        "digits": 2,
+        "gap": 27,
+        "multiplier": 2942,
+        "cycle": 5886,
+        "radius_reads": [
+          17,
+          10120
+        ],
+        "velocity_pivot": 2398,
+        "velocity_representative": 29,
+        "velocity_step": 109,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 5788
+      },
+      {
+        "digits": 2,
+        "gap": 54,
+        "multiplier": 5996,
+        "cycle": 5886,
+        "radius_reads": [
+          17,
+          3505
+        ],
+        "velocity_pivot": 7085,
+        "velocity_representative": 29,
+        "velocity_step": 109,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 207
+      },
+      {
+        "digits": 2,
+        "gap": 2943,
+        "multiplier": 11880,
+        "cycle": 5886,
+        "radius_reads": [
+          17,
+          11864
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 11881,
+        "golden_split_solver_count": 141158161,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 11783
+      },
+      {
+        "digits": 2,
+        "gap": 5886,
+        "multiplier": 1,
+        "cycle": 5886,
+        "radius_reads": [
+          17,
+          17
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 11881,
+        "golden_split_solver_count": 141158161,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 98
+      },
+      {
+        "digits": 3,
+        "gap": 1,
+        "multiplier": 1220921,
+        "cycle": 641574,
+        "radius_reads": [
+          17,
+          98
+        ],
+        "velocity_pivot": 647517,
+        "velocity_representative": 29,
+        "velocity_step": 1295029,
+        "velocity_count": 1,
+        "golden_split_solver_count": 1,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 277
+      },
+      {
+        "digits": 3,
+        "gap": 27,
+        "multiplier": 501944,
+        "cycle": 641574,
+        "radius_reads": [
+          17,
+          223978
+        ],
+        "velocity_pivot": 1273665,
+        "velocity_representative": 29,
+        "velocity_step": 11881,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 552314
+      },
+      {
+        "digits": 3,
+        "gap": 54,
+        "multiplier": 1182215,
+        "cycle": 641574,
+        "radius_reads": [
+          17,
+          454983
+        ],
+        "velocity_pivot": 42728,
+        "velocity_representative": 29,
+        "velocity_step": 11881,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 748710
+      },
+      {
+        "digits": 3,
+        "gap": 2943,
+        "multiplier": 320786,
+        "cycle": 641574,
+        "radius_reads": [
+          17,
+          1104916
+        ],
+        "velocity_pivot": 261382,
+        "velocity_representative": 29,
+        "velocity_step": 109,
+        "velocity_count": 11881,
+        "golden_split_solver_count": 141158161,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 641476
+      },
+      {
+        "digits": 3,
+        "gap": 320787,
+        "multiplier": 1295028,
+        "cycle": 641574,
+        "radius_reads": [
+          17,
+          1295012
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 1295029,
+        "golden_split_solver_count": 1677100110841,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 1294931
+      },
+      {
+        "digits": 3,
+        "gap": 641574,
+        "multiplier": 1,
+        "cycle": 641574,
+        "radius_reads": [
+          17,
+          17
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 1295029,
+        "golden_split_solver_count": 1677100110841,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 98
+      },
+      {
+        "digits": 4,
+        "gap": 1,
+        "multiplier": 54317110,
+        "cycle": 69931566,
+        "radius_reads": [
+          17,
+          98
+        ],
+        "velocity_pivot": 70579083,
+        "velocity_representative": 29,
+        "velocity_step": 141158161,
+        "velocity_count": 1,
+        "golden_split_solver_count": 1,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 277
+      },
+      {
+        "digits": 4,
+        "gap": 27,
+        "multiplier": 105399293,
+        "cycle": 69931566,
+        "radius_reads": [
+          17,
+          62385370
+        ],
+        "velocity_pivot": 120416333,
+        "velocity_representative": 29,
+        "velocity_step": 1295029,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 66598793
+      },
+      {
+        "digits": 4,
+        "gap": 54,
+        "multiplier": 52983375,
+        "cycle": 69931566,
+        "radius_reads": [
+          17,
+          101467245
+        ],
+        "velocity_pivot": 22058221,
+        "velocity_representative": 29,
+        "velocity_step": 1295029,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 95285827
+      },
+      {
+        "digits": 4,
+        "gap": 2943,
+        "multiplier": 32696511,
+        "cycle": 69931566,
+        "radius_reads": [
+          17,
+          73626540
+        ],
+        "velocity_pivot": 138829485,
+        "velocity_representative": 29,
+        "velocity_step": 11881,
+        "velocity_count": 11881,
+        "golden_split_solver_count": 141158161,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 20066911
+      },
+      {
+        "digits": 4,
+        "gap": 34965783,
+        "multiplier": 141158160,
+        "cycle": 69931566,
+        "radius_reads": [
+          17,
+          141158144
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 141158161,
+        "golden_split_solver_count": 19925626416901921,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 141158063
+      },
+      {
+        "digits": 4,
+        "gap": 69931566,
+        "multiplier": 1,
+        "cycle": 69931566,
+        "radius_reads": [
+          17,
+          17
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 141158161,
+        "golden_split_solver_count": 19925626416901921,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 98
+      },
+      {
+        "digits": 5,
+        "gap": 1,
+        "multiplier": 11488128151,
+        "cycle": 7622540694,
+        "radius_reads": [
+          17,
+          98
+        ],
+        "velocity_pivot": 7693119777,
+        "velocity_representative": 29,
+        "velocity_step": 15386239549,
+        "velocity_count": 1,
+        "golden_split_solver_count": 1,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 277
+      },
+      {
+        "digits": 5,
+        "gap": 27,
+        "multiplier": 1516980903,
+        "cycle": 7622540694,
+        "radius_reads": [
+          17,
+          909334336
+        ],
+        "velocity_pivot": 261574494,
+        "velocity_representative": 29,
+        "velocity_step": 141158161,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 3172078335
+      },
+      {
+        "digits": 5,
+        "gap": 54,
+        "multiplier": 4711202688,
+        "cycle": 7622540694,
+        "radius_reads": [
+          17,
+          12664543574
+        ],
+        "velocity_pivot": 7926915237,
+        "velocity_representative": 29,
+        "velocity_step": 141158161,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 2636132725
+      },
+      {
+        "digits": 5,
+        "gap": 2943,
+        "multiplier": 456170994,
+        "cycle": 7622540694,
+        "radius_reads": [
+          17,
+          3461422404
+        ],
+        "velocity_pivot": 5079365120,
+        "velocity_representative": 29,
+        "velocity_step": 1295029,
+        "velocity_count": 11881,
+        "golden_split_solver_count": 141158161,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 6936816800
+      },
+      {
+        "digits": 5,
+        "gap": 3811270347,
+        "multiplier": 15386239548,
+        "cycle": 7622540694,
+        "radius_reads": [
+          17,
+          15386239532
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 15386239549,
+        "golden_split_solver_count": 236736367459211723401,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 15386239451
+      },
+      {
+        "digits": 5,
+        "gap": 7622540694,
+        "multiplier": 1,
+        "cycle": 7622540694,
+        "radius_reads": [
+          17,
+          17
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 15386239549,
+        "golden_split_solver_count": 236736367459211723401,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 98
+      },
+      {
+        "digits": 6,
+        "gap": 1,
+        "multiplier": 1473180885306,
+        "cycle": 830856935646,
+        "radius_reads": [
+          17,
+          98
+        ],
+        "velocity_pivot": 838550055423,
+        "velocity_representative": 29,
+        "velocity_step": 1677100110841,
+        "velocity_count": 1,
+        "golden_split_solver_count": 1,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 277
+      },
+      {
+        "digits": 6,
+        "gap": 27,
+        "multiplier": 1401664779862,
+        "cycle": 830856935646,
+        "radius_reads": [
+          17,
+          1185649779609
+        ],
+        "velocity_pivot": 215668928180,
+        "velocity_representative": 29,
+        "velocity_step": 15386239549,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 541690462550
+      },
+      {
+        "digits": 6,
+        "gap": 54,
+        "multiplier": 373980951864,
+        "cycle": 830856935646,
+        "radius_reads": [
+          17,
+          874293958318
+        ],
+        "velocity_pivot": 777238892687,
+        "velocity_representative": 29,
+        "velocity_step": 15386239549,
+        "velocity_count": 109,
+        "golden_split_solver_count": 11881,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 756561870626
+      },
+      {
+        "digits": 6,
+        "gap": 2943,
+        "multiplier": 385112159719,
+        "cycle": 830856935646,
+        "radius_reads": [
+          17,
+          588138525266
+        ],
+        "velocity_pivot": 1020571175354,
+        "velocity_representative": 29,
+        "velocity_step": 141158161,
+        "velocity_count": 11881,
+        "golden_split_solver_count": 141158161,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 1268608459818
+      },
+      {
+        "digits": 6,
+        "gap": 415428467823,
+        "multiplier": 1677100110840,
+        "cycle": 830856935646,
+        "radius_reads": [
+          17,
+          1677100110824
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 1677100110841,
+        "golden_split_solver_count": 2812664781782894485727281,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 1677100110743
+      },
+      {
+        "digits": 6,
+        "gap": 830856935646,
+        "multiplier": 1,
+        "cycle": 830856935646,
+        "radius_reads": [
+          17,
+          17
+        ],
+        "velocity_pivot": 0,
+        "velocity_representative": 0,
+        "velocity_step": 1,
+        "velocity_count": 1677100110841,
+        "golden_split_solver_count": 2812664781782894485727281,
+        "adjacent_velocity_count": 1,
+        "adjacent_read": 98
+      }
+    ]
+  },
+  "light_cone": {
+    "101": {
+      "projective_charts": [
+        10302,
+        100,
+        2,
+        0
+      ],
+      "one_digit": 10404,
+      "two_digits": 106131204
+    },
+    "107": {
+      "projective_charts": [
+        11342,
+        108,
+        0,
+        0
+      ],
+      "one_digit": 11450,
+      "two_digits": 131091050
+    },
+    "109": {
+      "projective_charts": [
+        11990,
+        108,
+        2,
+        0
+      ],
+      "one_digit": 12100,
+      "two_digits": 143760100
+    },
+    "113": {
+      "projective_charts": [
+        12882,
+        112,
+        2,
+        0
+      ],
+      "one_digit": 12996,
+      "two_digits": 165945924
+    }
+  },
+  "holonomy": {
+    "107": [
+      {
+        "digits": 1,
+        "width": "107/10000",
+        "rapidity": "10711449/125535572450",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 2,
+        "width": "107/10000",
+        "rapidity": "10711449/125535572450",
+        "rapidity_residue": 7490,
+        "cayley_gain": 7491,
+        "p_adic_gain": 7491,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 3,
+        "width": "107/10000",
+        "rapidity": "10711449/125535572450",
+        "rapidity_residue": 614287,
+        "cayley_gain": 488349,
+        "p_adic_gain": 488349,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 4,
+        "width": "107/10000",
+        "rapidity": "10711449/125535572450",
+        "rapidity_residue": 67991652,
+        "cayley_gain": 105842047,
+        "p_adic_gain": 44589897,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 1,
+        "width": "11449/1000000",
+        "rapidity": "114621079601/1255731053980050",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 2,
+        "width": "11449/1000000",
+        "rapidity": "114621079601/1255731053980050",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 3,
+        "width": "11449/1000000",
+        "rapidity": "114621079601/1255731053980050",
+        "rapidity_residue": 1110553,
+        "cayley_gain": 1110554,
+        "p_adic_gain": 1110554,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 4,
+        "width": "11449/1000000",
+        "rapidity": "114621079601/1255731053980050",
+        "rapidity_residue": 77063219,
+        "cayley_gain": 77063220,
+        "p_adic_gain": 77063220,
+        "rindler_gain": 1
+      }
+    ],
+    "109": [
+      {
+        "digits": 1,
+        "width": "109/10000",
+        "rapidity": "10911881/125545594050",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 2,
+        "width": "109/10000",
+        "rapidity": "10911881/125545594050",
+        "rapidity_residue": 981,
+        "cayley_gain": 982,
+        "p_adic_gain": 982,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 3,
+        "width": "109/10000",
+        "rapidity": "10911881/125545594050",
+        "rapidity_residue": 808889,
+        "cayley_gain": 642556,
+        "p_adic_gain": 642556,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 4,
+        "width": "109/10000",
+        "rapidity": "10911881/125545594050",
+        "rapidity_residue": 33184614,
+        "cayley_gain": 109424992,
+        "p_adic_gain": 136620601,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 1,
+        "width": "11881/1000000",
+        "rapidity": "118951158161/1255947557908050",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 2,
+        "width": "11881/1000000",
+        "rapidity": "118951158161/1255947557908050",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 3,
+        "width": "11881/1000000",
+        "rapidity": "118951158161/1255947557908050",
+        "rapidity_residue": 1283148,
+        "cayley_gain": 1283149,
+        "p_adic_gain": 1283149,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 4,
+        "width": "11881/1000000",
+        "rapidity": "118951158161/1255947557908050",
+        "rapidity_residue": 141146280,
+        "cayley_gain": 141146281,
+        "p_adic_gain": 141146281,
+        "rindler_gain": 1
+      }
+    ],
+    "113": [
+      {
+        "digits": 1,
+        "width": "113/10000",
+        "rapidity": "11312769/125565638450",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 2,
+        "width": "113/10000",
+        "rapidity": "11312769/125565638450",
+        "rapidity_residue": 10622,
+        "cayley_gain": 10623,
+        "p_adic_gain": 10623,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 3,
+        "width": "113/10000",
+        "rapidity": "11312769/125565638450",
+        "rapidity_residue": 291540,
+        "cayley_gain": 432000,
+        "p_adic_gain": 432000,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 4,
+        "width": "113/10000",
+        "rapidity": "11312769/125565638450",
+        "rapidity_residue": 16163407,
+        "cayley_gain": 52376292,
+        "p_adic_gain": 75462644,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 1,
+        "width": "12769/1000000",
+        "rapidity": "127853047361/1256392652368050",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 2,
+        "width": "12769/1000000",
+        "rapidity": "127853047361/1256392652368050",
+        "rapidity_residue": 0,
+        "cayley_gain": 1,
+        "p_adic_gain": 1,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 3,
+        "width": "12769/1000000",
+        "rapidity": "127853047361/1256392652368050",
+        "rapidity_residue": 906599,
+        "cayley_gain": 906600,
+        "p_adic_gain": 906600,
+        "rindler_gain": 1
+      },
+      {
+        "digits": 4,
+        "width": "12769/1000000",
+        "rapidity": "127853047361/1256392652368050",
+        "rapidity_residue": 101909389,
+        "cayley_gain": 101909390,
+        "p_adic_gain": 101909390,
+        "rindler_gain": 1
+      }
+    ]
+  }
+}

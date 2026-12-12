@@ -1,0 +1,1128 @@
+{
+  "schema": "gaussian-and-golden-waves-v1",
+  "gaussian_shells": {
+    "13": {
+      "gaussian_pair": [
+        3,
+        -2
+      ],
+      "imaginary_residue": 5,
+      "schwarzschild_frobenius_trace": 6,
+      "directions": [
+        [
+          3,
+          -2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          -2,
+          3
+        ]
+      ],
+      "bins": [
+        0,
+        0,
+        6,
+        9
+      ],
+      "ranks": [
+        5,
+        7,
+        8
+      ],
+      "repair_point": [
+        "3/26",
+        "-1/13"
+      ],
+      "sampled_fields": [
+        {
+          "time": 0,
+          "max_maxwell_e_b": 0.0,
+          "max_heat_flux": 1.936382035092437e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -2.0
+        },
+        {
+          "time": 0.14285714285714285,
+          "max_maxwell_e_b": 1.5139244371207803e-15,
+          "max_heat_flux": 1.6786067916949139e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2469796037174672,
+          "shifted_heat_departure": -1.7337557995003632
+        },
+        {
+          "time": 0.25,
+          "max_maxwell_e_b": 1.936382035092437e-15,
+          "max_heat_flux": 1.5080558452553902e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2246467991473532e-16,
+          "shifted_heat_departure": -1.5576015661428098
+        },
+        {
+          "time": 0.5,
+          "max_maxwell_e_b": 2.3713840612023905e-31,
+          "max_heat_flux": 1.1744750732003073e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": 2.0,
+          "shifted_heat_departure": -1.2130613194252668
+        },
+        {
+          "time": 1,
+          "max_maxwell_e_b": 4.742768122404781e-31,
+          "max_heat_flux": 7.123551409642259e-16,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -0.7357588823428847
+        }
+      ]
+    },
+    "29": {
+      "gaussian_pair": [
+        -5,
+        -2
+      ],
+      "imaginary_residue": 17,
+      "schwarzschild_frobenius_trace": 10,
+      "directions": [
+        [
+          -5,
+          -2
+        ],
+        [
+          2,
+          -5
+        ],
+        [
+          -5,
+          2
+        ],
+        [
+          -2,
+          -5
+        ]
+      ],
+      "bins": [
+        0,
+        0,
+        19,
+        25
+      ],
+      "ranks": [
+        5,
+        7,
+        8
+      ],
+      "repair_point": [
+        "-5/58",
+        "-1/29"
+      ],
+      "sampled_fields": [
+        {
+          "time": 0,
+          "max_maxwell_e_b": 0.0,
+          "max_heat_flux": 4.3447033671249995e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -2.0
+        },
+        {
+          "time": 0.14285714285714285,
+          "max_maxwell_e_b": 3.3968258744031794e-15,
+          "max_heat_flux": 3.766327329930862e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2469796037174672,
+          "shifted_heat_departure": -1.7337557995003632
+        },
+        {
+          "time": 0.25,
+          "max_maxwell_e_b": 4.3447033671249995e-15,
+          "max_heat_flux": 3.3836583845299195e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2246467991473532e-16,
+          "shifted_heat_departure": -1.5576015661428098
+        },
+        {
+          "time": 0.5,
+          "max_maxwell_e_b": 5.320727071794359e-31,
+          "max_heat_flux": 2.635195799518026e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": 2.0,
+          "shifted_heat_departure": -1.2130613194252668
+        },
+        {
+          "time": 1,
+          "max_maxwell_e_b": 1.0641454143588719e-30,
+          "max_heat_flux": 1.5983270467536287e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -0.7357588823428847
+        }
+      ]
+    },
+    "101": {
+      "gaussian_pair": [
+        -1,
+        -10
+      ],
+      "imaginary_residue": 91,
+      "schwarzschild_frobenius_trace": 2,
+      "directions": [
+        [
+          -1,
+          -10
+        ],
+        [
+          10,
+          -1
+        ],
+        [
+          -1,
+          10
+        ],
+        [
+          -10,
+          -1
+        ]
+      ],
+      "bins": [
+        0,
+        0,
+        99,
+        81
+      ],
+      "ranks": [
+        5,
+        7,
+        8
+      ],
+      "repair_point": [
+        "-1/202",
+        "-5/101"
+      ],
+      "sampled_fields": [
+        {
+          "time": 0,
+          "max_maxwell_e_b": 0.0,
+          "max_heat_flux": 9.738954005850068e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -2.0
+        },
+        {
+          "time": 0.14285714285714285,
+          "max_maxwell_e_b": 7.614220848081717e-15,
+          "max_heat_flux": 8.442483994354925e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2469796037174672,
+          "shifted_heat_departure": -1.7337557995003632
+        },
+        {
+          "time": 0.25,
+          "max_maxwell_e_b": 9.738954005850068e-15,
+          "max_heat_flux": 7.584705006052429e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2246467991473532e-16,
+          "shifted_heat_departure": -1.5576015661428098
+        },
+        {
+          "time": 0.5,
+          "max_maxwell_e_b": 1.1926778850307579e-30,
+          "max_heat_flux": 5.906974198079235e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": 2.0,
+          "shifted_heat_departure": -1.2130613194252668
+        },
+        {
+          "time": 1,
+          "max_maxwell_e_b": 2.3853557700615157e-30,
+          "max_heat_flux": 3.582760957266503e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -0.7357588823428847
+        }
+      ]
+    },
+    "109": {
+      "gaussian_pair": [
+        3,
+        10
+      ],
+      "imaginary_residue": 33,
+      "schwarzschild_frobenius_trace": 6,
+      "directions": [
+        [
+          3,
+          10
+        ],
+        [
+          -10,
+          3
+        ],
+        [
+          3,
+          -10
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "bins": [
+        0,
+        0,
+        6,
+        20
+      ],
+      "ranks": [
+        5,
+        7,
+        8
+      ],
+      "repair_point": [
+        "3/218",
+        "5/109"
+      ],
+      "sampled_fields": [
+        {
+          "time": 0,
+          "max_maxwell_e_b": 0.0,
+          "max_heat_flux": 1.084325279104815e-14,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -2.0
+        },
+        {
+          "time": 0.14285714285714285,
+          "max_maxwell_e_b": 8.477596404400777e-15,
+          "max_heat_flux": 9.399776205964116e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2469796037174672,
+          "shifted_heat_departure": -1.7337557995003632
+        },
+        {
+          "time": 0.25,
+          "max_maxwell_e_b": 1.084325279104815e-14,
+          "max_heat_flux": 8.444733764709498e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2246467991473532e-16,
+          "shifted_heat_departure": -1.5576015661428098
+        },
+        {
+          "time": 0.5,
+          "max_maxwell_e_b": 1.3279154822902723e-30,
+          "max_heat_flux": 6.576765268785289e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": 2.0,
+          "shifted_heat_departure": -1.2130613194252668
+        },
+        {
+          "time": 1,
+          "max_maxwell_e_b": 2.6558309645805445e-30,
+          "max_heat_flux": 3.989009777251476e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -0.7357588823428847
+        }
+      ]
+    },
+    "113": {
+      "gaussian_pair": [
+        7,
+        8
+      ],
+      "imaginary_residue": 15,
+      "schwarzschild_frobenius_trace": 14,
+      "directions": [
+        [
+          7,
+          8
+        ],
+        [
+          -8,
+          7
+        ],
+        [
+          7,
+          -8
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "bins": [
+        0,
+        0,
+        14,
+        16
+      ],
+      "ranks": [
+        5,
+        7,
+        8
+      ],
+      "repair_point": [
+        "7/226",
+        "4/113"
+      ],
+      "sampled_fields": [
+        {
+          "time": 0,
+          "max_maxwell_e_b": 0.0,
+          "max_heat_flux": 1.2793120933581779e-14,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -2.0
+        },
+        {
+          "time": 0.14285714285714285,
+          "max_maxwell_e_b": 1.0002064704895026e-14,
+          "max_heat_flux": 1.1090073806153455e-14,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2469796037174672,
+          "shifted_heat_departure": -1.7337557995003632
+        },
+        {
+          "time": 0.25,
+          "max_maxwell_e_b": 1.2793120933581779e-14,
+          "max_heat_flux": 9.96329260100067e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2246467991473532e-16,
+          "shifted_heat_departure": -1.5576015661428098
+        },
+        {
+          "time": 0.5,
+          "max_maxwell_e_b": 1.5667054602415922e-30,
+          "max_heat_flux": 7.759420079628857e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": 2.0,
+          "shifted_heat_departure": -1.2130613194252668
+        },
+        {
+          "time": 1,
+          "max_maxwell_e_b": 3.1334109204831845e-30,
+          "max_heat_flux": 4.706326179884745e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -0.7357588823428847
+        }
+      ]
+    },
+    "149": {
+      "gaussian_pair": [
+        7,
+        -10
+      ],
+      "imaginary_residue": 44,
+      "schwarzschild_frobenius_trace": -14,
+      "directions": [
+        [
+          7,
+          -10
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          -10,
+          7
+        ]
+      ],
+      "bins": [
+        0,
+        0,
+        14,
+        129
+      ],
+      "ranks": [
+        5,
+        7,
+        8
+      ],
+      "repair_point": [
+        "7/298",
+        "-5/149"
+      ],
+      "sampled_fields": [
+        {
+          "time": 0,
+          "max_maxwell_e_b": 0.0,
+          "max_heat_flux": 1.533482981960566e-14,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -2.0
+        },
+        {
+          "time": 0.14285714285714285,
+          "max_maxwell_e_b": 1.198925273125724e-14,
+          "max_heat_flux": 1.3293425067046208e-14,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2469796037174672,
+          "shifted_heat_departure": -1.7337557995003632
+        },
+        {
+          "time": 0.25,
+          "max_maxwell_e_b": 1.533482981960566e-14,
+          "max_heat_flux": 1.1942777471775616e-14,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -1.2246467991473532e-16,
+          "shifted_heat_departure": -1.5576015661428098
+        },
+        {
+          "time": 0.5,
+          "max_maxwell_e_b": 1.8779750254049453e-30,
+          "max_heat_flux": 9.301044447066383e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": 2.0,
+          "shifted_heat_departure": -1.2130613194252668
+        },
+        {
+          "time": 1,
+          "max_maxwell_e_b": 3.7559500508098905e-30,
+          "max_heat_flux": 5.641368624495699e-15,
+          "max_temperature_departure": 0.0,
+          "shifted_e": -2.0,
+          "shifted_heat_departure": -0.7357588823428847
+        }
+      ]
+    }
+  },
+  "maxwell_and_lorenz": {
+    "maxwell_345_amplitude": {
+      "29": {
+        "square_class": 1,
+        "midpoint_pole": true
+      },
+      "79": {
+        "square_class": -1,
+        "period": 80,
+        "period_lifts_at_second_digit": true
+      },
+      "101": {
+        "square_class": 1,
+        "period": 20,
+        "period_lifts_at_second_digit": true
+      },
+      "107": {
+        "square_class": -1,
+        "period": 27,
+        "period_lifts_at_second_digit": true
+      },
+      "109": {
+        "square_class": 1,
+        "period": 27,
+        "period_lifts_at_second_digit": true
+      },
+      "113": {
+        "square_class": 1,
+        "period": 112,
+        "period_lifts_at_second_digit": true
+      },
+      "149": {
+        "square_class": 1,
+        "period": 37,
+        "period_lifts_at_second_digit": true
+      }
+    },
+    "lorenz_origin_trace_removed": {
+      "29": {
+        "square_class": -1,
+        "period": 15,
+        "period_lifts_at_second_digit": true
+      },
+      "79": {
+        "square_class": 1,
+        "midpoint_pole": true
+      },
+      "101": {
+        "square_class": -1,
+        "period": 34,
+        "period_lifts_at_second_digit": true
+      },
+      "107": {
+        "square_class": -1,
+        "period": 27,
+        "period_lifts_at_second_digit": true
+      },
+      "109": {
+        "square_class": -1,
+        "period": 110,
+        "period_lifts_at_second_digit": true
+      },
+      "113": {
+        "square_class": -1,
+        "period": 38,
+        "period_lifts_at_second_digit": true
+      },
+      "149": {
+        "square_class": 1,
+        "period": 74,
+        "period_lifts_at_second_digit": true
+      }
+    },
+    "lorenz_discriminant_and_fixed_point": {
+      "29": {
+        "discriminant": 12,
+        "discriminant_class": -1,
+        "equilibrium_x_squared": 14,
+        "equilibrium_class": -1
+      },
+      "79": {
+        "discriminant": 16,
+        "discriminant_class": 1,
+        "equilibrium_x_squared": 72,
+        "equilibrium_class": 1
+      },
+      "101": {
+        "discriminant": 90,
+        "discriminant_class": -1,
+        "equilibrium_x_squared": 72,
+        "equilibrium_class": -1
+      },
+      "107": {
+        "discriminant": 24,
+        "discriminant_class": -1,
+        "equilibrium_x_squared": 72,
+        "equilibrium_class": -1
+      },
+      "109": {
+        "discriminant": 2,
+        "discriminant_class": -1,
+        "equilibrium_x_squared": 72,
+        "equilibrium_class": -1
+      },
+      "113": {
+        "discriminant": 71,
+        "discriminant_class": -1,
+        "equilibrium_x_squared": 72,
+        "equilibrium_class": 1
+      },
+      "149": {
+        "discriminant": 9,
+        "discriminant_class": 1,
+        "equilibrium_x_squared": 72,
+        "equilibrium_class": -1
+      }
+    },
+    "lorenz_origin_real_rates": [
+      11.827723451163457,
+      -22.827723451163457,
+      -2.6666666666666665
+    ]
+  },
+  "maxwell_golden_clock": [
+    {
+      "digits": 1,
+      "mode": 7,
+      "golden_gain_to_power_10": 7,
+      "exponent_modulo_golden_period": 10
+    },
+    {
+      "digits": 2,
+      "mode": 3822,
+      "golden_gain_to_power_10": 11234,
+      "exponent_modulo_golden_period": 4006
+    },
+    {
+      "digits": 3,
+      "mode": 193918,
+      "golden_gain_to_power_10": 1128048,
+      "exponent_modulo_golden_period": 521974
+    },
+    {
+      "digits": 4,
+      "mode": 40339817,
+      "golden_gain_to_power_10": 20553483,
+      "exponent_modulo_golden_period": 21052342
+    },
+    {
+      "digits": 5,
+      "mode": 7239406028,
+      "golden_gain_to_power_10": 1290976932,
+      "exponent_modulo_golden_period": 4007151604
+    },
+    {
+      "digits": 6,
+      "mode": 1038117455811,
+      "golden_gain_to_power_10": 739830475284,
+      "exponent_modulo_golden_period": 110722721320
+    }
+  ],
+  "lorenz_replay": {
+    "lifted_origin": [
+      {
+        "digits": 1,
+        "discriminant_over_sqrt_2_multiplier": 1,
+        "trace_removed_residue_period": 110
+      },
+      {
+        "digits": 2,
+        "discriminant_over_sqrt_2_multiplier": 3271,
+        "trace_removed_residue_period": 11990
+      },
+      {
+        "digits": 3,
+        "discriminant_over_sqrt_2_multiplier": 157724,
+        "trace_removed_residue_period": 1306910
+      },
+      {
+        "digits": 4,
+        "discriminant_over_sqrt_2_multiplier": 89514725,
+        "trace_removed_residue_period": 142453190
+      },
+      {
+        "digits": 5,
+        "discriminant_over_sqrt_2_multiplier": 14628805308,
+        "trace_removed_residue_period": 15527397710
+      },
+      {
+        "digits": 6,
+        "discriminant_over_sqrt_2_multiplier": 1660956437051,
+        "trace_removed_residue_period": 1692486350390
+      }
+    ],
+    "nonlinear_timeseries_checkpoints": [
+      {
+        "time": 40,
+        "state": [
+          1.719906165819739,
+          -0.4231840912783493,
+          23.742085908917662
+        ],
+        "rates": [
+          0.9288851727959699,
+          -0.04763730329056086,
+          -14.547914534763951
+        ],
+        "divergence_error": 1.4081233956630967e-09
+      },
+      {
+        "time": 80,
+        "state": [
+          7.517615570000642,
+          -2.7726334700263267,
+          35.84447745857544
+        ],
+        "rates": [
+          0.9616467446536535,
+          -0.03225677035674594,
+          -14.5960566361064
+        ],
+        "divergence_error": 4.857172442029878e-09
+      },
+      {
+        "time": 140,
+        "state": [
+          3.361705943664845,
+          6.470115659868226,
+          7.98062532106585
+        ],
+        "rates": [
+          0.9374569223079252,
+          -0.015512304258707664,
+          -14.588611280338416
+        ],
+        "divergence_error": 4.37746727754984e-09
+      },
+      {
+        "time": 240,
+        "state": [
+          6.055911206209004,
+          8.918871325792392,
+          19.509793616022463
+        ],
+        "rates": [
+          0.9134336807608829,
+          -0.007719673079645588,
+          -14.572380238071412
+        ],
+        "divergence_error": 4.362764904897176e-07
+      }
+    ]
+  },
+  "optical_cat": {
+    "101": {
+      "period": 25,
+      "return_error_up_to_global_phase": 4.257468999870492e-15,
+      "half_period_parity_error_up_to_global_phase": 1.4071950894605825,
+      "weyl_covariance_errors": [
+        9.795357284191308e-16,
+        9.489109426905055e-16,
+        1.020924630152141e-15
+      ]
+    },
+    "107": {
+      "period": 36,
+      "return_error_up_to_global_phase": 9.163042200692191e-15,
+      "half_period_parity_error_up_to_global_phase": 4.740774637663995e-15,
+      "weyl_covariance_errors": [
+        1.2755809219798462e-15,
+        1.1778136372367193e-15,
+        1.2872436788575333e-15
+      ]
+    },
+    "109": {
+      "period": 54,
+      "return_error_up_to_global_phase": 6.887951764578503e-15,
+      "half_period_parity_error_up_to_global_phase": 3.8823306513157624e-15,
+      "weyl_covariance_errors": [
+        1.0268768559075697e-15,
+        9.902731544624324e-16,
+        1.0621418321809028e-15
+      ]
+    },
+    "113": {
+      "period": 38,
+      "return_error_up_to_global_phase": 6.261388302577736e-15,
+      "half_period_parity_error_up_to_global_phase": 3.4614161023342103e-15,
+      "weyl_covariance_errors": [
+        1.0550891022950799e-15,
+        1.0132478005824843e-15,
+        1.0973781910806612e-15
+      ]
+    }
+  },
+  "phase_mask": {
+    "overlap": [
+      0.027777777777777776,
+      0.09259259259259259
+    ],
+    "port_contrasts": [
+      0.027777777777777846,
+      -0.09259259259259273,
+      -0.027777777777777846,
+      0.09259259259259273
+    ],
+    "recovered_jacobi_sum": [
+      3.000000000000007,
+      10.000000000000014
+    ]
+  },
+  "planck": {
+    "thermal_reads": {
+      "golden": {
+        "ratio": 0.38196601125010515,
+        "total_entropy_nats": 1.07602235241001,
+        "low_digit_entropy_nats": 1.07602235241001,
+        "remaining_entropy_nats": 2.921510951500102e-44,
+        "population_above_one_digit": 2.7586361656851836e-46,
+        "log10_population_above_two_digits": -4965.9643076199945
+      },
+      "half_population_above_one_digit": {
+        "ratio": 0.9936610281476668,
+        "total_entropy_nats": 6.057862487757808,
+        "low_digit_entropy_nats": 4.67156812663792,
+        "remaining_entropy_nats": 1.3862943611198872,
+        "population_above_one_digit": 0.49999999999999883,
+        "log10_population_above_two_digits": -32.81226952737406
+      }
+    },
+    "two_mode_covariance_truncations": [
+      {
+        "kept_levels": 8,
+        "retained_contributions": [
+          0.9936817966593559,
+          -0.9936817966593559
+        ],
+        "omitted_covariance_bound": 0.006318203340644061,
+        "omitted_probability": 0.0004531038537848221
+      },
+      {
+        "kept_levels": 16,
+        "retained_contributions": [
+          0.9999944796985369,
+          -0.9999944796985369
+        ],
+        "omitted_covariance_bound": 5.520301462969264e-06,
+        "omitted_probability": 2.0530310231465744e-07
+      },
+      {
+        "kept_levels": 32,
+        "retained_contributions": [
+          0.9999999999977754,
+          -0.9999999999977754
+        ],
+        "omitted_covariance_bound": 2.2245206682994415e-12,
+        "omitted_probability": 4.2149363820022694e-14
+      }
+    ],
+    "limiting_covariance_pair": [
+      1.0,
+      -1.0
+    ],
+    "exact_residues": [
+      {
+        "digits": 1,
+        "root": 11,
+        "ratio": 100,
+        "first_eight_residue_weights": [
+          1,
+          100,
+          81,
+          34,
+          21,
+          29,
+          66,
+          60
+        ],
+        "period_54_denominator": 0
+      },
+      {
+        "digits": 1,
+        "root": 99,
+        "ratio": 12,
+        "first_eight_residue_weights": [
+          1,
+          12,
+          35,
+          93,
+          26,
+          94,
+          38,
+          20
+        ],
+        "period_54_denominator": 0
+      },
+      {
+        "digits": 2,
+        "root": 9058,
+        "ratio": 2825,
+        "first_eight_residue_weights": [
+          10792,
+          754,
+          3351,
+          9299,
+          784,
+          4934,
+          2137,
+          1477
+        ],
+        "period_54_denominator": 5995
+      },
+      {
+        "digits": 2,
+        "root": 2824,
+        "ratio": 9059,
+        "first_eight_residue_weights": [
+          10683,
+          6552,
+          8973,
+          8486,
+          4604,
+          5326,
+          11374,
+          5034
+        ],
+        "period_54_denominator": 5886
+      },
+      {
+        "digits": 3,
+        "root": 1220920,
+        "ratio": 74111,
+        "first_eight_residue_weights": [
+          604842,
+          606685,
+          1215213,
+          448896,
+          131475,
+          1240558,
+          1000141,
+          464836
+        ],
+        "period_54_denominator": 207972
+      },
+      {
+        "digits": 3,
+        "root": 74110,
+        "ratio": 1220921,
+        "first_eight_residue_weights": [
+          1281950,
+          576840,
+          448570,
+          768870,
+          563011,
+          920163,
+          902449,
+          492155
+        ],
+        "period_54_denominator": 112815
+      },
+      {
+        "digits": 6,
+        "root": 1473180885305,
+        "ratio": 203919225538,
+        "first_eight_residue_weights": [
+          1018456736457,
+          850642995393,
+          1533472249722,
+          395573532091,
+          1330348457392,
+          241271618403,
+          1070566508658,
+          1293327796730
+        ],
+        "period_54_denominator": 259249473424
+      },
+      {
+        "digits": 6,
+        "root": 203919225537,
+        "ratio": 1473180885306,
+        "first_eight_residue_weights": [
+          731546328673,
+          972263024025,
+          508142632561,
+          552164873658,
+          1148351988413,
+          1215790980740,
+          821920842966,
+          1249971548158
+        ],
+        "period_54_denominator": 1303119158978
+      }
+    ]
+  },
+  "radio": {
+    "107": {
+      "labels": [
+        27,
+        134
+      ],
+      "coarse_rank": 1,
+      "coarse_read": [
+        0.400000000000003,
+        1.000000000000006
+      ],
+      "reads": [
+        {
+          "second_frame_offset_in_p2_ticks": 1,
+          "condition_number": 68.11342212652228,
+          "recovered_amplitudes": [
+            [
+              0.6999999999998627,
+              0.20000000000038365
+            ],
+            [
+              -0.29999999999985966,
+              0.7999999999996223
+            ]
+          ],
+          "max_error": 4.0744090269807706e-13
+        },
+        {
+          "second_frame_offset_in_p2_ticks": 53,
+          "condition_number": 1.0147891600528869,
+          "recovered_amplitudes": [
+            [
+              0.6999999999999873,
+              0.19999999999999918
+            ],
+            [
+              -0.2999999999999843,
+              0.8000000000000068
+            ]
+          ],
+          "max_error": 1.7107254349347306e-14
+        }
+      ]
+    },
+    "109": {
+      "labels": [
+        27,
+        136
+      ],
+      "coarse_rank": 1,
+      "coarse_read": [
+        0.39999999999999947,
+        1.0000000000000024
+      ],
+      "reads": [
+        {
+          "second_frame_offset_in_p2_ticks": 1,
+          "condition_number": 69.38675146306626,
+          "recovered_amplitudes": [
+            [
+              0.6999999999999689,
+              0.2000000000000921
+            ],
+            [
+              -0.29999999999996935,
+              0.7999999999999103
+            ]
+          ],
+          "max_error": 9.719812363479355e-14
+        },
+        {
+          "second_frame_offset_in_p2_ticks": 54,
+          "condition_number": 1.0145158202567965,
+          "recovered_amplitudes": [
+            [
+              0.6999999999999956,
+              0.2000000000000014
+            ],
+            [
+              -0.29999999999999616,
+              0.800000000000001
+            ]
+          ],
+          "max_error": 4.546834326763e-15
+        }
+      ]
+    },
+    "113": {
+      "labels": [
+        27,
+        140
+      ],
+      "coarse_rank": 1,
+      "coarse_read": [
+        0.4000000000000056,
+        1.0000000000000056
+      ],
+      "reads": [
+        {
+          "second_frame_offset_in_p2_ticks": 1,
+          "condition_number": 71.93340060036101,
+          "recovered_amplitudes": [
+            [
+              0.7000000000000266,
+              0.1999999999999803
+            ],
+            [
+              -0.30000000000002097,
+              0.8000000000000252
+            ]
+          ],
+          "max_error": 3.314090114473583e-14
+        },
+        {
+          "second_frame_offset_in_p2_ticks": 56,
+          "condition_number": 1.0139983725188053,
+          "recovered_amplitudes": [
+            [
+              0.6999999999999967,
+              0.20000000000000218
+            ],
+            [
+              -0.29999999999999116,
+              0.8000000000000034
+            ]
+          ],
+          "max_error": 9.433793105541187e-15
+        }
+      ]
+    }
+  }
+}

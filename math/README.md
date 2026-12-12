@@ -7,6 +7,13 @@ Standalone proofs and collected manuscripts in mathematics and mathematical phys
 - [Real quadratic fields $\mathbb Q(\sqrt p)$ whose tame kernel has order $p-1$](tame-kernels-of-order-p-minus-one.md)
 - [The prime 109 and a family of Pierpont primes with Fibonacci primitive roots](109-and-a-family-of-pierpont-primes.md)
 - [The folded Riemann function and finite positivity](riemann-mirror.md)
+- Bounded gaps for same-type maximal golden clocks, conditional on the stated GRH. [Bounded gaps between primes with a maximal golden clock](golden-clock-primes/bounded-gaps-golden-maximal-primes.md) · [Tuple certificates and archived measurements](golden-clock-primes/checks/README.md)
+
+## Hidden information
+
+- Observer diagrams, exact sequences, and optimal recovery. [A Mathematics of Hidden Information](hidden-information/mathematics-of-hidden-information.md)
+- Gaussian and golden observer geometry, finite returns, and continuum examples. [109 and the Geometry of Hidden Information](hidden-information/109-and-the-geometry-of-hidden-information.md)
+- Filtered visibility, CRT observability, and arithmetic localization. The draft flags the unresolved multiplication step in §22.1, which §§22.2–22.3 use. [109 and a Mathematics of Hidden Information](hidden-information/109-arithmetic-monograph.md) · [Chebyshev-mirror basis](hidden-information/chebyshev-mirror-basis.md) · [Arithmetic checks](hidden-information/checks/README.md)
 
 ## Algebraic geometry
 
