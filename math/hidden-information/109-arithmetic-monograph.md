@@ -93,12 +93,12 @@ $C_{27}$ canonicality defect. We compute the underlying Land--Tamme correction
 carrier, whose positive Tor dimensions are $6\cdot2^{i-1}$; prove multi-axis
 secondary flatness; give a non-split arithmetic control; and replace the last
 class-number table input by an executable exact certificate for
-$\operatorname{Cl}(\mathbb Q(\zeta_{108}))=C_{19}$. Finally, the correction
-$E_1$-ring is identified with the suspended path algebra of the complete
-three-vertex quiver. Its full $K$-theory is expressed by a convergent
-cyclic-word tower, its 3-primary groups are computed exactly, and a no-go
-theorem proves that correction $K$-theory cannot select among the residual 27
-sections.
+$\operatorname{Cl}(\mathbb Q(\zeta_{108}))=C_{19}$. Finally, we give an
+integral differential graded model of the correction ring and prove that its
+homotopy is the graded path algebra of the complete three-vertex quiver.
+Topological Hochschild homology detects its mixed-characteristic structure.
+We compute its 3-primary $K$-groups exactly and prove that correction
+$K$-theory cannot select among the residual 27 sections.
 
 ## 1. Introduction
 
@@ -182,9 +182,9 @@ prove it vanishes at 109, and give an explicit global lift of the primitive
 phase. Section 21 separates existence from canonicality, computes the derived
 correction carrier, proves the multi-axis extension theorem, exhibits a
 non-flat arithmetic control, and closes the $C_{19}$ class-number input with
-an exact executable certificate. Section 22 determines the correction
-multiplication and $K$-theory and proves that this route contains no new
-3-primary selector.
+an exact executable certificate. Section 22 determines the graded correction
+multiplication, computes its 3-primary $K$-groups, and proves that this route
+contains no new 3-primary selector.
 
 The distinction between proof and computation is maintained throughout.
 Theorems are proved symbolically. Bounded enumerations test implementations,
@@ -1564,7 +1564,7 @@ then added to and rerun in the self-contained paper-local suite.
 | phase/principal/inertia decomposition | paper-local exact run | pass; ten digits; mixed descent certified |
 | arithmetic resonance star | paper-local exact run | pass; 108 extension classes; eight Smith types |
 | post-splitting flatness program | paper-local exact run | pass; residual $C_{27}$; Tor dimensions $6\cdot2^{i-1}$ |
-| correction path algebra | paper-local exact run | pass; path multiplication; 3-primary $K$-groups; cyclic words |
+| graded correction path algebra | paper-local exact run | pass; finite path identities, cyclic-word counts, and 3-adic valuations |
 | exact conductor-108 class group | paper-local exact run | pass; $h^+=1$, $h^-=19$, class group $C_{19}$ |
 
 The main bounded observations were:
@@ -3160,9 +3160,9 @@ spectrum of their correction ring with
 $k\otimes_R^{\mathbb L}\widetilde R$ [15], whose positive homotopy groups are
 these Tor groups. ∎
 
-This computes the additive correction carrier. Section 22 determines its full
-$E_1$ multiplication and $K$-theory and proves that the resulting 3-primary
-consumer cannot select a point of the residual $C_{27}$-torsor.
+This computes the additive correction carrier. Section 22 gives its integral
+endomorphism model and graded multiplication, and proves that correction
+$K$-theory cannot select a point of the residual $C_{27}$-torsor at the prime 3.
 
 ### Proposition 21.3 (an arithmetic non-flat control)
 
@@ -3271,10 +3271,10 @@ The bundled exact certificate reproduces both computations; the degree-36
 
 ## 22. The correction algebra and the canonicality no-go theorem
 
-Section 21 computed only the additive homotopy groups of the Land--Tamme
-correction ring. We now determine its multiplication, give a convergent model
-for its full algebraic $K$-theory, compute its complete 3-primary $K$-theory,
-and decide whether it can resolve the residual $C_{27}$ ambiguity.
+Section 21 computed the additive homotopy groups of the Land--Tamme
+correction ring. We now compute its graded multiplication from an integral
+endomorphism model, find a mixed-characteristic obstruction to formality,
+and determine its complete 3-primary $K$-theory.
 
 Let $D_1,D_2,D_3$ be the completed DVR branches of the arithmetic star at its
 common point, put
@@ -3299,87 +3299,123 @@ V=\bigoplus_{i\ne j}k a_{ij},qquad
 e_i a_{ij}e_j=a_{ij}.
 $$
 
-### Theorem 22.1 (the full correction multiplication is a path algebra)
+### Theorem 22.1 (graded correction multiplication is a path algebra)
 
-> **Notebook review note.** The additive Tor word count leaves the chain-level multiplication and the claimed $H\mathbb F_{109}$-algebra identification open. Theorems 22.2 and 22.3 use that identification.
-
-There is an equivalence of $E_1$-$Hk$-algebras
-
+There is an isomorphism of graded $S$-algebras
 $$
-\boxed{
-\mathcal C\simeq T_{HS}(\Sigma HV).
-}
+\boxed{\pi_*\mathcal C\cong T_S(V[1]).}
 $$
+Here $V[1]$ places the six arrows in homological degree one. Each path is
+a word of vertices with consecutive entries distinct. The product
+concatenates paths at a common vertex and vanishes for mismatched vertices.
+We list the target on the left, so $a_{ij}$ runs from $j$ to $i$. The
+dimension in degree $d$ is $3\cdot2^d$, with Hilbert series $3/(1-2t)$.
 
-Equivalently, $\pi_*\mathcal C$ is the graded path algebra of the complete
-directed graph on three vertices without loops. A degree-$d$ basis element is
-a branch word
-
+**Proof.** Choose a uniformizer $\pi_i$ of $D_i$. Write $r_i\in R$ for the
+tuple supported at $i$ with value $\pi_i$, and let $I_i=r_iR$. In the
+Land--Tamme lax pullback take $\Lambda=(k,B,\mathrm{id}_S)$ and
+$Y_i=(0,D_i,0)$. The mapping complexes among these objects are
+concentrated in degree zero. The maps $k\oplus B\to S$ and $D_i\to k$
+in the mapping-fiber formulas are surjective, giving
 $$
-(i_0,i_1,\ldots,i_d),qquad i_{r-1}\ne i_r,
+\operatorname{End}(\Lambda)=R,\qquad
+\operatorname{Hom}(Y_i,\Lambda)=D_i,\qquad
+\operatorname{Hom}(\Lambda,Y_j)=I_j,\qquad
+\operatorname{Hom}(Y_i,Y_j)=\delta_{ij}D_i.
 $$
+These objects generate the lax pullback of perfect modules because the
+cofiber of $\bigoplus_iY_i\to\Lambda$ is $(k,0,0)$, the generator of the
+other component. Land--Tamme's construction takes the endomorphism ring of
+$\bigoplus_iY_i$ in the quotient by the thick subcategory generated by
+$\Lambda$. The four types of morphism groups above are flat over
+$\mathbb Z$, so the Drinfeld quotient computes the mapping complexes by
+freely adjoining a degree-one endomorphism $h$ of $\Lambda$ with
+$d h=1_\Lambda$. This gives an integral DGA model for $\mathcal C$, with
+composition of words and the differential given by the Leibniz rule.
+[Land and Tamme, Construction 2.8](https://arxiv.org/pdf/2304.12812#page=11) · [Drinfeld, §3](https://arxiv.org/abs/math/0210114)
 
-and two words multiply by concatenation when the terminal vertex of the first
-equals the initial vertex of the second; otherwise their product is zero.
-Consequently
-
+Let $u_j\colon\Lambda\to Y_j$ be $\pi_j\in I_j$ and let
+$v_i\colon Y_i\to\Lambda$ be $1\in D_i$. Then $v_j u_j=r_j$ and
+$u_j v_i=0$ for $i\ne j$. The degree-one arrows $a_{ji}=[u_j h v_i]$
+for $j\ne i$ are represented by cycles. Composition through a common
+branch inserts its uniformizer. For example,
 $$
-\dim_k\pi_d\mathcal C=3\cdot2^d,qquad
-\sum_{d\ge0}\dim_k\pi_d\mathcal C\,t^d=\frac3{1-2t}.
-$$
-
-**Proof.** Use the normalized conductor resolution associated to
-$R=B\times_S k$. Each $D_i$ is a DVR, so its residue field has a two-term
-minimal resolution. In the normalized resolution, a consecutive repetition
-of the same branch contracts inside that two-term complex. The surviving
-degree-$d$ summands are therefore indexed exactly by the displayed alternating
-branch words. After tensoring with $k$, every remaining differential has a
-coefficient in a branch maximal ideal and hence becomes zero.
-
-The correction multiplication is the endomorphism-composition product in the
-Land--Tamme construction, not the commutative multiplication on the ordinary
-derived tensor product [15, Propositions 1.13--1.15]. On the normalized
-resolution, composition joins the terminal branch of one word to the initial
-branch of the next. It is zero when the idempotents do not match and is the
-concatenated word when they do. Thus the strict normalized endomorphism DGA is
-the tensor algebra on the six suspended arrows $a_{ij}$, proving the stated
-$E_1$ equivalence. The dimension and Hilbert-series formulas follow by choosing
-one of three initial vertices and one of two new vertices at each step. ∎
-
-This explicitly exhibits why the correction multiplication differs from the
-commutative multiplication on $k\otimes_R^{\mathbb L}B$: ordered branch
-changes survive and concatenate.
-
-### Theorem 22.2 (full $K$-theory model and exact 3-primary groups)
-
-Let $M=\Sigma HV$. The augmentation $\mathcal C=T_{HS}(M)\to HS$ gives a
-convergent description
-
-$$
-\boxed{
-\operatorname{fib}\bigl(K(\mathcal C)\to K(S)\bigr)
-\simeq \Sigma W(S;M),
-}
+(u_j h v_\ell)(u_\ell h v_i)=u_j h r_\ell h v_i.
 $$
 
-where $W(S;M)$ is the Lindenstrauss--McCarthy parametrized-endomorphism tower.
-Its finite stages are built from the $C_m$-fixed points of the circular tensor
-powers $M^{\otimes_S m}$, and the tower converges because $M$ is connected
-[18]. This is a complete functorial model for the characteristic-primary part
-of the correction $K$-theory.
+To verify that these products form a basis, resolve $D_i$ by free
+$R$-modules on sequences $(i_1,\ldots,i_q)$ of length $q$ with adjacent
+labels distinct, starting at $i_0=i$. The differential drops the last
+label and multiplies by $r_{i_q}$. Exactness follows from
+$\ker(R\to D_i)=\bigoplus_{\ell\ne i}I_\ell$ and
+$\operatorname{ann}_R(r_\ell)=\bigoplus_{b\ne\ell}I_b$. The images
+of distinct branches in each summand are disjoint. The map to the
+bar resolution sends a generator to
+$1[r_{i_q}|\cdots|r_{i_1}]\otimes 1_{D_i}$. Adjacent branch products
+vanish, as does the action of $r_{i_1}$ on $D_i$. This is therefore
+a comparison of flat resolutions lifting the identity of $D_i$.
 
-The circular tensors split by closed branch words. Their number in length $m$
-is
+In the quotient mapping complex from $Y_i$ to $Y_j$, the positive-degree
+strings are the shifted bar terms for $I_j\otimes_R^{\mathbb L}D_i$.
+The degree-zero term receives composition into $\delta_{ij}D_i$.
+Under $I_j\cong D_j$, tensoring the free resolution with $I_j$ leaves
+a differential of multiplication by $\pi_j$ at generators whose last
+label is $j$, and zero elsewhere. The nonzero maps are injective on the
+direct sum of those generators, since a fixed prefix can be extended by $j$
+at most once. Appending $j$ gives a boundary of $\pi_jD_j$ at each
+generator whose last label differs from $j$. For the empty sequence the
+last label is $i$, and the differential to the degree-zero term of the
+quotient is multiplication by $\pi_j$ if $i=j$ and zero otherwise.
+Consequently, in degree $d\ge1$ the basis consists exactly of the classes
+of $u_j h r_{i_{d-1}} h\cdots h r_{i_1} h v_i$ with
+$(i,i_1,\ldots,i_{d-1},j)$ a path. Degree zero has the three branch
+idempotents. The composition rule proves the graded path law. ∎
 
+For $A=J-I_3$, the counts of closed paths and primitive cyclic orbits are
 $$
-c_m=\operatorname{tr}(A^m)=2^m+2(-1)^m,qquad A=J-I_3,
-$$
-
-and the number of primitive cyclic orbits is
-
-$$
+c_m=\operatorname{tr}(A^m)=2^m+2(-1)^m,\qquad
 p_m=\frac1m\sum_{d\mid m}\mu(d)c_{m/d}.
 $$
+The first formula follows from the eigenvalues $2,-1,-1$ and the second
+from Möbius inversion.
+
+**Mixed-characteristic formality obstruction.** For the arithmetic star,
+$\mathcal C$ admits no associative $Hk$-algebra structure, in particular
+no equivalence with $T_{HS}(\Sigma HV)$ as associative ring spectra.
+
+Both the golden and cyclotomic completions are $\mathbb Z_p$, with
+$p=109$. The projection onto those two branches has a section on the
+whole conductor square. For the balanced component, use the inclusion
+$\mathbb Z_p\to D_2$ from the golden branch and repeat its residue in the
+corresponding coordinate of $S$. Functoriality of the correction ring
+makes the two-branch ring a retract of $\mathcal C$. It can be computed
+over $D=\mathbb Z_{(p)}$ in place of $\mathbb Z_p$. Completion carries
+the degree-zero idempotents and the graded path basis to their
+counterparts by the same quotient calculation with two branches and
+uniformizer $p$.
+
+Write $\mathcal C_2$ for that correction ring and $R_2=D\times_k D$.
+With $x=(0,p)$, we have $R_2\cong D[x]/(x(x-p))$. The Land--Tamme square
+becomes cartesian under topological Hochschild homology. Its exact sequence
+gives a surjection
+$$
+\pi_2\operatorname{THH}(\mathcal C_2)
+\twoheadrightarrow \pi_1\operatorname{THH}(HR_2)
+=\Omega^1_{R_2/\mathbb Z}
+\cong R_2/(2x-p)\cong D/(p^2).
+$$
+Here the first homotopy groups of $\operatorname{THH}(HD^2)$ and
+$\operatorname{THH}(Hk)$ vanish. In degree one, absolute topological
+Hochschild homology of a discrete commutative ring agrees with its
+ordinary Hochschild homology. The differential of $x(x-p)$ gives
+$(2x-p)\,dx$, and substituting $x=p/2$ gives the relation $p^2=0$ since
+$p$ is odd. By the retraction, $p$ acts nontrivially on
+$\pi_2\operatorname{THH}(\mathcal C)$. For an associative $Hk$-algebra,
+$\operatorname{THH}$ is a module over $\operatorname{THH}(Hk)$, which
+is killed by $p$. This excludes the formal tensor-algebra model. ∎
+[Land and Tamme, Theorem 1.3](https://arxiv.org/abs/1808.05559) · [Related arithmetic coordinate-axes calculation, Example 4.31 and Remark 4.33](https://arxiv.org/pdf/2304.12812#page=44)
+
+### Theorem 22.2 (prime-to-109 and exact 3-primary $K$-theory)
 
 For every prime $\ell\ne109$, truncation induces an equivalence
 
@@ -3412,19 +3448,18 @@ K(S)^\wedge_{109}
 TC(\mathcal C)^\wedge_{109},
 $$
 
-and the primitive cyclic branch words above index its relative tower.
+with $\mathcal C$ computed by the integral quotient model in Theorem 22.1.
 
-**Proof.** The tensor-algebra formula follows from Theorem 22.1. Since $M$ is
-1-connective, the convergence theorem for the $K$-theory of a tensor algebra
-on a connected bimodule applies [18]. The matrix $A$ has eigenvalues
-$2,-1,-1$, giving $c_m$; Möbius inversion gives $p_m$.
-
-The map $\mathcal C\to HS$ is an isomorphism on $\pi_0$. The
+**Proof.** The map $\mathcal C\to HS$ is an isomorphism on $\pi_0$. The
 Dundas--Goodwillie--McCarthy theorem identifies its relative $K$-theory with
-relative topological cyclic homology after completion [17]. Because both rings
-are $H\mathbb F_{109}$-algebras, their relative $TC$ is $\ell$-adically trivial
-for $\ell\ne109$. Hence the correction map is a $K$-equivalence at every such
-prime. Quillen's finite-field calculation gives
+relative topological cyclic homology after completion [17]. For
+$\ell\ne109$, multiplication by $\ell$ is invertible on the underlying
+spectra of $\mathcal C$ and $HS$ because their homotopy groups are
+$\mathbb F_{109}$-vector spaces. Their topological Hochschild homology is
+also $\ell$-invertible by the cyclic bar construction. Applying $TC$
+preserves invertibility of multiplication by $\ell$, so the
+$\ell$-completed relative $TC$ vanishes. This proves the $K$-equivalence.
+Quillen's finite-field calculation gives
 
 $$
 K_{2m}(k)=0,qquad K_{2m-1}(k)=C_{109^m-1}.
@@ -3437,8 +3472,8 @@ connective rings and the three idempotents of $S$. ∎
 
 ### Theorem 22.3 (correction $K$-theory cannot select a canonical section)
 
-No 3-primary consumer functorially obtained from the correction ring and its
-map $\mathcal C\to S$ distinguishes the 27 sections left by Theorem 21.1.
+Any consumer of the section that factors through 3-completed correction
+$K$-theory identifies the 27 sections left by Theorem 21.1.
 
 **Proof.** The sections differ by
 $H[3^\infty]\cong C_{27}$ and have identical tame boundary on all three
@@ -3460,10 +3495,9 @@ Translation by any element of the hidden $C_{27}$ changes none of these
 residues. All branch ratios are therefore 1, and all 27 sections have the same
 image in $K(\mathcal C)^\wedge_3$. ∎
 
-This closes the proposed correction-spectrum route to canonicality, but as a
-no-go theorem rather than a selector. The correction algebra has abundant
-positive homotopy and nontrivial 109-primary $K$-theory, yet at the prime 3 it
-contains exactly the already-visible residue information. A canonical section,
+The correction algebra has positive homotopy in every degree. Its
+3-completed $K$-theory contains exactly the visible residue information,
+which establishes the no-go theorem for this route. A canonical section,
 if one exists, requires an external global 3-primary detector such as a
 3-adic regulator, an étale Chern class, or a reciprocity character that acts
 nontrivially on the tame-kernel $C_{27}$ itself.
@@ -3534,10 +3568,11 @@ The enduring object is not the number alone. It is the diagram of source,
 carrier, observer, kernel, lift, and consumer that the number makes unusually
 complete. The classification, collision, colon, and reciprocity theorems show
 that this diagram extends beyond the original specimen without erasing the
-limits of its evidence. The correction algebra is now explicit: it is the
-suspended path algebra of the complete three-vertex quiver. Its full
-$K$-theory is controlled by a convergent cyclic-word tower, and its 3-primary
-groups are exactly those of the three residue fields. This proves that the
+limits of its evidence. The correction ring has the graded path algebra of
+the complete three-vertex quiver as its homotopy. Its integral quotient model
+retains mixed-characteristic information detected by topological Hochschild
+homology, and its 3-primary $K$-groups are exactly those of the three residue
+fields. This proves that the
 correction construction cannot select one point of the residual
 $C_{27}$-torsor. The next canonicality test must therefore act directly on the
 global 3-primary tame kernel rather than return to residue data in another
@@ -3623,10 +3658,6 @@ fields. *Journal of Pure and Applied Algebra* 215(4):485--495, 2011.
 
 [17] S. Raskin. On the Dundas--Goodwillie--McCarthy theorem. 2018.
 [arXiv](https://arxiv.org/abs/1807.06709).
-
-[18] A. Lindenstrauss and R. McCarthy. On the algebraic $K$-theory of formal
-power series. *Journal of Topology* 5(1):165--189, 2012.
-[arXiv](https://arxiv.org/abs/1010.6040).
 
 ## Source references
 

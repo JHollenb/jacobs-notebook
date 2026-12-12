@@ -13,7 +13,7 @@ Standalone proofs and collected manuscripts in mathematics and mathematical phys
 
 - Observer diagrams, exact sequences, and optimal recovery. [A Mathematics of Hidden Information](hidden-information/mathematics-of-hidden-information.md)
 - Gaussian and golden observer geometry, finite returns, and continuum examples. [109 and the Geometry of Hidden Information](hidden-information/109-and-the-geometry-of-hidden-information.md)
-- Filtered visibility, CRT observability, and arithmetic localization. The draft flags the unresolved multiplication step in §22.1, which §§22.2–22.3 use. [109 and a Mathematics of Hidden Information](hidden-information/109-arithmetic-monograph.md) · [Chebyshev-mirror basis](hidden-information/chebyshev-mirror-basis.md) · [Arithmetic checks](hidden-information/checks/README.md)
+- Filtered visibility, CRT observability, and arithmetic localization. Section 22 proves path multiplication on graded homotopy, gives the mixed-characteristic correction model, and establishes the 3-primary no-go theorem. [109 and a Mathematics of Hidden Information](hidden-information/109-arithmetic-monograph.md) · [Chebyshev-mirror basis](hidden-information/chebyshev-mirror-basis.md) · [Arithmetic checks](hidden-information/checks/README.md)
 
 ## Algebraic geometry
 
