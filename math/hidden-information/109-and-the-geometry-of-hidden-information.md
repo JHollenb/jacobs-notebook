@@ -133,8 +133,7 @@ $$
 \mathbf k_1\cdot\mathbf x_*=\tfrac12,\qquad \mathbf k_2\cdot\mathbf x_*=0,\qquad f(\mathbf x_*)=-2.
 $$
 
-In the Maxwell example, the scalar $E_z(\mathbf x_*,0)$ gives the missing coefficient after subtracting the contributions of the seven resolved directions. Since $f(\mathbf x_*)=-2
-e0$, this evaluation is injective on the remaining kernel. One additional scalar evaluation is necessary and sufficient. [Exact rank and sampled-field checks](receipts/waves-and-heat.json)
+In the Maxwell example, the scalar $E_z(\mathbf x_*,0)$ gives the missing coefficient after subtracting the contributions of the seven resolved directions. Since $f(\mathbf x_*)=-2\ne0$, this evaluation is injective on the remaining kernel. One additional scalar evaluation is necessary and sufficient. [Exact rank and sampled-field checks](receipts/waves-and-heat.json)
 
 ![Left, the Gaussian wavevectors and their frequency bins under evaluation at the original points. Right, a field vanishing at all 109 points, with the additional evaluation point marked at a maximum of the absolute value.](figures/109-gaussian-shell-probes.png)
 
