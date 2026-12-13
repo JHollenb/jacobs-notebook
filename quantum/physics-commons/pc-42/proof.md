@@ -1,5 +1,7 @@
 # The free-group shift in isometry of flat spacetimes
 
+The Physics Commons registration request for Problem 6 includes this companion proof. [Problem 6 registration](https://github.com/OpenRSI-Foundation/physics-commons/issues/696)
+
 Write $\eta=-dt^2+|dx|^2$ on $\mathbb R^{1,3}$, with $x\in\mathbb R^3$. All metrics below are on a fixed copy of $\mathbb R^4$ after pullback. They carry the compact-open $C^\infty$ topology, and isometry allows every smooth diffeomorphism. Let $\Gamma\cong F_2$ and $X=\{0,1\}^{\Gamma}$ with the product topology. The left shift is $(\gamma\cdot a)(h)=a(\gamma^{-1}h)$. Write $E_\infty$ for its orbit relation. By Dougherty, Jackson and Kechris, every countable Borel equivalence relation Borel-reduces to $E_\infty$. [Dougherty–Jackson–Kechris, Proposition 1.8](https://authors.library.caltech.edu/records/r3tcq-5nk56)
 
 **Theorem.** There are continuous maps $a\mapsto g_a$ and $a\mapsto k_a$ from $X$ to smooth Lorentz metrics, each reducing $E_\infty$ to isometry on its image. Each $g_a$ is flat, globally hyperbolic, is exactly Minkowskian on an open spatial exterior in the PC-42 convention, and has a Cauchy surface with first and second fundamental forms $(\delta,0)$ on $\mathbb R^3$. Each $k_a$ is a flat maximal globally hyperbolic development of smooth vacuum data on $\mathbb R^3$ and is future causal geodesically complete.

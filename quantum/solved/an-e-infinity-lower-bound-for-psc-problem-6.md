@@ -1,5 +1,7 @@
 # An $E_\infty$ lower bound for Problem 6 of Panagiotopoulos–Sparling–Christodoulou
 
+The Physics Commons registration request includes this proof. [Problem 6 registration](https://github.com/OpenRSI-Foundation/physics-commons/issues/696)
+
 ## Abstract
 
 Problem 6 of Panagiotopoulos, Sparling and Christodoulou asks for which Polish groups $G$ and which families $\mathcal S$ of spacetimes on $\mathbb R^4$ there is a definable complete $G$-observable, that is, a Borel reduction of isometry on $\mathcal S$ to the orbit relation of a Polish $G$-space. We prove two results. First, a free group of rank two acting on the hyperbolic slice $\{\tau=1\}$ of Minkowski space, with bumps cut into the future of that slice, gives a continuous family of flat, globally hyperbolic spacetimes on $\mathbb R^4$ with exactly flat Cauchy data on which isometry is the free-group shift. Hence the universal countable Borel equivalence relation $E_\infty$ Borel-reduces to isometry on vacuum spacetimes, read literally. Consequently these families, and every larger family, have no complete Borel $G$-observable when $G$ is compact, countable abelian, or locally compact abelian. Whether some abelian Polish group works is tied to an open problem of Allison, which we state exactly. Second, for vacuum gravitational plane waves we prove that isometry is Borel bireducible with $E_0$, and that a complete Borel $G$-observable exists if and only if $G$ is not compact. We also note a sign misprint in the plane-wave condition printed in the problem's source.

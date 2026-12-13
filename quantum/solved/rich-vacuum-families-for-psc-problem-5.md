@@ -1,5 +1,7 @@
 # Rich vacuum families for Problem 5 of Panagiotopoulos–Sparling–Christodoulou
 
+The Physics Commons registration request includes this proof. [Problem 5 registration](https://github.com/OpenRSI-Foundation/physics-commons/issues/695)
+
 ## Abstract
 
 Panagiotopoulos, Sparling and Christodoulou call a family of spacetimes on $\mathbb R^4$ rich if a generically ergodic Polish group action Borel-reduces to isometry on the family, and their Problem 5 asks which of four natural families are rich. We give two answers. First, read literally, the vacuum asymptotically flat family is rich for an elementary reason: removing from Minkowski space a bumpy future region, whose bumps are laid out along the orbit of a boost of rapidity $2\ln\varphi$, gives globally hyperbolic flat spacetimes with exactly flat Cauchy data that encode a binary sequence up to shift. So the question has content only if maximality or inextendibility is required. Second, for $\Lambda<0$ and $\Lambda>0$ we give explicit vacuum families that are rich and whose members are inextendible: Siklos waves in anti-de Sitter space, which are $C^2$-inextendible, with the tidal invariant along the incomplete geodesics obeying $T\tau^4\to1800/2401$; and Kundt waves in de Sitter space, which are $C^3$-inextendible and hence smooth-inextendible. $C^2$-inextendibility of the Kundt members is proved for every exit except one class of geodesics, which remains open. Global hyperbolicity is not addressed for the $\Lambda\neq0$ families.
