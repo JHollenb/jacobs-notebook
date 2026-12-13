@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="src/style.css">
+  <script type="module" src="src/viewer.mjs"></script>
+  <title>One photon, two outcomes | Jacob’s Notebook</title>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="https://github.com/JHollenb/jacobs-notebook">Jacob’s Notebook</a>
+      <a href="https://github.com/JHollenb/research/blob/main/papers/mathematics-of-hidden-information/schwarzschild-single-photon-detector.md">Read the experiment <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <div class="intro">
+      <h1>One photon, two outcomes</h1>
+      <p>Send a pulse of light toward a black hole. Its gravity sends part of the wave back, pulls part toward the horizon, and reshapes the pulse that returns.</p>
+    </div>
+
+    <div class="layout">
+      <section class="panel scene" aria-labelledby="scene-title">
+        <div class="panel-head">
+          <div>
+            <h2 id="scene-title">Light meets a black hole</h2>
+            <p>Radial Maxwell wave · Schwarzschild spacetime</p>
+          </div>
+          <label class="selector"><span>Launch pulse</span>
+            <select id="packet" disabled>
+              <option value="0">Lower frequency</option>
+              <option value="1" selected>Near the threshold</option>
+              <option value="2">Wider frequency band</option>
+              <option value="3">Higher frequency</option>
+            </select>
+          </label>
+        </div>
+        <div class="scene-frame">
+          <canvas id="scene" role="img" aria-label="Calculated radial wave approaching a curvature barrier and scattering toward the black hole and back into the exterior."></canvas>
+          <p id="status" role="status">Reconstructing the wave…</p>
+          <div class="scene-stage" id="scene-stage" aria-hidden="true">Incoming pulse</div>
+        </div>
+        <div class="scene-caption">
+          <span class="key"><i class="horizon"></i> Horizon side</span>
+          <span class="key"><i class="return"></i> Exterior side</span>
+          <span class="axis-caption">Wave along a stretched radial coordinate</span>
+        </div>
+      </section>
+
+      <section class="panel transport" aria-labelledby="time-title">
+        <div class="transport-head">
+          <h2 id="time-title">Follow the pulse</h2>
+          <output id="clock" for="time">—</output>
+        </div>
+        <div class="controls">
+          <button id="play" type="button" disabled>Play</button>
+          <div class="scrub">
+            <input id="time" type="range" min="-105" max="125" step="0.1" value="-68" aria-labelledby="time-title" disabled>
+            <div class="jumps">
+              <button type="button" data-time="-68" disabled>Approach</button>
+              <button type="button" data-time="5" disabled>Scatter</button>
+              <button type="button" data-time="96" disabled>Afterward</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="panel measurements" aria-labelledby="outcome-title">
+        <h2 id="outcome-title">Where one photon can go</h2>
+        <div class="outcomes">
+          <div class="horizon-result"><strong id="absorbed">—</strong><span>Falls in</span></div>
+          <div class="return-result"><strong id="reflected">—</strong><span>Comes back</span></div>
+        </div>
+        <div class="split" aria-hidden="true"><span id="split-horizon"></span><span id="split-return"></span></div>
+        <p id="settings" class="settings"></p>
+
+        <figure>
+          <figcaption>Gravity reshapes the return</figcaption>
+          <p>Pulse shapes aligned in time and compared at equal area.</p>
+          <canvas id="arrival" role="img" aria-label="Arrival intensity of the reflected pulse compared with a delayed copy of the incoming pulse."></canvas>
+          <div class="chart-labels" aria-hidden="true"><span>Earlier</span><span>Arrival time</span><span>Later</span></div>
+          <div class="chart-key">
+            <span class="key"><i class="return"></i> Returned pulse</span>
+            <span class="key"><i class="reference"></i> Delayed original</span>
+          </div>
+        </figure>
+        <p class="mode-note">A detector matched to the original pulse misses <strong id="missed">—</strong> of the returning probability, even after correcting for delay.</p>
+      </aside>
+    </div>
+
+    <details>
+      <summary>What the simulation draws</summary>
+      <p>The selected Gaussian packet is a superposition of source-free Maxwell waves in angular mode ℓ = 8. The radial equation has a curvature barrier peaking at <var>r = 3M</var>. The stretched radial coordinate places the horizon at its left-hand limit and the distant observer far to the right.</p>
+      <p>The oscillating line and its envelope come from numerical evolution of the radial wave, seeded with the archived scattering amplitudes. The disk above the wave is an illustration of the black hole. The probabilities are the two possible outcomes for one photon in the selected packet.</p>
+    </details>
+    <noscript><p>Enable JavaScript to replay the scattering experiment.</p></noscript>
+  </main>
+</body>
+</html>

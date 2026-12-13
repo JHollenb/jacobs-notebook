@@ -4,6 +4,7 @@ Numerical and data experiments, one folder per experiment. Each folder has a sho
 
 ## Black holes
 
+- [One photon, two outcomes](schwarzschild-photon-scattering/README.md) calculates capture and return probabilities for a photon near a Schwarzschild black hole and animates the Maxwell wave.
 - [Horizon reflectometry with a 109-beam ring](horizon-reflectometry-109-beam/README.md)
 - [Four-mirror endpoint radar](four-mirror-endpoint-radar/README.md)
 - [Longer baselines and the first M87* photon subring](m87-photon-subring-baselines/README.md)
