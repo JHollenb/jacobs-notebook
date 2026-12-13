@@ -26,6 +26,10 @@ The positions and colors make a dusty galaxy a strong working explanation. The b
 
 This is the distinction between detecting a source and identifying its cause. In the notebook’s black-hole echo simulation, adding phase exposed a signal the power readout missed, and an exterior circuit could still imitate it. Here, starting in infrared makes the source available for study, and radio and deeper optical data constrain its origin. [Hidden-information framework](../../../math/hidden-information/mathematics-of-hidden-information.md) · [Horizon reflectometry experiment](../horizon-reflectometry-109-beam/README.md)
 
+## What N measurements buy
+
+With $N$ independent, equally sensitive blocks, the flux uncertainty falls by $1/\sqrt N$ and the ideal depth gains $1.25\log_{10}N$ magnitudes. Four blocks gain **0.75 mag**, and sixteen gain **1.51 mag**. Better positions can also reduce chance catalog matches. Resolving a blend or distinguishing a cool nearby source from a redshifted hot one can require a measurement that separates their predictions. The proof works through these rates, the assumptions behind them, and how many injections would measure the gain from removing the Gaia requirement. [Proof and planning numbers](measurement-gains.md)
+
 ## Reproduce the catalog check
 
 From this folder, run the following command with uv. The script downloads the public catalog rows and one approximately 16 MB DR10 Tractor file, computes the angular separations and photometry conversions, and prints JSON. [uv documentation](https://docs.astral.sh/uv/) · [Source](src/check_catalogs.py) · [Recorded output](results/catalog-check.json)
