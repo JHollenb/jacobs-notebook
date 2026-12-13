@@ -42,7 +42,7 @@ All values below are **simulation** results for $\ell=8$ from the [archived solv
 | ---: | ---: | ---: | ---: | ---: |
 | 1.4900 | 0.03 | 1.5487% | 98.4513% | 98.3550% |
 | 1.6330 | 0.03 | 52.1362% | 47.8638% | 45.3592% |
-| 1.6330 | 0.08 | 51.2625% | 48.7375% | 37.1719% |
+| 1.6330 | 0.08 | 51.2625% | 48.7375% | 39.1719% |
 | 1.7800 | 0.03 | 98.7942% | 1.2058% | 0.9666% |
 
 Widening the near-threshold packet raises the return probability and lowers the probability of matching the original pulse shape. The [original result figure](results/schwarzschild-photon-detector.png) shows the smooth wave capture transition and the interference fringes for the two near-threshold bandwidths. Across the four packets, the 217- and 433-frequency solves agree on horizon probabilities within $1.82\times10^{-10}$. The assumed geometry is fixed and nonrotating, and the input is one photon in a prescribed angular mode.
