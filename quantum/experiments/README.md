@@ -21,6 +21,10 @@ Numerical and data experiments, one folder per experiment. Each folder has a sho
 - [A finite proper-volume gradiometer for an Einstein–Maxwell standing wave](einstein-maxwell-volume-gradiometer/README.md)
 - [Atomic orbitals and closed light](atomic-orbitals-and-closed-light/README.md) is a rotatable comparison of electron density across all 118 elements and Maxwell energy flow on the Poincaré sphere.
 
+## Astronomy and survey selection
+
+- [An infrared-first Dyson search, checked across catalogs](infrared-first-dyson-search/README.md) follows one AllWISE source through radio, optical, and spectroscopic catalogs.
+
 ## Dark matter
 
 - [Recovering a flow-direction phase pattern from real LIGO–Virgo noise](gw200129-axion-flow-phase-replay/README.md)

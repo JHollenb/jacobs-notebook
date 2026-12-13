@@ -1,0 +1,91 @@
+{
+  "checked_at_utc": "2026-12-13T02:46:56+00:00",
+  "allwise": {
+    "designation": "J125822.90+272519.4",
+    "position": {
+      "ra_deg": 194.5954404,
+      "dec_deg": 27.4220753
+    },
+    "galactic_latitude_deg": 88.4293532,
+    "photometric_quality": "BBAA",
+    "artifact_flags": "0000",
+    "bands": {
+      "w1": {
+        "vega_magnitude": 17.565,
+        "vega_magnitude_error": 0.168,
+        "snr": 6.5,
+        "nominal_flux_density_mjy": 0.028472542436576043
+      },
+      "w2": {
+        "vega_magnitude": 15.949,
+        "vega_magnitude_error": 0.157,
+        "snr": 6.9,
+        "nominal_flux_density_mjy": 0.06995620615531933
+      },
+      "w3": {
+        "vega_magnitude": 10.232,
+        "vega_magnitude_error": 0.071,
+        "snr": 15.3,
+        "nominal_flux_density_mjy": 2.498194505915372
+      },
+      "w4": {
+        "vega_magnitude": 7.279,
+        "vega_magnitude_error": 0.1,
+        "snr": 10.9,
+        "nominal_flux_density_mjy": 10.009819561963344
+      }
+    },
+    "w1_minus_w4_vega_mag": 10.286,
+    "w4_over_w1_nominal_flux_density": 351.5604405282984,
+    "w4_over_w1_if_zero_points_are_ignored": 13013.676301074667,
+    "published_hot_dog_color_cuts": {
+      "w1_and_w3_branch": true,
+      "w1_and_w4_branch": true
+    }
+  },
+  "lotss_dr2": {
+    "source": "ILTJ125822.95+272519.6",
+    "position": {
+      "ra_deg": 194.59562077251,
+      "dec_deg": 27.42213002713
+    },
+    "separation_from_wise_arcsec": 0.6091218709562178,
+    "flux_density_144_mhz_mjy": 1.881369616361915,
+    "flux_density_error_mjy": 0.1832325458882653,
+    "optical_position": {
+      "ra_deg": 194.595523513413,
+      "dec_deg": 27.42242848809263
+    },
+    "optical_match_method": "LR",
+    "photometric_redshift": 1.028166,
+    "redshift_quality_flag": 0
+  },
+  "legacy_surveys_dr10": {
+    "brick": "1944p275",
+    "object_id": 5976,
+    "position": {
+      "ra_deg": 194.5955263319467,
+      "dec_deg": 27.42244825309127
+    },
+    "separation_from_wise_arcsec": 1.370423530057118,
+    "separation_from_lotss_optical_arcsec": 0.07172175128660645,
+    "r_flux_nanomaggies": 0.3113817274570465,
+    "r_flux_inverse_variance": 427.69561767578125,
+    "r_ab_mag": 23.76676719086332,
+    "r_snr": 6.439624200611172
+  },
+  "desi_dr1": {
+    "center": {
+      "ra_deg": 194.5955263319467,
+      "dec_deg": 27.42244825309127
+    },
+    "radius_arcsec": 8,
+    "catalog_rows": 0
+  },
+  "source_urls": {
+    "allwise": "https://irsa.ipac.caltech.edu/SCS?table=allwise_p3as_psd&RA=194.59544&DEC=27.42208&SR=0.001",
+    "lotss_dr2": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=J%2FA%2BA%2F678%2FA151%2Fcatalog&-c=194.5954404000+27.4220753000&-c.rs=8&-out=Source%2CRAJ2000%2CDEJ2000%2CFtot%2Ce_Ftot%2CRAOdeg%2CDEOdeg%2Cr_RAOdeg%2CFlagQual%2Czphot&-out.max=100",
+    "legacy_surveys_dr10": "https://portal.nersc.gov/cfs/cosmo/data/legacysurvey/dr10/south/tractor/194/tractor-1944p275.fits",
+    "desi_dr1": "https://vizier.cfa.harvard.edu/viz-bin/votable?-source=V%2F161%2Fzcatdr1&-c=194.5955263319+27.4224482531&-c.rs=8&-out=RAICRS%2CDEICRS%2CTargetID%2Cz%2Ce_z&-out.max=100"
+  }
+}
